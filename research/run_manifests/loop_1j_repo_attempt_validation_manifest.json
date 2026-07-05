@@ -1,0 +1,130 @@
+{
+  "created_utc": "2026-07-05T01:16:03.046896+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "repo attempt validator implementation, fixture validation, regression checks, py_compile, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1J external repo attempt validation gate",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/validate_repo_attempt_note.py",
+      "exists": true,
+      "size_bytes": 9842,
+      "sha256": "bd7f7c6594a06f41691bcd652294bc19b7eb87e29050568dbd1e09453def3aca"
+    },
+    {
+      "path": "data/repo_attempts/repo_attempt.valid.example.md",
+      "exists": true,
+      "size_bytes": 1887,
+      "sha256": "15b5a93e1aca8f45ac8fb65bdf6d3e1908ea93565d4bff609e953912d90b9c17"
+    },
+    {
+      "path": "data/repo_attempts/repo_attempt.invalid.example.md",
+      "exists": true,
+      "size_bytes": 777,
+      "sha256": "d8515ee20c5a315f914f9d4e7d6d1e89a27da09c72a5c2fc0e2e830af0f66ce6"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 13313,
+      "sha256": "5396ece2a459c59a9a22035cb6ea6137597aa21c378b53a0095016a87ffdf6d2"
+    },
+    {
+      "path": "research/repo_attempt_templates.md",
+      "exists": true,
+      "size_bytes": 3613,
+      "sha256": "1f4389b30e896e485d07a60ead91c1338d5738ba8202308767e59ff849f5bea4"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 10986,
+      "sha256": "b3d059442956d489be91d63535cc96743c4078804db1e21876befab719a65df1"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 7892,
+      "sha256": "4c77f86e077ea2d9a4d90f4e09fde1d13f18491fd1228d8f795fd634dbaa73e1"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3483,
+      "sha256": "035b36a84d92b794e218d9a1b722ae46abbe042a18880c937a7a77dc743184b7"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 42593,
+      "sha256": "a30a9532f8cc7f6a5dd73812d5a4dfbf300aa720ff224bec3d54a001db019c40"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/validate_repo_attempt_note.py",
+      "exists": true,
+      "size_bytes": 9842,
+      "sha256": "bd7f7c6594a06f41691bcd652294bc19b7eb87e29050568dbd1e09453def3aca"
+    },
+    {
+      "path": "data/repo_attempts/repo_attempt.valid.example.md",
+      "exists": true,
+      "size_bytes": 1887,
+      "sha256": "15b5a93e1aca8f45ac8fb65bdf6d3e1908ea93565d4bff609e953912d90b9c17"
+    },
+    {
+      "path": "data/repo_attempts/repo_attempt.invalid.example.md",
+      "exists": true,
+      "size_bytes": 777,
+      "sha256": "d8515ee20c5a315f914f9d4e7d6d1e89a27da09c72a5c2fc0e2e830af0f66ce6"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 13313,
+      "sha256": "5396ece2a459c59a9a22035cb6ea6137597aa21c378b53a0095016a87ffdf6d2"
+    },
+    {
+      "path": "research/repo_attempt_templates.md",
+      "exists": true,
+      "size_bytes": 3613,
+      "sha256": "1f4389b30e896e485d07a60ead91c1338d5738ba8202308767e59ff849f5bea4"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 10986,
+      "sha256": "b3d059442956d489be91d63535cc96743c4078804db1e21876befab719a65df1"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 7892,
+      "sha256": "4c77f86e077ea2d9a4d90f4e09fde1d13f18491fd1228d8f795fd634dbaa73e1"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3483,
+      "sha256": "035b36a84d92b794e218d9a1b722ae46abbe042a18880c937a7a77dc743184b7"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 42593,
+      "sha256": "a30a9532f8cc7f6a5dd73812d5a4dfbf300aa720ff224bec3d54a001db019c40"
+    }
+  ]
+}

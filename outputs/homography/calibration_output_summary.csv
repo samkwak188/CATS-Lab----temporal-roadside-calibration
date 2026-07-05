@@ -1,0 +1,9 @@
+path,kind,method,source_points,num_points,num_inliers,mean_reprojection_error_world_units,max_reprojection_error_world_units,perturbation_label,perturbation_summary,reference_path,anchor_count,result_count,max_mean_displacement_world_units,max_p95_displacement_world_units,max_displacement_world_units,warning_count
+outputs/homography/template_homography.json,homography,ransac,data/annotations/homography_points.template.json,4,4,4.973895062036186e-15,8.225979298881354e-15,,,,,,,,,
+outputs/homography/template_pair_stability_check.json,stability,,,,,,,,,outputs/homography/template_homography.json,4,2,0.11805555555555679,0.12500000000000133,0.1250000000000019,0
+outputs/homography/template_rotate_0_5deg.json,homography,synthetic_image_space_perturbation,data/annotations/homography_points.template.json,4,4,4.973895062036186e-15,8.225979298881354e-15,rotate_0_5deg,"translate=0.0,0.0px; rotate=0.5deg",,,,,,,
+outputs/homography/template_shift_x_5px.json,homography,synthetic_image_space_perturbation,data/annotations/homography_points.template.json,4,4,4.973895062036186e-15,8.225979298881354e-15,shift_x_5px,"translate=5.0,0.0px",,,,,,,
+outputs/homography/template_shift_y_10px.json,homography,synthetic_image_space_perturbation,data/annotations/homography_points.template.json,4,4,4.973895062036186e-15,8.225979298881354e-15,shift_y_10px,"translate=0.0,10.0px",,,,,,,
+outputs/homography/template_stability.json,stability,,,,,,,,,outputs/homography/template_homography.json,4,1,0.0,0.0,0.0,0
+outputs/homography/template_synthetic_drift_grid_stability.json,stability,,,,,,,,,outputs/homography/template_homography.json,20,4,0.9307185132217267,1.2070492690409598,1.212880317688298,0
+outputs/homography/template_synthetic_drift_stability.json,stability,,,,,,,,,outputs/homography/template_homography.json,4,4,1.0223212386638956,1.1435073736665968,1.1452850257506755,1

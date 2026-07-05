@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-07-05T00:53:04.565715+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "python3 scripts/run_regression_checks.py",
+  "exit_code": 0,
+  "notes": "Loop 1F data-ingestion validation, strict scene-card checksum gate, stale-output extraction protection, and frame-manifest provenance",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/validate_scene_card.py",
+      "exists": true,
+      "size_bytes": 6175,
+      "sha256": "a9965528f95663af15a3db83fc8744013bdc72eacca7c10a63cdf645fe1b8fbd"
+    },
+    {
+      "path": "scripts/extract_frames.py",
+      "exists": true,
+      "size_bytes": 6770,
+      "sha256": "5d48644a63235a43d672be844926800ee6d581e9401d340f9e2becf68b76bfc6"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 11181,
+      "sha256": "fe45661c13f703363acf19829a1e360d25119c1c2fbde1406c4afb52cbbfb032"
+    },
+    {
+      "path": "scripts/provenance.py",
+      "exists": true,
+      "size_bytes": 2094,
+      "sha256": "3d1aeee3cac654fd5c955e8e5952dcef9a4c4c885dfb475c0102da55e35462d7"
+    },
+    {
+      "path": "data/scenes/scene_card.template.json",
+      "exists": true,
+      "size_bytes": 853,
+      "sha256": "d62d6f1325fc17505bd9fb9bd3ab256fd054068dd27e0a4c1f1ea27228f52892"
+    },
+    {
+      "path": "data/scenes/scene_card.invalid.example.json",
+      "exists": true,
+      "size_bytes": 72,
+      "sha256": "7052d7cf09200ada713bfe95862cf8aedb05d4762db7691d4c291277e794508b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/private/tmp/cats_regression/strict_scene_card.json",
+      "exists": true,
+      "size_bytes": 1040,
+      "sha256": "64a7126384c088a7ac6ee952be5e831684704e320cce87ff61472bc7a6ae4f0b"
+    },
+    {
+      "path": "/private/tmp/cats_regression/strict_scene_card_bad_checksum.json",
+      "exists": true,
+      "size_bytes": 1040,
+      "sha256": "9458fddce2d247658f371b0603fab9ff61292b00070b4066b60c76fffbd93f82"
+    },
+    {
+      "path": "/private/tmp/cats_regression/frames/manifest.csv",
+      "exists": true,
+      "size_bytes": 231,
+      "sha256": "e2e1503f674a2abfe12667d51e6628d9bc82755c26ed75487271b404859f0d5e"
+    },
+    {
+      "path": "/private/tmp/cats_regression/frames/manifest.json",
+      "exists": true,
+      "size_bytes": 3288,
+      "sha256": "83429a1eeaf19206fcb7ad94b0d8c2fc50b2c49177aaf8268226e3b0181b5a50"
+    }
+  ]
+}

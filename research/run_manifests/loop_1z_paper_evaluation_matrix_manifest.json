@@ -1,0 +1,214 @@
+{
+  "created_utc": "2026-07-05T22:04:20.560075+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "paper evaluation matrix builder, validator, generated matrix, regression fixtures, workflow documentation, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1Z paper evaluation matrix",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/build_paper_evaluation_matrix.py",
+      "exists": true,
+      "size_bytes": 20599,
+      "sha256": "db4706390d01798661b4805b98d29a299aac89262cc73a0c6b0248c7db3c5f56"
+    },
+    {
+      "path": "scripts/validate_paper_evaluation_matrix.py",
+      "exists": true,
+      "size_bytes": 6776,
+      "sha256": "fedea90e050e8cb157118dc2317322484aa3003b929d3abdad3fa894b31e41ac"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 85817,
+      "sha256": "d8ce275075888c5478544cd50c0aac05878932a27dde65703ec2bf1c5c62ffb9"
+    },
+    {
+      "path": "research/paper_evaluation_matrix_contract.md",
+      "exists": true,
+      "size_bytes": 3610,
+      "sha256": "6b4cb016d6bf5b1e6657a406365bfabd97355e09db0deb926c4d6f0eceabbf7b"
+    },
+    {
+      "path": "research/loop_1z_paper_evaluation_matrix.md",
+      "exists": true,
+      "size_bytes": 3962,
+      "sha256": "0e7991fbfb48369c824f3fcda3aadc54919cbcc30f39fdb95585469187e2057b"
+    },
+    {
+      "path": "research/results/paper_evaluation_matrix_20260705.json",
+      "exists": true,
+      "size_bytes": 18377,
+      "sha256": "0f9eeb8a105eedba9f81fc27f1371e8a4c19efa77d20ffdcd13ce2ee41117abb"
+    },
+    {
+      "path": "research/results/paper_evaluation_matrix_20260705.md",
+      "exists": true,
+      "size_bytes": 8434,
+      "sha256": "3a572eed129d011dff8ded96b25a3f24559cd260c8edc518e8ea768c29b56517"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 5858,
+      "sha256": "b91b190b86e46de5d343b2c3a27f11db24821338feb08cde63d4a1eb4f9110ce"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 15716,
+      "sha256": "c48ef4f5e24fa1464cd464533b029e138c523d0e6ba9c217254978ca876ee83f"
+    },
+    {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 11395,
+      "sha256": "b491aeee1fa5761396c4e86bfc755f847c6429b4250755f2da58322ccddda4a8"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 21556,
+      "sha256": "1a5a38692c7eda2ab0c6f3edd8bec58a3476767f9b2f200bd5885a50ea1d5ae7"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 9636,
+      "sha256": "18255e2bfda85d5a6de136f16a366f2756934d5f1d64d01368b0495e0b996390"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 9505,
+      "sha256": "8f09334410200faa133135cfb0fa9ed70415a4a6317b5febda2d3b7246a75b38"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 39943,
+      "sha256": "c677e792266b8e29984dc3fcb2f60d84b2228da528c5738d8f392227ed98de52"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 37093,
+      "sha256": "65487864e0d7154eadf156472a1226c2e894e7c250112fa8ba3befb3dd1c6420"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 142556,
+      "sha256": "066e5cb1f5d334bbb353ea91acb75b7fb6df8c11c4d937e13a7397de0826971c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/build_paper_evaluation_matrix.py",
+      "exists": true,
+      "size_bytes": 20599,
+      "sha256": "db4706390d01798661b4805b98d29a299aac89262cc73a0c6b0248c7db3c5f56"
+    },
+    {
+      "path": "scripts/validate_paper_evaluation_matrix.py",
+      "exists": true,
+      "size_bytes": 6776,
+      "sha256": "fedea90e050e8cb157118dc2317322484aa3003b929d3abdad3fa894b31e41ac"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 85817,
+      "sha256": "d8ce275075888c5478544cd50c0aac05878932a27dde65703ec2bf1c5c62ffb9"
+    },
+    {
+      "path": "research/paper_evaluation_matrix_contract.md",
+      "exists": true,
+      "size_bytes": 3610,
+      "sha256": "6b4cb016d6bf5b1e6657a406365bfabd97355e09db0deb926c4d6f0eceabbf7b"
+    },
+    {
+      "path": "research/loop_1z_paper_evaluation_matrix.md",
+      "exists": true,
+      "size_bytes": 3962,
+      "sha256": "0e7991fbfb48369c824f3fcda3aadc54919cbcc30f39fdb95585469187e2057b"
+    },
+    {
+      "path": "research/results/paper_evaluation_matrix_20260705.json",
+      "exists": true,
+      "size_bytes": 18377,
+      "sha256": "0f9eeb8a105eedba9f81fc27f1371e8a4c19efa77d20ffdcd13ce2ee41117abb"
+    },
+    {
+      "path": "research/results/paper_evaluation_matrix_20260705.md",
+      "exists": true,
+      "size_bytes": 8434,
+      "sha256": "3a572eed129d011dff8ded96b25a3f24559cd260c8edc518e8ea768c29b56517"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 5858,
+      "sha256": "b91b190b86e46de5d343b2c3a27f11db24821338feb08cde63d4a1eb4f9110ce"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 15716,
+      "sha256": "c48ef4f5e24fa1464cd464533b029e138c523d0e6ba9c217254978ca876ee83f"
+    },
+    {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 11395,
+      "sha256": "b491aeee1fa5761396c4e86bfc755f847c6429b4250755f2da58322ccddda4a8"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 21556,
+      "sha256": "1a5a38692c7eda2ab0c6f3edd8bec58a3476767f9b2f200bd5885a50ea1d5ae7"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 9636,
+      "sha256": "18255e2bfda85d5a6de136f16a366f2756934d5f1d64d01368b0495e0b996390"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 9505,
+      "sha256": "8f09334410200faa133135cfb0fa9ed70415a4a6317b5febda2d3b7246a75b38"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 39943,
+      "sha256": "c677e792266b8e29984dc3fcb2f60d84b2228da528c5738d8f392227ed98de52"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 37093,
+      "sha256": "65487864e0d7154eadf156472a1226c2e894e7c250112fa8ba3befb3dd1c6420"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 142556,
+      "sha256": "066e5cb1f5d334bbb353ea91acb75b7fb6df8c11c4d937e13a7397de0826971c"
+    }
+  ]
+}

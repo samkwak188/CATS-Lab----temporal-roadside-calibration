@@ -1,0 +1,441 @@
+{
+  "track_source": "data/annotations/vehicle_tracks.chiangmai_intersection_probe.json",
+  "homography_sources": [
+    "outputs/homography/chiangmai_intersection_homography.json",
+    "outputs/homography/chiangmai_intersection_homography_t13.json"
+  ],
+  "reference_homography": "outputs/homography/chiangmai_intersection_homography.json",
+  "longitudinal_axis_world": [
+    0.0,
+    1.0
+  ],
+  "track_units": {
+    "image": "pixels",
+    "time": "seconds",
+    "world": "meters_ASSUMED_SCALE"
+  },
+  "homography_analyses": [
+    {
+      "path": "outputs/homography/chiangmai_intersection_homography.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.chiangmai_intersection.json",
+      "tracks": [
+        {
+          "track_id": "in_quad_probe",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                160.0,
+                965.0
+              ],
+              "world_point": [
+                0.7660208031159902,
+                0.18949524707313106
+              ],
+              "longitudinal_position_world_units": 0.18949524707313106
+            },
+            {
+              "time_sec": 0.5,
+              "image_point": [
+                250.0,
+                945.0
+              ],
+              "world_point": [
+                1.7322381061246725,
+                0.42851432568716724
+              ],
+              "longitudinal_position_world_units": 0.42851432568716724
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                340.0,
+                922.0
+              ],
+              "world_point": [
+                2.9853572717289345,
+                0.8075224154089514
+              ],
+              "longitudinal_position_world_units": 0.8075224154089514
+            },
+            {
+              "time_sec": 1.5,
+              "image_point": [
+                430.0,
+                898.0
+              ],
+              "world_point": [
+                4.7232443158531465,
+                1.3609874141437976
+              ],
+              "longitudinal_position_world_units": 1.3609874141437976
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                520.0,
+                872.0
+              ],
+              "world_point": [
+                7.342905834067144,
+                2.2651872636854207
+              ],
+              "longitudinal_position_world_units": 2.2651872636854207
+            },
+            {
+              "time_sec": 2.5,
+              "image_point": [
+                610.0,
+                845.0
+              ],
+              "world_point": [
+                11.80447012095358,
+                3.8521111312026197
+              ],
+              "longitudinal_position_world_units": 3.8521111312026197
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 0.5,
+              "mid_time_sec": 0.25,
+              "speed_world_units_per_sec": 1.9906843010129704,
+              "longitudinal_speed_world_units_per_sec": 0.47803815722807236
+            },
+            {
+              "start_time_sec": 0.5,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.75,
+              "speed_world_units_per_sec": 2.6183619117908643,
+              "longitudinal_speed_world_units_per_sec": 0.7580161794435684
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 1.5,
+              "mid_time_sec": 1.25,
+              "speed_world_units_per_sec": 3.6477800827129663,
+              "longitudinal_speed_world_units_per_sec": 1.1069299974696925
+            },
+            {
+              "start_time_sec": 1.5,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.75,
+              "speed_world_units_per_sec": 5.542636137406951,
+              "longitudinal_speed_world_units_per_sec": 1.808399699083246
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 2.5,
+              "mid_time_sec": 2.25,
+              "speed_world_units_per_sec": 9.470772565597004,
+              "longitudinal_speed_world_units_per_sec": 3.173847735034398
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.25,
+              "end_mid_time_sec": 0.75,
+              "acceleration_world_units_per_sec2": 1.2553552215557877,
+              "longitudinal_acceleration_world_units_per_sec2": 0.559956044430992
+            },
+            {
+              "start_mid_time_sec": 0.75,
+              "end_mid_time_sec": 1.25,
+              "acceleration_world_units_per_sec2": 2.058836341844204,
+              "longitudinal_acceleration_world_units_per_sec2": 0.6978276360522482
+            },
+            {
+              "start_mid_time_sec": 1.25,
+              "end_mid_time_sec": 1.75,
+              "acceleration_world_units_per_sec2": 3.7897121093879687,
+              "longitudinal_acceleration_world_units_per_sec2": 1.4029394032271072
+            },
+            {
+              "start_mid_time_sec": 1.75,
+              "end_mid_time_sec": 2.25,
+              "acceleration_world_units_per_sec2": 7.856272856380107,
+              "longitudinal_acceleration_world_units_per_sec2": 2.730896071902304
+            }
+          ],
+          "summary": {
+            "sample_count": 6,
+            "duration_sec": 2.5,
+            "path_length_world_units": 11.635117499260378,
+            "mean_speed_world_units_per_sec": 4.654046999704152,
+            "max_speed_world_units_per_sec": 9.470772565597004,
+            "mean_longitudinal_speed_world_units_per_sec": 1.4650463536517955,
+            "mean_abs_acceleration_world_units_per_sec2": 3.7400441322920166,
+            "max_abs_acceleration_world_units_per_sec2": 7.856272856380107,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 1.347904788903163,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 2.730896071902304
+          }
+        }
+      ],
+      "pairwise_ttc_thw": []
+    },
+    {
+      "path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.chiangmai_intersection.t13.json",
+      "tracks": [
+        {
+          "track_id": "in_quad_probe",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                160.0,
+                965.0
+              ],
+              "world_point": [
+                1.0262401688279172,
+                -0.4338731319268188
+              ],
+              "longitudinal_position_world_units": -0.4338731319268188
+            },
+            {
+              "time_sec": 0.5,
+              "image_point": [
+                250.0,
+                945.0
+              ],
+              "world_point": [
+                1.9162239595334802,
+                -0.25094230917588334
+              ],
+              "longitudinal_position_world_units": -0.25094230917588334
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                340.0,
+                922.0
+              ],
+              "world_point": [
+                3.0552832453728342,
+                0.03944093974635483
+              ],
+              "longitudinal_position_world_units": 0.03944093974635483
+            },
+            {
+              "time_sec": 1.5,
+              "image_point": [
+                430.0,
+                898.0
+              ],
+              "world_point": [
+                4.603889697603513,
+                0.45665044271973687
+              ],
+              "longitudinal_position_world_units": 0.45665044271973687
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                520.0,
+                872.0
+              ],
+              "world_point": [
+                6.86775555300009,
+                1.1218590143675071
+              ],
+              "longitudinal_position_world_units": 1.1218590143675071
+            },
+            {
+              "time_sec": 2.5,
+              "image_point": [
+                610.0,
+                845.0
+              ],
+              "world_point": [
+                10.53625145029861,
+                2.235860470249677
+              ],
+              "longitudinal_position_world_units": 2.235860470249677
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 0.5,
+              "mid_time_sec": 0.25,
+              "speed_world_units_per_sec": 1.8171789495049488,
+              "longitudinal_speed_world_units_per_sec": 0.36586164550187095
+            },
+            {
+              "start_time_sec": 0.5,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.75,
+              "speed_world_units_per_sec": 2.350981486878613,
+              "longitudinal_speed_world_units_per_sec": 0.5807664978444763
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 1.5,
+              "mid_time_sec": 1.25,
+              "speed_world_units_per_sec": 3.207644439935191,
+              "longitudinal_speed_world_units_per_sec": 0.8344190059467641
+            },
+            {
+              "start_time_sec": 1.5,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.75,
+              "speed_world_units_per_sec": 4.719148675354122,
+              "longitudinal_speed_world_units_per_sec": 1.3304171432955405
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 2.5,
+              "mid_time_sec": 2.25,
+              "speed_world_units_per_sec": 7.667818827333799,
+              "longitudinal_speed_world_units_per_sec": 2.22800291176434
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.25,
+              "end_mid_time_sec": 0.75,
+              "acceleration_world_units_per_sec2": 1.0676050747473282,
+              "longitudinal_acceleration_world_units_per_sec2": 0.42980970468521074
+            },
+            {
+              "start_mid_time_sec": 0.75,
+              "end_mid_time_sec": 1.25,
+              "acceleration_world_units_per_sec2": 1.7133259061131563,
+              "longitudinal_acceleration_world_units_per_sec2": 0.5073050162045756
+            },
+            {
+              "start_mid_time_sec": 1.25,
+              "end_mid_time_sec": 1.75,
+              "acceleration_world_units_per_sec2": 3.023008470837861,
+              "longitudinal_acceleration_world_units_per_sec2": 0.9919962746975528
+            },
+            {
+              "start_mid_time_sec": 1.75,
+              "end_mid_time_sec": 2.25,
+              "acceleration_world_units_per_sec2": 5.897340303959355,
+              "longitudinal_acceleration_world_units_per_sec2": 1.7951715369375991
+            }
+          ],
+          "summary": {
+            "sample_count": 6,
+            "duration_sec": 2.5,
+            "path_length_world_units": 9.881386189503337,
+            "mean_speed_world_units_per_sec": 3.9525544758013345,
+            "max_speed_world_units_per_sec": 7.667818827333799,
+            "mean_longitudinal_speed_world_units_per_sec": 1.0678934408705985,
+            "mean_abs_acceleration_world_units_per_sec2": 2.9253199389144253,
+            "max_abs_acceleration_world_units_per_sec2": 5.897340303959355,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.9310706331312346,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 1.7951715369375991
+          }
+        }
+      ],
+      "pairwise_ttc_thw": []
+    }
+  ],
+  "sensitivity_vs_reference": [
+    {
+      "path": "outputs/homography/chiangmai_intersection_homography.json",
+      "track_comparisons": [
+        {
+          "track_id": "in_quad_probe",
+          "position_rmse_world_units": 0.0,
+          "max_position_error_world_units": 0.0,
+          "mean_speed_delta_world_units_per_sec": 0.0
+        }
+      ],
+      "overall_position_rmse_world_units": 0.0,
+      "max_position_error_world_units": 0.0,
+      "max_abs_mean_speed_delta_world_units_per_sec": 0.0
+    },
+    {
+      "path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "track_comparisons": [
+        {
+          "track_id": "in_quad_probe",
+          "position_rmse_world_units": 1.1642119019523978,
+          "max_position_error_world_units": 2.054420793223404,
+          "mean_speed_delta_world_units_per_sec": -0.7014925239028171
+        }
+      ],
+      "overall_position_rmse_world_units": 1.1642119019523978,
+      "max_position_error_world_units": 2.054420793223404,
+      "max_abs_mean_speed_delta_world_units_per_sec": 0.7014925239028171
+    }
+  ],
+  "warnings": [
+    "outputs/homography/chiangmai_intersection_homography_t13.json: max mean-speed delta 0.701493 exceeds 0.500000",
+    "outputs/homography/chiangmai_intersection_homography_t13.json: position RMSE 1.164212 exceeds 0.500000"
+  ],
+  "interpretation_note": "Feature changes quantify sensitivity to calibration assumptions. Synthetic perturbation results are software and metric checks, not real-world calibration evidence.",
+  "provenance": {
+    "created_utc": "2026-07-05T22:43:06.940054+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/analyze_trajectory_sensitivity.py",
+      "--tracks",
+      "data/annotations/vehicle_tracks.chiangmai_intersection_probe.json",
+      "--homographies",
+      "outputs/homography/chiangmai_intersection_homography.json",
+      "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "--output",
+      "outputs/trajectory_sensitivity/chiangmai_intersection_sensitivity.json",
+      "--longitudinal-axis",
+      "0",
+      "1",
+      "--warn-speed-delta",
+      "0.5",
+      "--warn-position-rmse",
+      "0.5"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/analyze_trajectory_sensitivity.py",
+      "exists": true,
+      "size_bytes": 21002,
+      "sha256": "6d5c0c8b427839ae7f64e9eee8c047b5c31579f3d68791c6b890aaf6b3cbc490"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "data/annotations/vehicle_tracks.chiangmai_intersection_probe.json",
+        "exists": true,
+        "size_bytes": 987,
+        "sha256": "01264e6396218af996cab0e4e0bcf919680c848b8cbe5b5eb2605f0dcb7fa54c"
+      },
+      {
+        "path": "outputs/homography/chiangmai_intersection_homography.json",
+        "exists": true,
+        "size_bytes": 2490,
+        "sha256": "7a0073fabb0896801ab012a5641b5df1b27aaef944fe98afe485e76c4b36e9ab"
+      },
+      {
+        "path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+        "exists": true,
+        "size_bytes": 2514,
+        "sha256": "02cf3d9937ed02ad1f2dce6348010d19d2580be6f0aecaa76a8732e1ceba56ef"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/trajectory_sensitivity/chiangmai_intersection_sensitivity.json"
+    ],
+    "extra": {
+      "longitudinal_axis_world": [
+        0.0,
+        1.0
+      ],
+      "warn_speed_delta": 0.5,
+      "warn_position_rmse": 0.5
+    }
+  }
+}

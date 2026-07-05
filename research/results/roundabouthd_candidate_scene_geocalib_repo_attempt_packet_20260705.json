@@ -1,0 +1,358 @@
+{
+  "date": "2026-07-05",
+  "packet_type": "external_repo_attempt_packet",
+  "packet_status": "template_ready",
+  "method_id": "geocalib",
+  "scene_id": "roundabouthd_candidate_scene",
+  "claim_level": 0,
+  "claim_boundary": "Intrinsics and gravity evidence only unless paired with road-plane homography, pose, or map evidence.",
+  "baseline_config_version": "2026-07-05",
+  "source_attempt_note": "research/results/geocalib_attempt_20260705.md",
+  "dependency_install_approval": "pending",
+  "install_status": "not_started",
+  "readiness": {
+    "path": "research/results/first_wave_baseline_readiness_20260705.json",
+    "sha256": "445849fd0bcad2bc806c77fd732b9fdf74ca721d9a5b2d10eb31e204bcab59db",
+    "overall_packet_status": "ready",
+    "method_packet_status": "ready_for_scene_specific_planning",
+    "method_execution_status": "blocked_until_scene_and_install",
+    "repo_url": "https://github.com/cvg/GeoCalib",
+    "paper_url": "https://arxiv.org/abs/2409.06704",
+    "source_urls": [
+      "https://github.com/cvg/GeoCalib",
+      "https://arxiv.org/abs/2409.06704"
+    ],
+    "required_record_fields": [
+      "repo commit hash",
+      "Python and PyTorch versions",
+      "checkpoint/model source and hash",
+      "camera model",
+      "shared intrinsics setting",
+      "intrinsics",
+      "gravity or horizon output",
+      "confidence or uncertainty output when available"
+    ],
+    "minimum_output_requirements": [
+      "output JSON from scripts/run_external_baseline.py",
+      "camera model used for inference",
+      "intrinsics or focal/FoV representation",
+      "gravity, horizon, or up-vector output when available",
+      "confidence or uncertainty output when available",
+      "frame list and frame hashes",
+      "repo commit hash and checkpoint/model hash",
+      "validated repo attempt note with --require-output"
+    ],
+    "expected_outputs": [
+      "{output_dir}/geocalib_results.json",
+      "{output_dir}/frame_list.txt",
+      "research/run_manifests/{scene_id}_geocalib_external_attempt_manifest.json",
+      "{attempt_note}"
+    ],
+    "forbidden_claims_until_validated": [
+      "installed",
+      "attempted",
+      "run",
+      "reproduced",
+      "validated locally",
+      "outperforms baseline"
+    ]
+  },
+  "artifact_paths": {
+    "scene_intake_bundle": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+    "scene_card": "data/scenes/roundabouthd_candidate_scene.json",
+    "frame_manifest": "data/frames/roundabouthd_candidate_scene/manifest.json",
+    "run_plan_json": "research/results/roundabouthd_candidate_scene_geocalib_run_plan.json",
+    "result_json": "outputs/geocalib/roundabouthd_candidate_scene/geocalib_results.json",
+    "frame_list": "outputs/geocalib/roundabouthd_candidate_scene/frame_list.txt",
+    "run_manifest": "research/run_manifests/roundabouthd_candidate_scene_geocalib_external_attempt_manifest.json",
+    "attempt_note": "research/results/roundabouthd_candidate_scene_geocalib_attempt_20260705.md"
+  },
+  "artifact_records": {
+    "scene_intake_bundle": {
+      "path": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+      "exists": false
+    },
+    "scene_card": {
+      "path": "data/scenes/roundabouthd_candidate_scene.json",
+      "exists": false
+    },
+    "frame_manifest": {
+      "path": "data/frames/roundabouthd_candidate_scene/manifest.json",
+      "exists": false
+    },
+    "run_plan_json": {
+      "path": "research/results/roundabouthd_candidate_scene_geocalib_run_plan.json",
+      "exists": false
+    },
+    "result_json": {
+      "path": "outputs/geocalib/roundabouthd_candidate_scene/geocalib_results.json",
+      "exists": false
+    },
+    "frame_list": {
+      "path": "outputs/geocalib/roundabouthd_candidate_scene/frame_list.txt",
+      "exists": false
+    },
+    "run_manifest": {
+      "path": "research/run_manifests/roundabouthd_candidate_scene_geocalib_external_attempt_manifest.json",
+      "exists": false
+    },
+    "attempt_note": {
+      "path": "research/results/roundabouthd_candidate_scene_geocalib_attempt_20260705.md",
+      "exists": false
+    }
+  },
+  "record_fields": {
+    "repo commit hash": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "Python and PyTorch versions": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "checkpoint/model source and hash": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "camera model": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "shared intrinsics setting": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "intrinsics": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "gravity or horizon output": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    },
+    "confidence or uncertainty output when available": {
+      "status": "pending_completed_attempt",
+      "value": ""
+    }
+  },
+  "minimum_output_requirements_satisfied": [
+    {
+      "requirement": "output JSON from scripts/run_external_baseline.py",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "camera model used for inference",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "intrinsics or focal/FoV representation",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "gravity, horizon, or up-vector output when available",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "confidence or uncertainty output when available",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "frame list and frame hashes",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "repo commit hash and checkpoint/model hash",
+      "status": "pending_completed_attempt"
+    },
+    {
+      "requirement": "validated repo attempt note with --require-output",
+      "status": "pending_completed_attempt"
+    }
+  ],
+  "forbidden_claims_scan": {
+    "status": "pending_completed_attempt",
+    "source": "claim wording must be checked before this packet can support a completed attempt claim"
+  },
+  "completion_checklist": [
+    {
+      "gate": "readiness_packet",
+      "required_evidence": "method packet exists in first-wave readiness JSON",
+      "current_status": "satisfied"
+    },
+    {
+      "gate": "scene_intake",
+      "required_evidence": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "scene_card",
+      "required_evidence": "data/scenes/roundabouthd_candidate_scene.json",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "frame_manifest",
+      "required_evidence": "data/frames/roundabouthd_candidate_scene/manifest.json",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "run_plan",
+      "required_evidence": "research/results/roundabouthd_candidate_scene_geocalib_run_plan.json",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "method_output",
+      "required_evidence": "outputs/geocalib/roundabouthd_candidate_scene/geocalib_results.json",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "frame_list",
+      "required_evidence": "outputs/geocalib/roundabouthd_candidate_scene/frame_list.txt",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "run_manifest",
+      "required_evidence": "research/run_manifests/roundabouthd_candidate_scene_geocalib_external_attempt_manifest.json",
+      "current_status": "pending_until_file_exists"
+    },
+    {
+      "gate": "repo_attempt_note",
+      "required_evidence": "research/results/roundabouthd_candidate_scene_geocalib_attempt_20260705.md",
+      "current_status": "pending_until_validated_with_require_output"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "output JSON from scripts/run_external_baseline.py",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "camera model used for inference",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "intrinsics or focal/FoV representation",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "gravity, horizon, or up-vector output when available",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "confidence or uncertainty output when available",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "frame list and frame hashes",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "repo commit hash and checkpoint/model hash",
+      "current_status": "pending_completed_attempt"
+    },
+    {
+      "gate": "method_minimum_output",
+      "required_evidence": "validated repo attempt note with --require-output",
+      "current_status": "pending_completed_attempt"
+    }
+  ],
+  "attempt_record_template": {
+    "common_fields": [
+      "repo commit hash or tag",
+      "dependency versions",
+      "checkpoint or model source",
+      "checkpoint or model hash",
+      "exact command",
+      "scene ID",
+      "frame manifest path",
+      "output JSON path",
+      "run manifest path",
+      "validated repo attempt note path"
+    ],
+    "method_specific_fields": [
+      "repo commit hash",
+      "Python and PyTorch versions",
+      "checkpoint/model source and hash",
+      "camera model",
+      "shared intrinsics setting",
+      "intrinsics",
+      "gravity or horizon output",
+      "confidence or uncertainty output when available"
+    ]
+  },
+  "validation_commands": [
+    "python3 scripts/validate_repo_attempt_note.py --note research/results/roundabouthd_candidate_scene_geocalib_attempt_20260705.md",
+    "python3 scripts/validate_repo_attempt_note.py --note research/results/roundabouthd_candidate_scene_geocalib_attempt_20260705.md --require-output",
+    "python3 scripts/validate_repo_attempt_packet.py --packet research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+    "python3 scripts/validate_repo_attempt_packet.py --packet research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json --require-complete"
+  ],
+  "claim_policy": {
+    "packet_claim_level": 0,
+    "pre_completion_claim": "attempt packet template only; no local execution is proven by this packet before artifacts exist",
+    "completion_claim_ceiling": "locally attempted external baseline; reproduction, superiority, and calibration-quality claims require comparison evidence"
+  },
+  "files": {
+    "readiness_json": {
+      "path": "research/results/first_wave_baseline_readiness_20260705.json",
+      "exists": true,
+      "size_bytes": 18278,
+      "sha256": "445849fd0bcad2bc806c77fd732b9fdf74ca721d9a5b2d10eb31e204bcab59db"
+    }
+  },
+  "provenance": {
+    "created_utc": "2026-07-05T17:18:16.737983+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/build_repo_attempt_packet.py",
+      "--readiness-json",
+      "research/results/first_wave_baseline_readiness_20260705.json",
+      "--method",
+      "geocalib",
+      "--scene-id",
+      "roundabouthd_candidate_scene",
+      "--output-json",
+      "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+      "--output-md",
+      "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/build_repo_attempt_packet.py",
+      "exists": true,
+      "size_bytes": 17386,
+      "sha256": "d8b6f9c4a71b5ef72f16ee532c8ff74b810d2ceeae7646279342b396899aae42"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "research/results/first_wave_baseline_readiness_20260705.json",
+        "exists": true,
+        "size_bytes": 18278,
+        "sha256": "445849fd0bcad2bc806c77fd732b9fdf74ca721d9a5b2d10eb31e204bcab59db"
+      }
+    ],
+    "declared_outputs": [
+      "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+      "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.md"
+    ],
+    "extra": {
+      "packet_type": "external_repo_attempt_packet",
+      "packet_status": "template_ready",
+      "method_id": "geocalib",
+      "scene_id": "roundabouthd_candidate_scene"
+    }
+  }
+}

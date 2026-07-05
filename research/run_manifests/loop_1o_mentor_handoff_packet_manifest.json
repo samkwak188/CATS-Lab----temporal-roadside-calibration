@@ -1,0 +1,166 @@
+{
+  "created_utc": "2026-07-05T01:44:12.979528+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "handoff packet generator, regression fixtures, workflow documentation, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1O mentor handoff packet",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/build_handoff_packet.py",
+      "exists": true,
+      "size_bytes": 12547,
+      "sha256": "e353b57903732104fe27ab47b5c84c5ee021318afc7572f3a0a1067bfbaec30c"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 29427,
+      "sha256": "e2b7eed29860c14b35e32e10eab25248d00a3b26279d021fb8f50bcb38457565"
+    },
+    {
+      "path": "research/handoff_packet_contract.md",
+      "exists": true,
+      "size_bytes": 2704,
+      "sha256": "7b7ed174e8f80b9de64b488f0d8d170246366b1579a01a3b5320005b4ee7bc16"
+    },
+    {
+      "path": "research/loop_1o_mentor_handoff_packet.md",
+      "exists": true,
+      "size_bytes": 2056,
+      "sha256": "5af76c6c0e7b82a3b400d03029185f10c30bdd2deed8c04d6b57de26f4b4ea10"
+    },
+    {
+      "path": "research/scene_readiness_contract.md",
+      "exists": true,
+      "size_bytes": 3431,
+      "sha256": "7225c573d12a2ae5ee51f5ef101eeaa85e8f3ebc792eb28383c2c83858b584f2"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 13860,
+      "sha256": "d7f1ab3d78b87e3e15d4c55e29a845722a5936673b7a37cf0377f69a3646b144"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 10684,
+      "sha256": "dcccd084cd59c65679ec032a1e3bdac32aaa9c21bcaeedf1e77db4cccb4d4c6c"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3611,
+      "sha256": "a486b9110ff5defffda607f3b013d8284ff64808abdcfce0ab18cdc5ce4752c1"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 6080,
+      "sha256": "f2671520ca9582c2f38c3245948306d03d762f752fd40a2831fb5adfab6e4d9e"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 4906,
+      "sha256": "ae97804234689ebc44a21ebee7d86ec1b6b03def0f78a7f3424a796da481cb1a"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 24026,
+      "sha256": "ffaf5da14a2d2e89b394fec90f8ff8ec8d2157b61b286d781cae052ecf3c81ce"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 69392,
+      "sha256": "115ace4c74d3cbc0497b9b8d8933072a09dd0d9e2aec89e68d4afd45c8a7166c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/build_handoff_packet.py",
+      "exists": true,
+      "size_bytes": 12547,
+      "sha256": "e353b57903732104fe27ab47b5c84c5ee021318afc7572f3a0a1067bfbaec30c"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 29427,
+      "sha256": "e2b7eed29860c14b35e32e10eab25248d00a3b26279d021fb8f50bcb38457565"
+    },
+    {
+      "path": "research/handoff_packet_contract.md",
+      "exists": true,
+      "size_bytes": 2704,
+      "sha256": "7b7ed174e8f80b9de64b488f0d8d170246366b1579a01a3b5320005b4ee7bc16"
+    },
+    {
+      "path": "research/loop_1o_mentor_handoff_packet.md",
+      "exists": true,
+      "size_bytes": 2056,
+      "sha256": "5af76c6c0e7b82a3b400d03029185f10c30bdd2deed8c04d6b57de26f4b4ea10"
+    },
+    {
+      "path": "research/scene_readiness_contract.md",
+      "exists": true,
+      "size_bytes": 3431,
+      "sha256": "7225c573d12a2ae5ee51f5ef101eeaa85e8f3ebc792eb28383c2c83858b584f2"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 13860,
+      "sha256": "d7f1ab3d78b87e3e15d4c55e29a845722a5936673b7a37cf0377f69a3646b144"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 10684,
+      "sha256": "dcccd084cd59c65679ec032a1e3bdac32aaa9c21bcaeedf1e77db4cccb4d4c6c"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3611,
+      "sha256": "a486b9110ff5defffda607f3b013d8284ff64808abdcfce0ab18cdc5ce4752c1"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 6080,
+      "sha256": "f2671520ca9582c2f38c3245948306d03d762f752fd40a2831fb5adfab6e4d9e"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 4906,
+      "sha256": "ae97804234689ebc44a21ebee7d86ec1b6b03def0f78a7f3424a796da481cb1a"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 24026,
+      "sha256": "ffaf5da14a2d2e89b394fec90f8ff8ec8d2157b61b286d781cae052ecf3c81ce"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 69392,
+      "sha256": "115ace4c74d3cbc0497b9b8d8933072a09dd0d9e2aec89e68d4afd45c8a7166c"
+    }
+  ]
+}

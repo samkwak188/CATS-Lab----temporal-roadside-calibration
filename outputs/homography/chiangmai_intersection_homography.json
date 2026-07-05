@@ -1,0 +1,87 @@
+{
+  "source_points": "data/annotations/homography_points.chiangmai_intersection.json",
+  "method": "ransac",
+  "ransac_threshold": 3.0,
+  "homography_img_to_world": [
+    [
+      -0.00935850523564352,
+      -0.0071077254954254555,
+      7.656204979489122
+    ],
+    [
+      0.0012451620876771732,
+      0.014262765731574905,
+      -14.135985591738683
+    ],
+    [
+      0.0007068401213117056,
+      -0.0021005726178517335,
+      1.0
+    ]
+  ],
+  "num_points": 4,
+  "num_inliers": 4,
+  "mean_reprojection_error_world_units": 6.2948647290095645e-15,
+  "max_reprojection_error_world_units": 1.390219125818473e-14,
+  "per_point_errors": [
+    1.7422347876322926e-15,
+    5.329070518200751e-15,
+    1.390219125818473e-14,
+    4.2059623520204824e-15
+  ],
+  "inlier_mask": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "warp_output": "outputs/homography/chiangmai_intersection_bev.png",
+  "provenance": {
+    "created_utc": "2026-07-05T22:34:47.669024+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/compute_homography.py",
+      "--points",
+      "data/annotations/homography_points.chiangmai_intersection.json",
+      "--output",
+      "outputs/homography/chiangmai_intersection_homography.json"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/compute_homography.py",
+      "exists": true,
+      "size_bytes": 5083,
+      "sha256": "3cc85cf2c3617e5a292b87b833a07e2782ea94251250a6bc581de27a7afe0106"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "data/annotations/homography_points.chiangmai_intersection.json",
+        "exists": true,
+        "size_bytes": 1017,
+        "sha256": "e267d3e6ad6a0685323fb97a40d53c66681b4aeb7c2a51673ef8200f9306c2c6"
+      },
+      {
+        "path": "data/frames/chiangmai_intersection/frame_000002.png",
+        "exists": true,
+        "size_bytes": 2450989,
+        "sha256": "4a95a6304228729238d39a9520f2a9da77d7845e08e299ae6053ccc60f254e64"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/homography/chiangmai_intersection_homography.json",
+      "outputs/homography/chiangmai_intersection_bev.png"
+    ],
+    "extra": {
+      "method": "ransac",
+      "ransac_threshold": 3.0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "description": "Invalid example used to verify that homography point validation catches degenerate annotations.",
+  "image_points": [
+    [100.0, 100.0],
+    [200.0, 200.0],
+    [300.0, 300.0],
+    [400.0, 400.0]
+  ],
+  "world_points": [
+    [0.0, 0.0],
+    [1.0, 1.0],
+    [2.0, 2.0],
+    [3.0, 3.0]
+  ],
+  "notes": "All points are collinear, so this file should fail validation."
+}
+

@@ -1,0 +1,37 @@
+{
+  "description": "Synthetic two-vehicle image tracks for downstream homography sensitivity checks. These are not real traffic observations.",
+  "units": {
+    "image": "pixels",
+    "time": "seconds",
+    "world": "meters_or_arbitrary_bev_units"
+  },
+  "tracks": [
+    {
+      "track_id": "synthetic_follower",
+      "samples": [
+        {"time_sec": 0.0, "image_point": [260.0, 360.0]},
+        {"time_sec": 1.0, "image_point": [280.0, 385.0]},
+        {"time_sec": 2.0, "image_point": [300.0, 410.0]},
+        {"time_sec": 3.0, "image_point": [320.0, 435.0]},
+        {"time_sec": 4.0, "image_point": [340.0, 460.0]}
+      ]
+    },
+    {
+      "track_id": "synthetic_leader",
+      "samples": [
+        {"time_sec": 0.0, "image_point": [320.0, 420.0]},
+        {"time_sec": 1.0, "image_point": [338.0, 443.0]},
+        {"time_sec": 2.0, "image_point": [356.0, 466.0]},
+        {"time_sec": 3.0, "image_point": [374.0, 489.0]},
+        {"time_sec": 4.0, "image_point": [392.0, 512.0]}
+      ]
+    }
+  ],
+  "pairwise_ttc": [
+    {
+      "follower_track_id": "synthetic_follower",
+      "leader_track_id": "synthetic_leader"
+    }
+  ],
+  "notes": "Use this fixture only to verify that speed, acceleration, THW, and TTC calculations respond to homography changes."
+}

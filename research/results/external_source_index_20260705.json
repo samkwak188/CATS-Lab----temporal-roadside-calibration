@@ -1,0 +1,989 @@
+{
+  "date": "2026-07-05",
+  "registry_version": "2026-07-05",
+  "registry_checked_date": "2026-07-05",
+  "scope": "camera calibration, roadside traffic video, cooperative perception datasets, and challenge sources for the CATS lab calibration research workflow",
+  "validation_status": "ready",
+  "validation_errors": [],
+  "validation_warnings": [],
+  "summary": {
+    "source_count": 12,
+    "decision_counts": {
+      "blocked_until_access_approval": 1,
+      "defer_to_multimodal_branch": 2,
+      "defer_until_line_branch": 1,
+      "run_first_after_real_frames": 1,
+      "run_preview_after_intrinsics_baselines": 1,
+      "run_second_after_geocalib": 1,
+      "track_not_first_wave": 1,
+      "use_as_validation_warning": 1,
+      "use_if_map_alignment_exists": 1,
+      "watch_and_defer": 1,
+      "watchlist_only": 1
+    },
+    "category_counts": {
+      "cctv_to_satellite_workflow": 1,
+      "challenge_report_validation_caution": 1,
+      "conference_challenge_watchlist": 1,
+      "line_transformer_calibration": 1,
+      "model_agnostic_intrinsics": 1,
+      "multi_resolution_multimodal_dataset": 1,
+      "multi_view_video_calibration": 1,
+      "public_multicamera_traffic_dataset": 1,
+      "roadside_cooperative_perception_dataset": 2,
+      "single_image_intrinsics_gravity": 1,
+      "traffic_specific_vanishing_points": 1
+    },
+    "source_type_counts": {
+      "challenge_page": 1,
+      "data_archive": 1,
+      "dataset_page": 1,
+      "github_repo": 8,
+      "paper": 8,
+      "project_report": 1
+    },
+    "first_wave_sources": [
+      "geocalib",
+      "anycalib",
+      "deep_vp"
+    ],
+    "currently_blocked_sources": [
+      "roundabouthd"
+    ],
+    "highest_readiness": [
+      {
+        "id": "anycalib",
+        "name": "AnyCalib",
+        "score": 20
+      },
+      {
+        "id": "geocalib",
+        "name": "GeoCalib",
+        "score": 20
+      },
+      {
+        "id": "deep_vp",
+        "name": "deep_vp",
+        "score": 17
+      },
+      {
+        "id": "drivex_tumtraf_bev_fusion_2026",
+        "name": "Camera and LiDAR BEV Fusion for Cooperative 3D Object Detection on TUMTraf V2X",
+        "score": 17
+      },
+      {
+        "id": "roundabouthd",
+        "name": "RoundaboutHD",
+        "score": 17
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "geocalib",
+      "name": "GeoCalib",
+      "category": "single_image_intrinsics_gravity",
+      "source_types": [
+        "github_repo",
+        "paper"
+      ],
+      "primary_urls": [
+        "https://github.com/cvg/GeoCalib",
+        "https://arxiv.org/abs/2409.06704"
+      ],
+      "venue_or_context": "ECCV 2024",
+      "verified_observations": [
+        "Official repository provides inference, evaluation, and training code.",
+        "Method estimates intrinsics and gravity direction from a single image.",
+        "Repository documents pinhole, simple radial, radial, and simple divisional camera models.",
+        "Repository documents multi-image calibration with shared intrinsics."
+      ],
+      "project_use": "First modern deep baseline after approved frame extraction.",
+      "claim_boundary": "Intrinsics and gravity evidence only unless paired with road-plane homography, pose, map, or metric-scale evidence.",
+      "preconditions": [
+        "strict scene card",
+        "frame manifest",
+        "dependency install approval",
+        "run manifest",
+        "repo attempt note"
+      ],
+      "setup_risk": "medium",
+      "data_access_risk": "low",
+      "evidence_strength": "high",
+      "decision": "run_first_after_real_frames",
+      "readiness_score": 20,
+      "first_url": "https://github.com/cvg/GeoCalib",
+      "source_count": 2
+    },
+    {
+      "id": "anycalib",
+      "name": "AnyCalib",
+      "category": "model_agnostic_intrinsics",
+      "source_types": [
+        "github_repo",
+        "paper"
+      ],
+      "primary_urls": [
+        "https://github.com/javrtg/AnyCalib",
+        "https://arxiv.org/abs/2503.12701"
+      ],
+      "venue_or_context": "ICCV 2025",
+      "verified_observations": [
+        "Official repository provides a single-image camera-calibration implementation.",
+        "Paper reports model-agnostic intrinsic calibration via ray or field prediction.",
+        "Repository documents pinhole, radial, Kannala-Brandt, UCM, EUCM, and division camera models.",
+        "Paper explicitly addresses cropped and stretched images."
+      ],
+      "project_use": "Companion to GeoCalib for intrinsic and distortion sensitivity.",
+      "claim_boundary": "Intrinsic and distortion evidence only unless paired with extrinsic, road-plane, map, or metric-scale evidence.",
+      "preconditions": [
+        "strict scene card",
+        "frame manifest",
+        "dependency install approval",
+        "selected camera model",
+        "run manifest",
+        "repo attempt note"
+      ],
+      "setup_risk": "medium",
+      "data_access_risk": "low",
+      "evidence_strength": "high",
+      "decision": "run_second_after_geocalib",
+      "readiness_score": 20,
+      "first_url": "https://github.com/javrtg/AnyCalib",
+      "source_count": 2
+    },
+    {
+      "id": "deep_vp",
+      "name": "deep_vp",
+      "category": "traffic_specific_vanishing_points",
+      "source_types": [
+        "github_repo",
+        "paper"
+      ],
+      "primary_urls": [
+        "https://github.com/kocurvik/deep_vp",
+        "https://arxiv.org/abs/2103.11438"
+      ],
+      "venue_or_context": "ICANN 2021",
+      "verified_observations": [
+        "Official repository contains code for traffic camera calibration via vehicle vanishing point detection.",
+        "Paper estimates focal length and road-plane orientation from vehicle-associated vanishing point pairs.",
+        "Repository evaluation path references BrnoCompSpeed, BrnoCarPark, object detection, vanishing point extraction, and calibration extraction."
+      ],
+      "project_use": "First traffic-specific baseline because vehicles provide camera geometry cues.",
+      "claim_boundary": "Traffic VP evidence only until outputs are compared against manual homography and visual review on the same scene.",
+      "preconditions": [
+        "traffic frames with vehicles",
+        "strict scene card",
+        "frame manifest",
+        "model source and hash",
+        "repo attempt note"
+      ],
+      "setup_risk": "medium_high",
+      "data_access_risk": "medium",
+      "evidence_strength": "high",
+      "decision": "run_preview_after_intrinsics_baselines",
+      "readiness_score": 17,
+      "first_url": "https://github.com/kocurvik/deep_vp",
+      "source_count": 2
+    },
+    {
+      "id": "trafficlab3d",
+      "name": "TrafficLab-3D",
+      "category": "cctv_to_satellite_workflow",
+      "source_types": [
+        "github_repo",
+        "project_report"
+      ],
+      "primary_urls": [
+        "https://github.com/duy-phamduc68/TrafficLab-3D"
+      ],
+      "venue_or_context": "open-source CCTV digital twin project",
+      "verified_observations": [
+        "Repository targets mp4 CCTV footage and Google Maps location input.",
+        "Workflow includes intrinsics, Brown-Conrady distortion, manual homography anchors, satellite overlay, parallax handling, speed, orientation, and visualization.",
+        "Repository states the current project is a proof-of-concept prototype."
+      ],
+      "project_use": "Practical map/satellite branch reference and downstream visualization reference.",
+      "claim_boundary": "Workflow reference only unless a map-aligned local scene is available and the tool is run with manifests.",
+      "preconditions": [
+        "approved scene",
+        "satellite or map image",
+        "manual anchor points",
+        "visual review",
+        "run manifest"
+      ],
+      "setup_risk": "medium",
+      "data_access_risk": "medium",
+      "evidence_strength": "medium",
+      "decision": "use_if_map_alignment_exists",
+      "readiness_score": 15,
+      "first_url": "https://github.com/duy-phamduc68/TrafficLab-3D",
+      "source_count": 1
+    },
+    {
+      "id": "roundabouthd",
+      "name": "RoundaboutHD",
+      "category": "public_multicamera_traffic_dataset",
+      "source_types": [
+        "github_repo",
+        "data_archive"
+      ],
+      "primary_urls": [
+        "https://github.com/siri-rouser/RoundaboutHD",
+        "https://researchdata.bath.ac.uk/1574/"
+      ],
+      "venue_or_context": "public dataset for multi-camera vehicle tracking",
+      "verified_observations": [
+        "Repository describes a high-resolution multi-camera vehicle tracking dataset in a real roundabout scenario.",
+        "Repository describes four non-overlapping 4K cameras at 15 FPS, with 10 minutes per camera.",
+        "Repository lists detection, single-camera tracking, geo-mapping, video, ReID subset, multi-camera ground truth, and vehicle statistics content.",
+        "Bath Research Data Archive hosts the dataset record."
+      ],
+      "project_use": "First public fallback after access approval because it has fixed cameras and geo-mapping artifacts.",
+      "claim_boundary": "Source and access evidence only until license, storage, privacy, and approval decisions are signed off.",
+      "preconditions": [
+        "access review passes require-approved",
+        "approved storage path",
+        "post-approval workflow plan",
+        "strict scene card",
+        "frame manifest"
+      ],
+      "setup_risk": "medium",
+      "data_access_risk": "high",
+      "evidence_strength": "high",
+      "decision": "blocked_until_access_approval",
+      "readiness_score": 17,
+      "first_url": "https://github.com/siri-rouser/RoundaboutHD",
+      "source_count": 2
+    },
+    {
+      "id": "sofi",
+      "name": "SOFI",
+      "category": "line_transformer_calibration",
+      "source_types": [
+        "github_repo"
+      ],
+      "primary_urls": [
+        "https://github.com/SebastianJanampa/SOFI"
+      ],
+      "venue_or_context": "BMVC 2024",
+      "verified_observations": [
+        "Official repository describes a multi-scale deformable transformer for camera calibration with enhanced line queries.",
+        "Installation requires PyTorch, requirements installation, and CUDA operator compilation.",
+        "Repository references GSV, HLW, and Holicity style datasets for training and testing."
+      ],
+      "project_use": "Line-transformer comparator after simpler baselines, especially for line-rich urban scenes.",
+      "claim_boundary": "Architecture and comparator evidence only until installed and run locally on the same frame set.",
+      "preconditions": [
+        "line-rich frames",
+        "GPU or CUDA-capable setup",
+        "dependency install approval",
+        "validated repo attempt note"
+      ],
+      "setup_risk": "high",
+      "data_access_risk": "medium",
+      "evidence_strength": "medium",
+      "decision": "defer_until_line_branch",
+      "readiness_score": 11,
+      "first_url": "https://github.com/SebastianJanampa/SOFI",
+      "source_count": 1
+    },
+    {
+      "id": "rcooper",
+      "name": "RCooper",
+      "category": "roadside_cooperative_perception_dataset",
+      "source_types": [
+        "github_repo",
+        "paper"
+      ],
+      "primary_urls": [
+        "https://github.com/AIR-THU/DAIR-RCooper",
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Hao_RCooper_A_Real-world_Large-scale_Dataset_for_Roadside_Cooperative_Perception_CVPR_2024_paper.html"
+      ],
+      "venue_or_context": "CVPR 2024",
+      "verified_observations": [
+        "Official repository identifies RCooper as a real-world large-scale roadside cooperative perception dataset.",
+        "Repository is connected to DAIR-V2X and OpenCOOD style cooperative perception tooling.",
+        "Prior local inspection recorded calibration folders such as lidar2cam and lidar2world in the expected branch."
+      ],
+      "project_use": "Roadside multimodal branch when camera-LiDAR calibration or cooperative perception becomes in scope.",
+      "claim_boundary": "Ground-truth-like validation source only after data access and calibration-file inspection.",
+      "preconditions": [
+        "multimodal scope decision",
+        "license review",
+        "storage plan",
+        "calibration file audit",
+        "access review"
+      ],
+      "setup_risk": "high",
+      "data_access_risk": "medium",
+      "evidence_strength": "high",
+      "decision": "defer_to_multimodal_branch",
+      "readiness_score": 15,
+      "first_url": "https://github.com/AIR-THU/DAIR-RCooper",
+      "source_count": 2
+    },
+    {
+      "id": "tumtraf_v2x",
+      "name": "TUMTraf-V2X",
+      "category": "roadside_cooperative_perception_dataset",
+      "source_types": [
+        "dataset_page",
+        "paper"
+      ],
+      "primary_urls": [
+        "https://tum-traffic-dataset.github.io/tumtraf-v2x/",
+        "https://arxiv.org/abs/2403.01316"
+      ],
+      "venue_or_context": "cooperative perception dataset",
+      "verified_observations": [
+        "Official page describes vehicle, infrastructure, and cooperative camera-LiDAR settings.",
+        "Official page reports BEV and 3D mAP benchmark rows for camera, LiDAR, and camera plus LiDAR configurations.",
+        "Official page lists CC BY-NC-SA 4.0 license."
+      ],
+      "project_use": "Later multimodal validation branch for ground-truth-like infrastructure perception.",
+      "claim_boundary": "Multimodal dataset evidence only; not a monocular first-scene substitute.",
+      "preconditions": [
+        "multimodal scope decision",
+        "license review",
+        "storage plan",
+        "GPU plan",
+        "access review"
+      ],
+      "setup_risk": "high",
+      "data_access_risk": "medium",
+      "evidence_strength": "high",
+      "decision": "defer_to_multimodal_branch",
+      "readiness_score": 14,
+      "first_url": "https://tum-traffic-dataset.github.io/tumtraf-v2x/",
+      "source_count": 2
+    },
+    {
+      "id": "resolve",
+      "name": "RESOLVE",
+      "category": "multi_resolution_multimodal_dataset",
+      "source_types": [
+        "github_repo",
+        "paper"
+      ],
+      "primary_urls": [
+        "https://github.com/ASU-Suo-Lab/RESOLVE",
+        "https://arxiv.org/abs/2606.31895"
+      ],
+      "venue_or_context": "ECCV 2026",
+      "verified_observations": [
+        "Official repository describes a multi-resolution and multi-modal roadside cooperative perception dataset.",
+        "Repository says the dataset is available upon registration.",
+        "Repository data layout includes synchronized LiDAR and camera folders and benchmark-code release plans."
+      ],
+      "project_use": "High-value future multimodal benchmark for robustness to sensor-resolution shifts.",
+      "claim_boundary": "Future benchmark evidence only until registration, storage, and benchmark setup are approved.",
+      "preconditions": [
+        "registration approval",
+        "license review",
+        "storage plan",
+        "GPU plan",
+        "multimodal scope decision"
+      ],
+      "setup_risk": "high",
+      "data_access_risk": "high",
+      "evidence_strength": "high",
+      "decision": "watch_and_defer",
+      "readiness_score": 13,
+      "first_url": "https://github.com/ASU-Suo-Lab/RESOLVE",
+      "source_count": 2
+    },
+    {
+      "id": "aicity_2026",
+      "name": "AI City Challenge 2026",
+      "category": "conference_challenge_watchlist",
+      "source_types": [
+        "challenge_page"
+      ],
+      "primary_urls": [
+        "https://www.aicitychallenge.org/"
+      ],
+      "venue_or_context": "ECCV 2026 workshop",
+      "verified_observations": [
+        "Official page states the 10th AI City Challenge is hosted at ECCV 2026.",
+        "Official page lists six tracks including multi-camera 3D perception, transportation safety understanding, anomalous events, generative traffic video forecasting, and cross-city object detection.",
+        "Official page lists July 2026 submission and workshop-paper deadlines."
+      ],
+      "project_use": "Challenge and trend source for traffic reasoning, Sim2Real, safety, forecasting, and cross-city generalization.",
+      "claim_boundary": "Trend evidence only unless a selected track provides calibration metadata or measured trajectories.",
+      "preconditions": [
+        "specific track selection",
+        "dataset access review",
+        "calibration metadata audit",
+        "claim-evidence review"
+      ],
+      "setup_risk": "medium",
+      "data_access_risk": "medium",
+      "evidence_strength": "medium",
+      "decision": "watchlist_only",
+      "readiness_score": 14,
+      "first_url": "https://www.aicitychallenge.org/",
+      "source_count": 1
+    },
+    {
+      "id": "drivex_tumtraf_bev_fusion_2026",
+      "name": "Camera and LiDAR BEV Fusion for Cooperative 3D Object Detection on TUMTraf V2X",
+      "category": "challenge_report_validation_caution",
+      "source_types": [
+        "paper"
+      ],
+      "primary_urls": [
+        "https://arxiv.org/abs/2606.12981"
+      ],
+      "venue_or_context": "DriveX 2026 challenge report",
+      "verified_observations": [
+        "Paper describes camera and LiDAR BEV fusion for cooperative 3D object detection on TUMTraf V2X.",
+        "Paper reports that 44 of 50 public test frames were also present in released train or validation splits.",
+        "Paper quantifies how overlap can change reported mAP."
+      ],
+      "project_use": "Validation-design caution for any benchmark or challenge result used in claims.",
+      "claim_boundary": "Method-comparison caution only; not a calibration baseline.",
+      "preconditions": [
+        "split-overlap audit",
+        "train-test leakage audit",
+        "benchmark protocol review"
+      ],
+      "setup_risk": "low",
+      "data_access_risk": "low",
+      "evidence_strength": "medium",
+      "decision": "use_as_validation_warning",
+      "readiness_score": 17,
+      "first_url": "https://arxiv.org/abs/2606.12981",
+      "source_count": 1
+    },
+    {
+      "id": "calibanyview",
+      "name": "CalibAnyView",
+      "category": "multi_view_video_calibration",
+      "source_types": [
+        "paper"
+      ],
+      "primary_urls": [
+        "https://arxiv.org/abs/2605.14615"
+      ],
+      "venue_or_context": "arXiv 2026",
+      "verified_observations": [
+        "Paper moves beyond single-view camera calibration in the wild.",
+        "Source supports future multi-view or temporal consistency direction.",
+        "No public project implementation is confirmed in this registry."
+      ],
+      "project_use": "Future research direction for sequence or multi-view calibration.",
+      "claim_boundary": "Conceptual direction only until code, data, or a scoped reimplementation exists.",
+      "preconditions": [
+        "implementation source",
+        "multi-view or temporal data",
+        "reimplementation plan",
+        "comparison protocol"
+      ],
+      "setup_risk": "unknown",
+      "data_access_risk": "unknown",
+      "evidence_strength": "medium",
+      "decision": "track_not_first_wave",
+      "readiness_score": 8,
+      "first_url": "https://arxiv.org/abs/2605.14615",
+      "source_count": 1
+    }
+  ],
+  "decision_groups": {
+    "run_first_after_real_frames": [
+      {
+        "id": "geocalib",
+        "name": "GeoCalib",
+        "category": "single_image_intrinsics_gravity",
+        "source_types": [
+          "github_repo",
+          "paper"
+        ],
+        "primary_urls": [
+          "https://github.com/cvg/GeoCalib",
+          "https://arxiv.org/abs/2409.06704"
+        ],
+        "venue_or_context": "ECCV 2024",
+        "verified_observations": [
+          "Official repository provides inference, evaluation, and training code.",
+          "Method estimates intrinsics and gravity direction from a single image.",
+          "Repository documents pinhole, simple radial, radial, and simple divisional camera models.",
+          "Repository documents multi-image calibration with shared intrinsics."
+        ],
+        "project_use": "First modern deep baseline after approved frame extraction.",
+        "claim_boundary": "Intrinsics and gravity evidence only unless paired with road-plane homography, pose, map, or metric-scale evidence.",
+        "preconditions": [
+          "strict scene card",
+          "frame manifest",
+          "dependency install approval",
+          "run manifest",
+          "repo attempt note"
+        ],
+        "setup_risk": "medium",
+        "data_access_risk": "low",
+        "evidence_strength": "high",
+        "decision": "run_first_after_real_frames",
+        "readiness_score": 20,
+        "first_url": "https://github.com/cvg/GeoCalib",
+        "source_count": 2
+      }
+    ],
+    "run_second_after_geocalib": [
+      {
+        "id": "anycalib",
+        "name": "AnyCalib",
+        "category": "model_agnostic_intrinsics",
+        "source_types": [
+          "github_repo",
+          "paper"
+        ],
+        "primary_urls": [
+          "https://github.com/javrtg/AnyCalib",
+          "https://arxiv.org/abs/2503.12701"
+        ],
+        "venue_or_context": "ICCV 2025",
+        "verified_observations": [
+          "Official repository provides a single-image camera-calibration implementation.",
+          "Paper reports model-agnostic intrinsic calibration via ray or field prediction.",
+          "Repository documents pinhole, radial, Kannala-Brandt, UCM, EUCM, and division camera models.",
+          "Paper explicitly addresses cropped and stretched images."
+        ],
+        "project_use": "Companion to GeoCalib for intrinsic and distortion sensitivity.",
+        "claim_boundary": "Intrinsic and distortion evidence only unless paired with extrinsic, road-plane, map, or metric-scale evidence.",
+        "preconditions": [
+          "strict scene card",
+          "frame manifest",
+          "dependency install approval",
+          "selected camera model",
+          "run manifest",
+          "repo attempt note"
+        ],
+        "setup_risk": "medium",
+        "data_access_risk": "low",
+        "evidence_strength": "high",
+        "decision": "run_second_after_geocalib",
+        "readiness_score": 20,
+        "first_url": "https://github.com/javrtg/AnyCalib",
+        "source_count": 2
+      }
+    ],
+    "run_preview_after_intrinsics_baselines": [
+      {
+        "id": "deep_vp",
+        "name": "deep_vp",
+        "category": "traffic_specific_vanishing_points",
+        "source_types": [
+          "github_repo",
+          "paper"
+        ],
+        "primary_urls": [
+          "https://github.com/kocurvik/deep_vp",
+          "https://arxiv.org/abs/2103.11438"
+        ],
+        "venue_or_context": "ICANN 2021",
+        "verified_observations": [
+          "Official repository contains code for traffic camera calibration via vehicle vanishing point detection.",
+          "Paper estimates focal length and road-plane orientation from vehicle-associated vanishing point pairs.",
+          "Repository evaluation path references BrnoCompSpeed, BrnoCarPark, object detection, vanishing point extraction, and calibration extraction."
+        ],
+        "project_use": "First traffic-specific baseline because vehicles provide camera geometry cues.",
+        "claim_boundary": "Traffic VP evidence only until outputs are compared against manual homography and visual review on the same scene.",
+        "preconditions": [
+          "traffic frames with vehicles",
+          "strict scene card",
+          "frame manifest",
+          "model source and hash",
+          "repo attempt note"
+        ],
+        "setup_risk": "medium_high",
+        "data_access_risk": "medium",
+        "evidence_strength": "high",
+        "decision": "run_preview_after_intrinsics_baselines",
+        "readiness_score": 17,
+        "first_url": "https://github.com/kocurvik/deep_vp",
+        "source_count": 2
+      }
+    ],
+    "use_if_map_alignment_exists": [
+      {
+        "id": "trafficlab3d",
+        "name": "TrafficLab-3D",
+        "category": "cctv_to_satellite_workflow",
+        "source_types": [
+          "github_repo",
+          "project_report"
+        ],
+        "primary_urls": [
+          "https://github.com/duy-phamduc68/TrafficLab-3D"
+        ],
+        "venue_or_context": "open-source CCTV digital twin project",
+        "verified_observations": [
+          "Repository targets mp4 CCTV footage and Google Maps location input.",
+          "Workflow includes intrinsics, Brown-Conrady distortion, manual homography anchors, satellite overlay, parallax handling, speed, orientation, and visualization.",
+          "Repository states the current project is a proof-of-concept prototype."
+        ],
+        "project_use": "Practical map/satellite branch reference and downstream visualization reference.",
+        "claim_boundary": "Workflow reference only unless a map-aligned local scene is available and the tool is run with manifests.",
+        "preconditions": [
+          "approved scene",
+          "satellite or map image",
+          "manual anchor points",
+          "visual review",
+          "run manifest"
+        ],
+        "setup_risk": "medium",
+        "data_access_risk": "medium",
+        "evidence_strength": "medium",
+        "decision": "use_if_map_alignment_exists",
+        "readiness_score": 15,
+        "first_url": "https://github.com/duy-phamduc68/TrafficLab-3D",
+        "source_count": 1
+      }
+    ],
+    "blocked_until_access_approval": [
+      {
+        "id": "roundabouthd",
+        "name": "RoundaboutHD",
+        "category": "public_multicamera_traffic_dataset",
+        "source_types": [
+          "github_repo",
+          "data_archive"
+        ],
+        "primary_urls": [
+          "https://github.com/siri-rouser/RoundaboutHD",
+          "https://researchdata.bath.ac.uk/1574/"
+        ],
+        "venue_or_context": "public dataset for multi-camera vehicle tracking",
+        "verified_observations": [
+          "Repository describes a high-resolution multi-camera vehicle tracking dataset in a real roundabout scenario.",
+          "Repository describes four non-overlapping 4K cameras at 15 FPS, with 10 minutes per camera.",
+          "Repository lists detection, single-camera tracking, geo-mapping, video, ReID subset, multi-camera ground truth, and vehicle statistics content.",
+          "Bath Research Data Archive hosts the dataset record."
+        ],
+        "project_use": "First public fallback after access approval because it has fixed cameras and geo-mapping artifacts.",
+        "claim_boundary": "Source and access evidence only until license, storage, privacy, and approval decisions are signed off.",
+        "preconditions": [
+          "access review passes require-approved",
+          "approved storage path",
+          "post-approval workflow plan",
+          "strict scene card",
+          "frame manifest"
+        ],
+        "setup_risk": "medium",
+        "data_access_risk": "high",
+        "evidence_strength": "high",
+        "decision": "blocked_until_access_approval",
+        "readiness_score": 17,
+        "first_url": "https://github.com/siri-rouser/RoundaboutHD",
+        "source_count": 2
+      }
+    ],
+    "defer_until_line_branch": [
+      {
+        "id": "sofi",
+        "name": "SOFI",
+        "category": "line_transformer_calibration",
+        "source_types": [
+          "github_repo"
+        ],
+        "primary_urls": [
+          "https://github.com/SebastianJanampa/SOFI"
+        ],
+        "venue_or_context": "BMVC 2024",
+        "verified_observations": [
+          "Official repository describes a multi-scale deformable transformer for camera calibration with enhanced line queries.",
+          "Installation requires PyTorch, requirements installation, and CUDA operator compilation.",
+          "Repository references GSV, HLW, and Holicity style datasets for training and testing."
+        ],
+        "project_use": "Line-transformer comparator after simpler baselines, especially for line-rich urban scenes.",
+        "claim_boundary": "Architecture and comparator evidence only until installed and run locally on the same frame set.",
+        "preconditions": [
+          "line-rich frames",
+          "GPU or CUDA-capable setup",
+          "dependency install approval",
+          "validated repo attempt note"
+        ],
+        "setup_risk": "high",
+        "data_access_risk": "medium",
+        "evidence_strength": "medium",
+        "decision": "defer_until_line_branch",
+        "readiness_score": 11,
+        "first_url": "https://github.com/SebastianJanampa/SOFI",
+        "source_count": 1
+      }
+    ],
+    "defer_to_multimodal_branch": [
+      {
+        "id": "rcooper",
+        "name": "RCooper",
+        "category": "roadside_cooperative_perception_dataset",
+        "source_types": [
+          "github_repo",
+          "paper"
+        ],
+        "primary_urls": [
+          "https://github.com/AIR-THU/DAIR-RCooper",
+          "https://openaccess.thecvf.com/content/CVPR2024/html/Hao_RCooper_A_Real-world_Large-scale_Dataset_for_Roadside_Cooperative_Perception_CVPR_2024_paper.html"
+        ],
+        "venue_or_context": "CVPR 2024",
+        "verified_observations": [
+          "Official repository identifies RCooper as a real-world large-scale roadside cooperative perception dataset.",
+          "Repository is connected to DAIR-V2X and OpenCOOD style cooperative perception tooling.",
+          "Prior local inspection recorded calibration folders such as lidar2cam and lidar2world in the expected branch."
+        ],
+        "project_use": "Roadside multimodal branch when camera-LiDAR calibration or cooperative perception becomes in scope.",
+        "claim_boundary": "Ground-truth-like validation source only after data access and calibration-file inspection.",
+        "preconditions": [
+          "multimodal scope decision",
+          "license review",
+          "storage plan",
+          "calibration file audit",
+          "access review"
+        ],
+        "setup_risk": "high",
+        "data_access_risk": "medium",
+        "evidence_strength": "high",
+        "decision": "defer_to_multimodal_branch",
+        "readiness_score": 15,
+        "first_url": "https://github.com/AIR-THU/DAIR-RCooper",
+        "source_count": 2
+      },
+      {
+        "id": "tumtraf_v2x",
+        "name": "TUMTraf-V2X",
+        "category": "roadside_cooperative_perception_dataset",
+        "source_types": [
+          "dataset_page",
+          "paper"
+        ],
+        "primary_urls": [
+          "https://tum-traffic-dataset.github.io/tumtraf-v2x/",
+          "https://arxiv.org/abs/2403.01316"
+        ],
+        "venue_or_context": "cooperative perception dataset",
+        "verified_observations": [
+          "Official page describes vehicle, infrastructure, and cooperative camera-LiDAR settings.",
+          "Official page reports BEV and 3D mAP benchmark rows for camera, LiDAR, and camera plus LiDAR configurations.",
+          "Official page lists CC BY-NC-SA 4.0 license."
+        ],
+        "project_use": "Later multimodal validation branch for ground-truth-like infrastructure perception.",
+        "claim_boundary": "Multimodal dataset evidence only; not a monocular first-scene substitute.",
+        "preconditions": [
+          "multimodal scope decision",
+          "license review",
+          "storage plan",
+          "GPU plan",
+          "access review"
+        ],
+        "setup_risk": "high",
+        "data_access_risk": "medium",
+        "evidence_strength": "high",
+        "decision": "defer_to_multimodal_branch",
+        "readiness_score": 14,
+        "first_url": "https://tum-traffic-dataset.github.io/tumtraf-v2x/",
+        "source_count": 2
+      }
+    ],
+    "watch_and_defer": [
+      {
+        "id": "resolve",
+        "name": "RESOLVE",
+        "category": "multi_resolution_multimodal_dataset",
+        "source_types": [
+          "github_repo",
+          "paper"
+        ],
+        "primary_urls": [
+          "https://github.com/ASU-Suo-Lab/RESOLVE",
+          "https://arxiv.org/abs/2606.31895"
+        ],
+        "venue_or_context": "ECCV 2026",
+        "verified_observations": [
+          "Official repository describes a multi-resolution and multi-modal roadside cooperative perception dataset.",
+          "Repository says the dataset is available upon registration.",
+          "Repository data layout includes synchronized LiDAR and camera folders and benchmark-code release plans."
+        ],
+        "project_use": "High-value future multimodal benchmark for robustness to sensor-resolution shifts.",
+        "claim_boundary": "Future benchmark evidence only until registration, storage, and benchmark setup are approved.",
+        "preconditions": [
+          "registration approval",
+          "license review",
+          "storage plan",
+          "GPU plan",
+          "multimodal scope decision"
+        ],
+        "setup_risk": "high",
+        "data_access_risk": "high",
+        "evidence_strength": "high",
+        "decision": "watch_and_defer",
+        "readiness_score": 13,
+        "first_url": "https://github.com/ASU-Suo-Lab/RESOLVE",
+        "source_count": 2
+      }
+    ],
+    "watchlist_only": [
+      {
+        "id": "aicity_2026",
+        "name": "AI City Challenge 2026",
+        "category": "conference_challenge_watchlist",
+        "source_types": [
+          "challenge_page"
+        ],
+        "primary_urls": [
+          "https://www.aicitychallenge.org/"
+        ],
+        "venue_or_context": "ECCV 2026 workshop",
+        "verified_observations": [
+          "Official page states the 10th AI City Challenge is hosted at ECCV 2026.",
+          "Official page lists six tracks including multi-camera 3D perception, transportation safety understanding, anomalous events, generative traffic video forecasting, and cross-city object detection.",
+          "Official page lists July 2026 submission and workshop-paper deadlines."
+        ],
+        "project_use": "Challenge and trend source for traffic reasoning, Sim2Real, safety, forecasting, and cross-city generalization.",
+        "claim_boundary": "Trend evidence only unless a selected track provides calibration metadata or measured trajectories.",
+        "preconditions": [
+          "specific track selection",
+          "dataset access review",
+          "calibration metadata audit",
+          "claim-evidence review"
+        ],
+        "setup_risk": "medium",
+        "data_access_risk": "medium",
+        "evidence_strength": "medium",
+        "decision": "watchlist_only",
+        "readiness_score": 14,
+        "first_url": "https://www.aicitychallenge.org/",
+        "source_count": 1
+      }
+    ],
+    "use_as_validation_warning": [
+      {
+        "id": "drivex_tumtraf_bev_fusion_2026",
+        "name": "Camera and LiDAR BEV Fusion for Cooperative 3D Object Detection on TUMTraf V2X",
+        "category": "challenge_report_validation_caution",
+        "source_types": [
+          "paper"
+        ],
+        "primary_urls": [
+          "https://arxiv.org/abs/2606.12981"
+        ],
+        "venue_or_context": "DriveX 2026 challenge report",
+        "verified_observations": [
+          "Paper describes camera and LiDAR BEV fusion for cooperative 3D object detection on TUMTraf V2X.",
+          "Paper reports that 44 of 50 public test frames were also present in released train or validation splits.",
+          "Paper quantifies how overlap can change reported mAP."
+        ],
+        "project_use": "Validation-design caution for any benchmark or challenge result used in claims.",
+        "claim_boundary": "Method-comparison caution only; not a calibration baseline.",
+        "preconditions": [
+          "split-overlap audit",
+          "train-test leakage audit",
+          "benchmark protocol review"
+        ],
+        "setup_risk": "low",
+        "data_access_risk": "low",
+        "evidence_strength": "medium",
+        "decision": "use_as_validation_warning",
+        "readiness_score": 17,
+        "first_url": "https://arxiv.org/abs/2606.12981",
+        "source_count": 1
+      }
+    ],
+    "track_not_first_wave": [
+      {
+        "id": "calibanyview",
+        "name": "CalibAnyView",
+        "category": "multi_view_video_calibration",
+        "source_types": [
+          "paper"
+        ],
+        "primary_urls": [
+          "https://arxiv.org/abs/2605.14615"
+        ],
+        "venue_or_context": "arXiv 2026",
+        "verified_observations": [
+          "Paper moves beyond single-view camera calibration in the wild.",
+          "Source supports future multi-view or temporal consistency direction.",
+          "No public project implementation is confirmed in this registry."
+        ],
+        "project_use": "Future research direction for sequence or multi-view calibration.",
+        "claim_boundary": "Conceptual direction only until code, data, or a scoped reimplementation exists.",
+        "preconditions": [
+          "implementation source",
+          "multi-view or temporal data",
+          "reimplementation plan",
+          "comparison protocol"
+        ],
+        "setup_risk": "unknown",
+        "data_access_risk": "unknown",
+        "evidence_strength": "medium",
+        "decision": "track_not_first_wave",
+        "readiness_score": 8,
+        "first_url": "https://arxiv.org/abs/2605.14615",
+        "source_count": 1
+      }
+    ]
+  },
+  "claim_policy": {
+    "source_index_claim_level": 0,
+    "source_index_claim": "External source evidence and planning only; no local reproduction or empirical calibration is proven by this index.",
+    "required_before_method_claim": [
+      "approved scene intake bundle",
+      "local command execution",
+      "run manifest",
+      "validated repo attempt note",
+      "artifact-specific visual or numeric review"
+    ]
+  },
+  "registry_file": {
+    "path": "data/external_sources/calibration_source_registry.json",
+    "exists": true,
+    "size_bytes": 15446,
+    "sha256": "a3e2bdff35e62cb633610754c0d7921252f19de105159349fdaa8ce743c3771f"
+  },
+  "provenance": {
+    "created_utc": "2026-07-05T16:59:02.952853+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/build_external_source_index.py",
+      "--registry",
+      "data/external_sources/calibration_source_registry.json",
+      "--output-json",
+      "research/results/external_source_index_20260705.json",
+      "--output-md",
+      "research/results/external_source_index_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/build_external_source_index.py",
+      "exists": true,
+      "size_bytes": 13317,
+      "sha256": "99714ca66338e2db7f4ddaa87183fe2ce096db1cb55710786f72438ee9fbcf67"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "data/external_sources/calibration_source_registry.json",
+        "exists": true,
+        "size_bytes": 15446,
+        "sha256": "a3e2bdff35e62cb633610754c0d7921252f19de105159349fdaa8ce743c3771f"
+      }
+    ],
+    "declared_outputs": [
+      "research/results/external_source_index_20260705.json",
+      "research/results/external_source_index_20260705.md"
+    ],
+    "extra": {
+      "validation_status": "ready"
+    }
+  }
+}

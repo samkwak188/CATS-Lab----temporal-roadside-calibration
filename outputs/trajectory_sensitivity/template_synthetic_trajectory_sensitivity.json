@@ -1,0 +1,1471 @@
+{
+  "track_source": "data/annotations/vehicle_tracks.synthetic.example.json",
+  "homography_sources": [
+    "outputs/homography/template_homography.json",
+    "outputs/homography/template_shift_x_5px.json",
+    "outputs/homography/template_shift_y_10px.json",
+    "outputs/homography/template_rotate_0_5deg.json"
+  ],
+  "reference_homography": "outputs/homography/template_homography.json",
+  "longitudinal_axis_world": [
+    0.0,
+    1.0
+  ],
+  "track_units": {
+    "image": "pixels",
+    "time": "seconds",
+    "world": "meters_or_arbitrary_bev_units"
+  },
+  "homography_analyses": [
+    {
+      "path": "outputs/homography/template_homography.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.template.json",
+      "tracks": [
+        {
+          "track_id": "synthetic_follower",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                260.0,
+                360.0
+              ],
+              "world_point": [
+                1.2643678160919538,
+                5.517241379310347
+              ],
+              "longitudinal_position_world_units": 5.517241379310347
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                280.0,
+                385.0
+              ],
+              "world_point": [
+                2.1865889212828,
+                7.9300291545189525
+              ],
+              "longitudinal_position_world_units": 7.9300291545189525
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                300.0,
+                410.0
+              ],
+              "world_point": [
+                3.1360946745562153,
+                10.414201183431956
+              ],
+              "longitudinal_position_world_units": 10.414201183431956
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                320.0,
+                435.0
+              ],
+              "world_point": [
+                4.114114114114116,
+                12.972972972972974
+              ],
+              "longitudinal_position_world_units": 12.972972972972974
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                340.0,
+                460.0
+              ],
+              "world_point": [
+                5.121951219512198,
+                15.609756097560977
+              ],
+              "longitudinal_position_world_units": 15.609756097560977
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.583028574184869,
+              "longitudinal_speed_world_units_per_sec": 2.4127877752086055
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.659449537918151,
+              "longitudinal_speed_world_units_per_sec": 2.4841720289130036
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.739312887405178,
+              "longitudinal_speed_world_units_per_sec": 2.5587717895410176
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.8228285242163147,
+              "longitudinal_speed_world_units_per_sec": 2.6367831245880033
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07642096373328178,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07138425370439805
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07986334948702734,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07459976062801399
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.0835156368111365,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07801133504698576
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.804619523724513,
+            "mean_speed_world_units_per_sec": 2.7011548809311283,
+            "max_speed_world_units_per_sec": 2.8228285242163147,
+            "mean_longitudinal_speed_world_units_per_sec": 2.5231286795626575,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07993331667714854,
+            "max_abs_acceleration_world_units_per_sec2": 0.0835156368111365,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.07466511645979927,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07801133504698576
+          }
+        },
+        {
+          "track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                320.0,
+                420.0
+              ],
+              "world_point": [
+                3.809523809523812,
+                11.428571428571434
+              ],
+              "longitudinal_position_world_units": 11.428571428571434
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                338.0,
+                443.0
+              ],
+              "world_point": [
+                4.713337356668682,
+                13.808086904043458
+              ],
+              "longitudinal_position_world_units": 13.808086904043458
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                356.0,
+                466.0
+              ],
+              "world_point": [
+                5.64259485924113,
+                16.254589963280292
+              ],
+              "longitudinal_position_world_units": 16.254589963280292
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                374.0,
+                489.0
+              ],
+              "world_point": [
+                6.598386095592802,
+                18.77094972067039
+              ],
+              "longitudinal_position_world_units": 18.77094972067039
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                392.0,
+                512.0
+              ],
+              "world_point": [
+                7.581863979848872,
+                21.360201511335013
+              ],
+              "longitudinal_position_world_units": 21.360201511335013
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.545382648250248,
+              "longitudinal_speed_world_units_per_sec": 2.379515475472024
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.6170396873074675,
+              "longitudinal_speed_world_units_per_sec": 2.446503059236834
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.6917658360449956,
+              "longitudinal_speed_world_units_per_sec": 2.5163597573900987
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.7697389018246374,
+              "longitudinal_speed_world_units_per_sec": 2.5892517906646226
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07165703905721932,
+              "longitudinal_acceleration_world_units_per_sec2": 0.06698758376480995
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07472614873752814,
+              "longitudinal_acceleration_world_units_per_sec2": 0.06985669815326467
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.0779730657796418,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07289203327452398
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.62392707342735,
+            "mean_speed_world_units_per_sec": 2.6559817683568374,
+            "max_speed_world_units_per_sec": 2.7697389018246374,
+            "mean_longitudinal_speed_world_units_per_sec": 2.482907520690895,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07478541785812975,
+            "max_abs_acceleration_world_units_per_sec2": 0.0779730657796418,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.06991210506419954,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07289203327452398
+          }
+        }
+      ],
+      "pairwise_ttc_thw": [
+        {
+          "follower_track_id": "synthetic_follower",
+          "leader_track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "longitudinal_gap_world_units": 5.911330049261087,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4127877752086055,
+              "leader_longitudinal_speed_world_units_per_sec": 2.379515475472024,
+              "closing_speed_world_units_per_sec": 0.03327229973658152,
+              "ttc_sec": 177.6652078774652,
+              "thw_sec": 2.4500000000000015
+            },
+            {
+              "time_sec": 1.0,
+              "longitudinal_gap_world_units": 5.878057749524506,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4127877752086055,
+              "leader_longitudinal_speed_world_units_per_sec": 2.379515475472024,
+              "closing_speed_world_units_per_sec": 0.03327229973658152,
+              "ttc_sec": 176.6652078774652,
+              "thw_sec": 2.436210018105011
+            },
+            {
+              "time_sec": 2.0,
+              "longitudinal_gap_world_units": 5.840388779848336,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4841720289130036,
+              "leader_longitudinal_speed_world_units_per_sec": 2.446503059236834,
+              "closing_speed_world_units_per_sec": 0.03766896967616962,
+              "ttc_sec": 155.04508963363338,
+              "thw_sec": 2.351040391676863
+            },
+            {
+              "time_sec": 3.0,
+              "longitudinal_gap_world_units": 5.797976747697417,
+              "follower_longitudinal_speed_world_units_per_sec": 2.5587717895410176,
+              "leader_longitudinal_speed_world_units_per_sec": 2.5163597573900987,
+              "closing_speed_world_units_per_sec": 0.04241203215091893,
+              "ttc_sec": 136.7059405940725,
+              "thw_sec": 2.265921787709499
+            },
+            {
+              "time_sec": 4.0,
+              "longitudinal_gap_world_units": 5.750445413774036,
+              "follower_longitudinal_speed_world_units_per_sec": 2.6367831245880033,
+              "leader_longitudinal_speed_world_units_per_sec": 2.5892517906646226,
+              "closing_speed_world_units_per_sec": 0.047531333923380714,
+              "ttc_sec": 120.9822014051532,
+              "thw_sec": 2.1808564231738026
+            }
+          ],
+          "summary": {
+            "shared_sample_count": 5,
+            "min_ttc_sec": 120.9822014051532,
+            "mean_ttc_sec": 153.4127294775579,
+            "min_thw_sec": 2.1808564231738026,
+            "mean_thw_sec": 2.3368057241330353
+          }
+        }
+      ]
+    },
+    {
+      "path": "outputs/homography/template_shift_x_5px.json",
+      "method": "synthetic_image_space_perturbation",
+      "source_points": "data/annotations/homography_points.template.json",
+      "tracks": [
+        {
+          "track_id": "synthetic_follower",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                260.0,
+                360.0
+              ],
+              "world_point": [
+                1.1494252873563222,
+                5.517241379310351
+              ],
+              "longitudinal_position_world_units": 5.517241379310351
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                280.0,
+                385.0
+              ],
+              "world_point": [
+                2.069970845481051,
+                7.930029154518957
+              ],
+              "longitudinal_position_world_units": 7.930029154518957
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                300.0,
+                410.0
+              ],
+              "world_point": [
+                3.017751479289941,
+                10.414201183431954
+              ],
+              "longitudinal_position_world_units": 10.414201183431954
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                320.0,
+                435.0
+              ],
+              "world_point": [
+                3.9939939939939975,
+                12.972972972972975
+              ],
+              "longitudinal_position_world_units": 12.972972972972975
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                340.0,
+                460.0
+              ],
+              "world_point": [
+                5.000000000000003,
+                15.609756097560979
+              ],
+              "longitudinal_position_world_units": 15.609756097560979
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.582430826329964,
+              "longitudinal_speed_world_units_per_sec": 2.4127877752086055
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.658834105215461,
+              "longitudinal_speed_world_units_per_sec": 2.4841720289129974
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.738678973239956,
+              "longitudinal_speed_world_units_per_sec": 2.558771789541021
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.822175283399709,
+              "longitudinal_speed_world_units_per_sec": 2.6367831245880033
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07640327888549692,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07138425370439183
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07984486802449497,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07459976062802376
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.08349631015975323,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07801133504698221
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.80211918818509,
+            "mean_speed_world_units_per_sec": 2.7005297970462725,
+            "max_speed_world_units_per_sec": 2.822175283399709,
+            "mean_longitudinal_speed_world_units_per_sec": 2.5231286795626566,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07991481902324837,
+            "max_abs_acceleration_world_units_per_sec2": 0.08349631015975323,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.07466511645979927,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07801133504698221
+          }
+        },
+        {
+          "track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                320.0,
+                420.0
+              ],
+              "world_point": [
+                3.690476190476193,
+                11.428571428571432
+              ],
+              "longitudinal_position_world_units": 11.428571428571432
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                338.0,
+                443.0
+              ],
+              "world_point": [
+                4.59263729631865,
+                13.808086904043453
+              ],
+              "longitudinal_position_world_units": 13.808086904043453
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                356.0,
+                466.0
+              ],
+              "world_point": [
+                5.520195838433296,
+                16.254589963280296
+              ],
+              "longitudinal_position_world_units": 16.254589963280296
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                374.0,
+                489.0
+              ],
+              "world_point": [
+                6.4742396027312274,
+                18.770949720670394
+              ],
+              "longitudinal_position_world_units": 18.770949720670394
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                392.0,
+                512.0
+              ],
+              "world_point": [
+                7.455919395465999,
+                21.360201511335017
+              ],
+              "longitudinal_position_world_units": 21.360201511335017
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.5447963688487376,
+              "longitudinal_speed_world_units_per_sec": 2.3795154754720205
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.616436903100298,
+              "longitudinal_speed_world_units_per_sec": 2.446503059236843
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.6911458401224047,
+              "longitudinal_speed_world_units_per_sec": 2.5163597573900987
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.769100946322423,
+              "longitudinal_speed_world_units_per_sec": 2.5892517906646226
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07164053425156025,
+              "longitudinal_acceleration_world_units_per_sec2": 0.06698758376482239
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07470893702210679,
+              "longitudinal_acceleration_world_units_per_sec2": 0.06985669815325579
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.07795510620001833,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07289203327452398
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.621480058393862,
+            "mean_speed_world_units_per_sec": 2.6553700145984656,
+            "max_speed_world_units_per_sec": 2.769100946322423,
+            "mean_longitudinal_speed_world_units_per_sec": 2.482907520690896,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07476819249122846,
+            "max_abs_acceleration_world_units_per_sec2": 0.07795510620001833,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.06991210506420072,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07289203327452398
+          }
+        }
+      ],
+      "pairwise_ttc_thw": [
+        {
+          "follower_track_id": "synthetic_follower",
+          "leader_track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "longitudinal_gap_world_units": 5.911330049261081,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4127877752086055,
+              "leader_longitudinal_speed_world_units_per_sec": 2.3795154754720205,
+              "closing_speed_world_units_per_sec": 0.033272299736585076,
+              "ttc_sec": 177.66520787744605,
+              "thw_sec": 2.449999999999999
+            },
+            {
+              "time_sec": 1.0,
+              "longitudinal_gap_world_units": 5.878057749524496,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4127877752086055,
+              "leader_longitudinal_speed_world_units_per_sec": 2.3795154754720205,
+              "closing_speed_world_units_per_sec": 0.033272299736585076,
+              "ttc_sec": 176.66520787744605,
+              "thw_sec": 2.436210018105007
+            },
+            {
+              "time_sec": 2.0,
+              "longitudinal_gap_world_units": 5.840388779848341,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4841720289129974,
+              "leader_longitudinal_speed_world_units_per_sec": 2.446503059236843,
+              "closing_speed_world_units_per_sec": 0.03766896967615452,
+              "ttc_sec": 155.04508963369568,
+              "thw_sec": 2.351040391676871
+            },
+            {
+              "time_sec": 3.0,
+              "longitudinal_gap_world_units": 5.797976747697419,
+              "follower_longitudinal_speed_world_units_per_sec": 2.558771789541021,
+              "leader_longitudinal_speed_world_units_per_sec": 2.5163597573900987,
+              "closing_speed_world_units_per_sec": 0.042412032150922485,
+              "ttc_sec": 136.7059405940611,
+              "thw_sec": 2.265921787709497
+            },
+            {
+              "time_sec": 4.0,
+              "longitudinal_gap_world_units": 5.750445413774038,
+              "follower_longitudinal_speed_world_units_per_sec": 2.6367831245880033,
+              "leader_longitudinal_speed_world_units_per_sec": 2.5892517906646226,
+              "closing_speed_world_units_per_sec": 0.047531333923380714,
+              "ttc_sec": 120.98220140515325,
+              "thw_sec": 2.1808564231738035
+            }
+          ],
+          "summary": {
+            "shared_sample_count": 5,
+            "min_ttc_sec": 120.98220140515325,
+            "mean_ttc_sec": 153.41272947756042,
+            "min_thw_sec": 2.1808564231738035,
+            "mean_thw_sec": 2.3368057241330353
+          }
+        }
+      ]
+    },
+    {
+      "path": "outputs/homography/template_shift_y_10px.json",
+      "method": "synthetic_image_space_perturbation",
+      "source_points": "data/annotations/homography_points.template.json",
+      "tracks": [
+        {
+          "track_id": "synthetic_follower",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                260.0,
+                360.0
+              ],
+              "world_point": [
+                1.0857142857142859,
+                4.571428571428571
+              ],
+              "longitudinal_position_world_units": 4.571428571428571
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                280.0,
+                385.0
+              ],
+              "world_point": [
+                2.0,
+                6.956521739130435
+              ],
+              "longitudinal_position_world_units": 6.956521739130435
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                300.0,
+                410.0
+              ],
+              "world_point": [
+                2.9411764705882377,
+                9.411764705882353
+              ],
+              "longitudinal_position_world_units": 9.411764705882353
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                320.0,
+                435.0
+              ],
+              "world_point": [
+                3.9104477611940296,
+                11.940298507462686
+              ],
+              "longitudinal_position_world_units": 11.940298507462686
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                340.0,
+                460.0
+              ],
+              "world_point": [
+                4.909090909090912,
+                14.545454545454547
+              ],
+              "longitudinal_position_world_units": 14.545454545454547
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.5543272668092176,
+              "longitudinal_speed_world_units_per_sec": 2.3850931677018634
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.629454539362431,
+              "longitudinal_speed_world_units_per_sec": 2.4552429667519187
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.707945719641903,
+              "longitudinal_speed_world_units_per_sec": 2.5285338015803323
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.790004680843178,
+              "longitudinal_speed_world_units_per_sec": 2.6051560379918612
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.0751272725532135,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07014979905005525
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07849118027947188,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07329083482841359
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.08205896120127498,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07662223641152899
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.68173220665673,
+            "mean_speed_world_units_per_sec": 2.6704330516641823,
+            "max_speed_world_units_per_sec": 2.790004680843178,
+            "mean_longitudinal_speed_world_units_per_sec": 2.493506493506494,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07855913801132013,
+            "max_abs_acceleration_world_units_per_sec2": 0.08205896120127498,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.07335429009666594,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07662223641152899
+          }
+        },
+        {
+          "track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                320.0,
+                420.0
+              ],
+              "world_point": [
+                3.6094674556213038,
+                10.414201183431953
+              ],
+              "longitudinal_position_world_units": 10.414201183431953
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                338.0,
+                443.0
+              ],
+              "world_point": [
+                4.505098980203961,
+                12.765446910617875
+              ],
+              "longitudinal_position_world_units": 12.765446910617875
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                356.0,
+                466.0
+              ],
+              "world_point": [
+                5.4257907542579105,
+                15.182481751824819
+              ],
+              "longitudinal_position_world_units": 15.182481751824819
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                374.0,
+                489.0
+              ],
+              "world_point": [
+                6.372609500308454,
+                17.668106107341142
+              ],
+              "longitudinal_position_world_units": 17.668106107341142
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                392.0,
+                512.0
+              ],
+              "world_point": [
+                7.346683354192744,
+                20.2252816020025
+              ],
+              "longitudinal_position_world_units": 20.2252816020025
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.5160509329972465,
+              "longitudinal_speed_world_units_per_sec": 2.3512457271859226
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.5864513848937665,
+              "longitudinal_speed_world_units_per_sec": 2.4170348412069433
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.6598485247488557,
+              "longitudinal_speed_world_units_per_sec": 2.4856243555163235
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.736414877776679,
+              "longitudinal_speed_world_units_per_sec": 2.557175494661358
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07040045189652,
+              "longitudinal_acceleration_world_units_per_sec2": 0.06578911402102072
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07339713985508922,
+              "longitudinal_acceleration_world_units_per_sec2": 0.0685895143093802
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.07656635302782311,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07155113914503453
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.498765720416547,
+            "mean_speed_world_units_per_sec": 2.6246914301041366,
+            "max_speed_world_units_per_sec": 2.736414877776679,
+            "mean_longitudinal_speed_world_units_per_sec": 2.452770104642637,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07345464825981078,
+            "max_abs_acceleration_world_units_per_sec2": 0.07656635302782311,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.06864325582514515,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07155113914503453
+          }
+        }
+      ],
+      "pairwise_ttc_thw": [
+        {
+          "follower_track_id": "synthetic_follower",
+          "leader_track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "longitudinal_gap_world_units": 5.842772612003381,
+              "follower_longitudinal_speed_world_units_per_sec": 2.3850931677018634,
+              "leader_longitudinal_speed_world_units_per_sec": 2.3512457271859226,
+              "closing_speed_world_units_per_sec": 0.033847440515940797,
+              "ttc_sec": 172.62081040519647,
+              "thw_sec": 2.4497041420118344
+            },
+            {
+              "time_sec": 1.0,
+              "longitudinal_gap_world_units": 5.808925171487441,
+              "follower_longitudinal_speed_world_units_per_sec": 2.3850931677018634,
+              "leader_longitudinal_speed_world_units_per_sec": 2.3512457271859226,
+              "closing_speed_world_units_per_sec": 0.033847440515940797,
+              "ttc_sec": 171.62081040519647,
+              "thw_sec": 2.4355128974205154
+            },
+            {
+              "time_sec": 2.0,
+              "longitudinal_gap_world_units": 5.770717045942465,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4552429667519187,
+              "leader_longitudinal_speed_world_units_per_sec": 2.4170348412069433,
+              "closing_speed_world_units_per_sec": 0.038208125544975324,
+              "ttc_sec": 151.03376477209468,
+              "thw_sec": 2.350364963503649
+            },
+            {
+              "time_sec": 3.0,
+              "longitudinal_gap_world_units": 5.727807599878457,
+              "follower_longitudinal_speed_world_units_per_sec": 2.5285338015803323,
+              "leader_longitudinal_speed_world_units_per_sec": 2.4856243555163235,
+              "closing_speed_world_units_per_sec": 0.042909446064008705,
+              "ttc_sec": 133.4859366707786,
+              "thw_sec": 2.265268352868599
+            },
+            {
+              "time_sec": 4.0,
+              "longitudinal_gap_world_units": 5.679827056547953,
+              "follower_longitudinal_speed_world_units_per_sec": 2.6051560379918612,
+              "leader_longitudinal_speed_world_units_per_sec": 2.557175494661358,
+              "closing_speed_world_units_per_sec": 0.04798054333050317,
+              "ttc_sec": 118.37771442944579,
+              "thw_sec": 2.1802252816019987
+            }
+          ],
+          "summary": {
+            "shared_sample_count": 5,
+            "min_ttc_sec": 118.37771442944579,
+            "mean_ttc_sec": 149.4278073365424,
+            "min_thw_sec": 2.1802252816019987,
+            "mean_thw_sec": 2.3362151274813194
+          }
+        }
+      ]
+    },
+    {
+      "path": "outputs/homography/template_rotate_0_5deg.json",
+      "method": "synthetic_image_space_perturbation",
+      "source_points": "data/annotations/homography_points.template.json",
+      "tracks": [
+        {
+          "track_id": "synthetic_follower",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                260.0,
+                360.0
+              ],
+              "world_point": [
+                1.2304847386530382,
+                5.400890447460443
+              ],
+              "longitudinal_position_world_units": 5.400890447460443
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                280.0,
+                385.0
+              ],
+              "world_point": [
+                2.149703691630826,
+                7.827236606397178
+              ],
+              "longitudinal_position_world_units": 7.827236606397178
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                300.0,
+                410.0
+              ],
+              "world_point": [
+                3.0962930954421015,
+                10.325829087097693
+              ],
+              "longitudinal_position_world_units": 10.325829087097693
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                320.0,
+                435.0
+              ],
+              "world_point": [
+                4.071493889362829,
+                12.89994344021938
+              ],
+              "longitudinal_position_world_units": 12.89994344021938
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                340.0,
+                460.0
+              ],
+              "world_point": [
+                5.0766231804650985,
+                15.553056266929898
+              ],
+              "longitudinal_position_world_units": 15.553056266929898
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.594632761394303,
+              "longitudinal_speed_world_units_per_sec": 2.4263461589367346
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.6718899460907704,
+              "longitudinal_speed_world_units_per_sec": 2.4985924807005153
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.752649867202637,
+              "longitudinal_speed_world_units_per_sec": 2.5741143531216863
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.8371275197085573,
+              "longitudinal_speed_world_units_per_sec": 2.653112826710519
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07725718469646736,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07224632176378076
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.0807599211118668,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07552187242117103
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.0844776525059201,
+              "longitudinal_acceleration_world_units_per_sec2": 0.0789984735888325
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.856300094396268,
+            "mean_speed_world_units_per_sec": 2.714075023599067,
+            "max_speed_world_units_per_sec": 2.8371275197085573,
+            "mean_longitudinal_speed_world_units_per_sec": 2.538041454867364,
+            "mean_abs_acceleration_world_units_per_sec2": 0.08083158610475143,
+            "max_abs_acceleration_world_units_per_sec2": 0.0844776525059201,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.0755888892579281,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.0789984735888325
+          }
+        },
+        {
+          "track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "image_point": [
+                320.0,
+                420.0
+              ],
+              "world_point": [
+                3.77053820615006,
+                11.356898134624569
+              ],
+              "longitudinal_position_world_units": 11.356898134624569
+            },
+            {
+              "time_sec": 1.0,
+              "image_point": [
+                338.0,
+                443.0
+              ],
+              "world_point": [
+                4.671835141541876,
+                13.750782679269996
+              ],
+              "longitudinal_position_world_units": 13.750782679269996
+            },
+            {
+              "time_sec": 2.0,
+              "image_point": [
+                356.0,
+                466.0
+              ],
+              "world_point": [
+                5.598671403652926,
+                16.21250080584951
+              ],
+              "longitudinal_position_world_units": 16.21250080584951
+            },
+            {
+              "time_sec": 3.0,
+              "image_point": [
+                374.0,
+                489.0
+              ],
+              "world_point": [
+                6.552148124485243,
+                18.74497716968783
+              ],
+              "longitudinal_position_world_units": 18.74497716968783
+            },
+            {
+              "time_sec": 4.0,
+              "image_point": [
+                392.0,
+                512.0
+              ],
+              "world_point": [
+                7.533430659679179,
+                21.35130700693514
+              ],
+              "longitudinal_position_world_units": 21.35130700693514
+            }
+          ],
+          "velocities": [
+            {
+              "start_time_sec": 0.0,
+              "end_time_sec": 1.0,
+              "mid_time_sec": 0.5,
+              "speed_world_units_per_sec": 2.5579326376663882,
+              "longitudinal_speed_world_units_per_sec": 2.3938845446454273
+            },
+            {
+              "start_time_sec": 1.0,
+              "end_time_sec": 2.0,
+              "mid_time_sec": 1.5,
+              "speed_world_units_per_sec": 2.630414718536628,
+              "longitudinal_speed_world_units_per_sec": 2.4617181265795125
+            },
+            {
+              "start_time_sec": 2.0,
+              "end_time_sec": 3.0,
+              "mid_time_sec": 2.5,
+              "speed_world_units_per_sec": 2.706021875478635,
+              "longitudinal_speed_world_units_per_sec": 2.5324763638383203
+            },
+            {
+              "start_time_sec": 3.0,
+              "end_time_sec": 4.0,
+              "mid_time_sec": 3.5,
+              "speed_world_units_per_sec": 2.784936378878742,
+              "longitudinal_speed_world_units_per_sec": 2.606329837247312
+            }
+          ],
+          "accelerations": [
+            {
+              "start_mid_time_sec": 0.5,
+              "end_mid_time_sec": 1.5,
+              "acceleration_world_units_per_sec2": 0.07248208087023977,
+              "longitudinal_acceleration_world_units_per_sec2": 0.06783358193408517
+            },
+            {
+              "start_mid_time_sec": 1.5,
+              "end_mid_time_sec": 2.5,
+              "acceleration_world_units_per_sec2": 0.07560715694200715,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07075823725880781
+            },
+            {
+              "start_mid_time_sec": 2.5,
+              "end_mid_time_sec": 3.5,
+              "acceleration_world_units_per_sec2": 0.07891450340010664,
+              "longitudinal_acceleration_world_units_per_sec2": 0.07385347340899173
+            }
+          ],
+          "summary": {
+            "sample_count": 5,
+            "duration_sec": 4.0,
+            "path_length_world_units": 10.679305610560393,
+            "mean_speed_world_units_per_sec": 2.669826402640098,
+            "max_speed_world_units_per_sec": 2.784936378878742,
+            "mean_longitudinal_speed_world_units_per_sec": 2.498602218077643,
+            "mean_abs_acceleration_world_units_per_sec2": 0.07566791373745119,
+            "max_abs_acceleration_world_units_per_sec2": 0.07891450340010664,
+            "mean_abs_longitudinal_acceleration_world_units_per_sec2": 0.07081509753396158,
+            "max_abs_longitudinal_acceleration_world_units_per_sec2": 0.07385347340899173
+          }
+        }
+      ],
+      "pairwise_ttc_thw": [
+        {
+          "follower_track_id": "synthetic_follower",
+          "leader_track_id": "synthetic_leader",
+          "samples": [
+            {
+              "time_sec": 0.0,
+              "longitudinal_gap_world_units": 5.956007687164125,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4263461589367346,
+              "leader_longitudinal_speed_world_units_per_sec": 2.3938845446454273,
+              "closing_speed_world_units_per_sec": 0.03246161429130723,
+              "ttc_sec": 183.4784811906,
+              "thw_sec": 2.4547229855175106
+            },
+            {
+              "time_sec": 1.0,
+              "longitudinal_gap_world_units": 5.923546072872818,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4263461589367346,
+              "leader_longitudinal_speed_world_units_per_sec": 2.3938845446454273,
+              "closing_speed_world_units_per_sec": 0.03246161429130723,
+              "ttc_sec": 182.4784811906,
+              "thw_sec": 2.4413441796238238
+            },
+            {
+              "time_sec": 2.0,
+              "longitudinal_gap_world_units": 5.886671718751815,
+              "follower_longitudinal_speed_world_units_per_sec": 2.4985924807005153,
+              "leader_longitudinal_speed_world_units_per_sec": 2.4617181265795125,
+              "closing_speed_world_units_per_sec": 0.03687435412100282,
+              "ttc_sec": 159.64135126095394,
+              "thw_sec": 2.355995130947246
+            },
+            {
+              "time_sec": 3.0,
+              "longitudinal_gap_world_units": 5.845033729468449,
+              "follower_longitudinal_speed_world_units_per_sec": 2.5741143531216863,
+              "leader_longitudinal_speed_world_units_per_sec": 2.5324763638383203,
+              "closing_speed_world_units_per_sec": 0.04163798928336604,
+              "ttc_sec": 140.37742528079957,
+              "thw_sec": 2.270696996184356
+            },
+            {
+              "time_sec": 4.0,
+              "longitudinal_gap_world_units": 5.798250740005242,
+              "follower_longitudinal_speed_world_units_per_sec": 2.653112826710519,
+              "leader_longitudinal_speed_world_units_per_sec": 2.606329837247312,
+              "closing_speed_world_units_per_sec": 0.0467829894632068,
+              "ttc_sec": 123.93929516978314,
+              "thw_sec": 2.1854520025046376
+            }
+          ],
+          "summary": {
+            "shared_sample_count": 5,
+            "min_ttc_sec": 123.93929516978314,
+            "mean_ttc_sec": 157.98300681854732,
+            "min_thw_sec": 2.1854520025046376,
+            "mean_thw_sec": 2.3416422589555146
+          }
+        }
+      ]
+    }
+  ],
+  "sensitivity_vs_reference": [
+    {
+      "path": "outputs/homography/template_homography.json",
+      "track_comparisons": [
+        {
+          "track_id": "synthetic_follower",
+          "position_rmse_world_units": 0.0,
+          "max_position_error_world_units": 0.0,
+          "mean_speed_delta_world_units_per_sec": 0.0
+        },
+        {
+          "track_id": "synthetic_leader",
+          "position_rmse_world_units": 0.0,
+          "max_position_error_world_units": 0.0,
+          "mean_speed_delta_world_units_per_sec": 0.0
+        }
+      ],
+      "overall_position_rmse_world_units": 0.0,
+      "max_position_error_world_units": 0.0,
+      "max_abs_mean_speed_delta_world_units_per_sec": 0.0
+    },
+    {
+      "path": "outputs/homography/template_shift_x_5px.json",
+      "track_comparisons": [
+        {
+          "track_id": "synthetic_follower",
+          "position_rmse_world_units": 0.11842095724985405,
+          "max_position_error_world_units": 0.12195121951219523,
+          "mean_speed_delta_world_units_per_sec": -0.000625083884855826
+        },
+        {
+          "track_id": "synthetic_leader",
+          "position_rmse_world_units": 0.12247183389606624,
+          "max_position_error_world_units": 0.12594458438287237,
+          "mean_speed_delta_world_units_per_sec": -0.000611753758371858
+        }
+      ],
+      "overall_position_rmse_world_units": 0.12046342435328118,
+      "max_position_error_world_units": 0.12594458438287237,
+      "max_abs_mean_speed_delta_world_units_per_sec": 0.000625083884855826
+    },
+    {
+      "path": "outputs/homography/template_shift_y_10px.json",
+      "track_comparisons": [
+        {
+          "track_id": "synthetic_follower",
+          "position_rmse_world_units": 1.0235064145562756,
+          "max_position_error_world_units": 1.0853788765075554,
+          "mean_speed_delta_world_units_per_sec": -0.030721829266946
+        },
+        {
+          "track_id": "synthetic_leader",
+          "position_rmse_world_units": 1.0960331370004033,
+          "max_position_error_world_units": 1.1590311157528637,
+          "mean_speed_delta_world_units_per_sec": -0.03129033825270078
+        }
+      ],
+      "overall_position_rmse_world_units": 1.0603900268393671,
+      "max_position_error_world_units": 1.1590311157528637,
+      "max_abs_mean_speed_delta_world_units_per_sec": 0.03129033825270078
+    },
+    {
+      "path": "outputs/homography/template_rotate_0_5deg.json",
+      "track_comparisons": [
+        {
+          "track_id": "synthetic_follower",
+          "position_rmse_world_units": 0.09841292764156025,
+          "max_position_error_world_units": 0.12118416678375304,
+          "mean_speed_delta_world_units_per_sec": 0.012920142667938617
+        },
+        {
+          "track_id": "synthetic_leader",
+          "position_rmse_world_units": 0.06418930687401957,
+          "max_position_error_world_units": 0.08159006272585723,
+          "mean_speed_delta_world_units_per_sec": 0.01384463428326077
+        }
+      ],
+      "overall_position_rmse_world_units": 0.0830824032029347,
+      "max_position_error_world_units": 0.12118416678375304,
+      "max_abs_mean_speed_delta_world_units_per_sec": 0.01384463428326077
+    }
+  ],
+  "warnings": [
+    "outputs/homography/template_shift_x_5px.json: position RMSE 0.120463 exceeds 0.050000",
+    "outputs/homography/template_shift_y_10px.json: position RMSE 1.060390 exceeds 0.050000",
+    "outputs/homography/template_rotate_0_5deg.json: position RMSE 0.083082 exceeds 0.050000"
+  ],
+  "interpretation_note": "Feature changes quantify sensitivity to calibration assumptions. Synthetic perturbation results are software and metric checks, not real-world calibration evidence.",
+  "provenance": {
+    "created_utc": "2026-07-05T01:02:53.862905+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/analyze_trajectory_sensitivity.py",
+      "--tracks",
+      "data/annotations/vehicle_tracks.synthetic.example.json",
+      "--homographies",
+      "outputs/homography/template_homography.json",
+      "outputs/homography/template_shift_x_5px.json",
+      "outputs/homography/template_shift_y_10px.json",
+      "outputs/homography/template_rotate_0_5deg.json",
+      "--output",
+      "outputs/trajectory_sensitivity/template_synthetic_trajectory_sensitivity.json",
+      "--warn-position-rmse",
+      "0.05",
+      "--warn-speed-delta",
+      "0.05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/analyze_trajectory_sensitivity.py",
+      "exists": true,
+      "size_bytes": 21002,
+      "sha256": "6d5c0c8b427839ae7f64e9eee8c047b5c31579f3d68791c6b890aaf6b3cbc490"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "data/annotations/vehicle_tracks.synthetic.example.json",
+        "exists": true,
+        "size_bytes": 1267,
+        "sha256": "1720fd9731eb1be3dcacd3fc96a39dbdbfb6217aeacccf9ed8d3261d0b7fe244"
+      },
+      {
+        "path": "outputs/homography/template_homography.json",
+        "exists": true,
+        "size_bytes": 2299,
+        "sha256": "81e1ffdb3f17d56ed4fbf0ae9e5413c19a367b97bd28788a49d4830cd306b3b0"
+      },
+      {
+        "path": "outputs/homography/template_shift_x_5px.json",
+        "exists": true,
+        "size_bytes": 3122,
+        "sha256": "bd578c76030a0d8889c660566c6eb10a47b36bf4768fb48e8fc4bb7605b440bb"
+      },
+      {
+        "path": "outputs/homography/template_shift_y_10px.json",
+        "exists": true,
+        "size_bytes": 3131,
+        "sha256": "e044bc63bb9082d13550a720470d4a93631dc45acf685480803322e5594f56a4"
+      },
+      {
+        "path": "outputs/homography/template_rotate_0_5deg.json",
+        "exists": true,
+        "size_bytes": 3271,
+        "sha256": "fb9e2043c120d89fb9aed15cac3a2e2b6dac3f9cf53a8baf1cd9216ef17b265f"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/trajectory_sensitivity/template_synthetic_trajectory_sensitivity.json"
+    ],
+    "extra": {
+      "longitudinal_axis_world": [
+        0.0,
+        1.0
+      ],
+      "warn_speed_delta": 0.05,
+      "warn_position_rmse": 0.05
+    }
+  }
+}

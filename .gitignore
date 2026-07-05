@@ -1,0 +1,18 @@
+# Raw video sources: large and license-restricted; re-download from the
+# source URL recorded in the matching data/scenes/<scene>.json scene card.
+data/raw_videos/*.ogv
+data/raw_videos/*.mp4
+data/raw_videos/*.webm
+data/raw_videos/*.avi
+data/raw_videos/*.mov
+data/raw_videos/*.mkv
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,112 @@
+{
+  "created_utc": "2026-07-05T22:48:48.823331+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "Loop 2 first real-scene proof-run: download CC BY-SA clip, scene card, frame extraction, homography, ORB drift + stability, trajectory sensitivity, summary, docs",
+  "exit_code": 0,
+  "notes": "Reached Level 4 on real footage; scale assumed; near-field calibration only",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "data/raw_videos/chiangmai_intersection.ogv",
+      "exists": true,
+      "size_bytes": 34524975,
+      "sha256": "1fea03b98e8a058b6ac31eac291cad9a309b433bb15ab472d1b4b7fc8b4d60d4"
+    },
+    {
+      "path": "data/scenes/chiangmai_intersection.json",
+      "exists": true,
+      "size_bytes": 1626,
+      "sha256": "a520680ed718728bd17c5f096d97cd3010ab7a6e813409393ca532c1a4716de3"
+    },
+    {
+      "path": "data/annotations/homography_points.chiangmai_intersection.json",
+      "exists": true,
+      "size_bytes": 1017,
+      "sha256": "e267d3e6ad6a0685323fb97a40d53c66681b4aeb7c2a51673ef8200f9306c2c6"
+    },
+    {
+      "path": "data/annotations/homography_points.chiangmai_intersection.t13.json",
+      "exists": true,
+      "size_bytes": 947,
+      "sha256": "a22b6eecc5a47d2982185a774172864f9ba2bac41e5f577e7229e38df23a6dc8"
+    },
+    {
+      "path": "data/annotations/stability_anchors.chiangmai_intersection.json",
+      "exists": true,
+      "size_bytes": 697,
+      "sha256": "4df26c7cfe1ac53270d9e092890253f7209b7e0a38aaee237520782633ccadaf"
+    },
+    {
+      "path": "data/annotations/vehicle_tracks.chiangmai_intersection_probe.json",
+      "exists": true,
+      "size_bytes": 987,
+      "sha256": "01264e6396218af996cab0e4e0bcf919680c848b8cbe5b5eb2605f0dcb7fa54c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/frames/chiangmai_intersection/manifest.json",
+      "exists": true,
+      "size_bytes": 14924,
+      "sha256": "186914db7e214da5bd9b1106f0b5a0b28b8dfe671b0ae2c9007b9c544986396e"
+    },
+    {
+      "path": "outputs/homography/chiangmai_intersection_homography.json",
+      "exists": true,
+      "size_bytes": 2490,
+      "sha256": "7a0073fabb0896801ab012a5641b5df1b27aaef944fe98afe485e76c4b36e9ab"
+    },
+    {
+      "path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "exists": true,
+      "size_bytes": 2514,
+      "sha256": "02cf3d9937ed02ad1f2dce6348010d19d2580be6f0aecaa76a8732e1ceba56ef"
+    },
+    {
+      "path": "outputs/homography/chiangmai_intersection_stability.json",
+      "exists": true,
+      "size_bytes": 5244,
+      "sha256": "9ae38e71f6b9568dfd531bef1fcac03e3e4fde4c2bd73c9ae9d07c47e52cfad6"
+    },
+    {
+      "path": "outputs/homography/chiangmai_intersection_overlay.png",
+      "exists": true,
+      "size_bytes": 2473435,
+      "sha256": "8bab80d2a2cbc4a5b76ba835d22bec41cff27bbd4eb6150dc8f94881d58aaa69"
+    },
+    {
+      "path": "outputs/trajectory_sensitivity/chiangmai_intersection_sensitivity.json",
+      "exists": true,
+      "size_bytes": 15518,
+      "sha256": "285eb12473901f39af69d4cedb4ed9055fce4483b1b8ca63df91db020ffe1ea8"
+    },
+    {
+      "path": "research/results/loop_02_chiangmai_intersection_first_real_scene.md",
+      "exists": true,
+      "size_bytes": 5227,
+      "sha256": "31c4484df22433131728da22daefda5c06af05da4c23c10d81aa8c98a2abebd5"
+    },
+    {
+      "path": "research/results/chiangmai_intersection_summary.md",
+      "exists": true,
+      "size_bytes": 993,
+      "sha256": "c9b96a29d038bc1a26cff4bc9e33b1bc1d4f0380a7572cf36ebee72e648c00fe"
+    },
+    {
+      "path": "research/results/chiangmai_intersection_summary.csv",
+      "exists": true,
+      "size_bytes": 918,
+      "sha256": "7affcff4ce99e70f353c40b892342759c258fedf555174e2fab93c91cb8f87bc"
+    }
+  ]
+}

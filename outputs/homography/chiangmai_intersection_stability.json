@@ -1,0 +1,182 @@
+{
+  "reference_index": 0,
+  "reference_path": "outputs/homography/chiangmai_intersection_homography.json",
+  "anchor_count": 16,
+  "anchors_image_points": [
+    [
+      219.20000000000002,
+      930.5600000000001
+    ],
+    [
+      332.40000000000003,
+      923.5200000000001
+    ],
+    [
+      445.6,
+      916.48
+    ],
+    [
+      558.8000000000001,
+      909.44
+    ],
+    [
+      242.4,
+      887.1199999999999
+    ],
+    [
+      342.79999999999995,
+      884.04
+    ],
+    [
+      443.20000000000005,
+      880.9599999999999
+    ],
+    [
+      543.6,
+      877.8800000000001
+    ],
+    [
+      265.6,
+      843.6800000000001
+    ],
+    [
+      353.20000000000005,
+      844.5600000000001
+    ],
+    [
+      440.79999999999995,
+      845.44
+    ],
+    [
+      528.4000000000001,
+      846.32
+    ],
+    [
+      288.8,
+      800.2399999999999
+    ],
+    [
+      363.59999999999997,
+      805.0799999999999
+    ],
+    [
+      438.4,
+      809.92
+    ],
+    [
+      513.2,
+      814.76
+    ]
+  ],
+  "per_result_vs_reference": [
+    {
+      "index": 0,
+      "path": "outputs/homography/chiangmai_intersection_homography.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.chiangmai_intersection.json",
+      "mean_reprojection_error_world_units": 6.2948647290095645e-15,
+      "max_reprojection_error_world_units": 1.390219125818473e-14,
+      "mean_displacement_world_units": 0.0,
+      "median_displacement_world_units": 0.0,
+      "p95_displacement_world_units": 0.0,
+      "max_displacement_world_units": 0.0
+    },
+    {
+      "index": 1,
+      "path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.chiangmai_intersection.t13.json",
+      "mean_reprojection_error_world_units": 1.3566369897907917e-06,
+      "max_reprojection_error_world_units": 3.248290065432267e-06,
+      "mean_displacement_world_units": 1.2811172637597579,
+      "median_displacement_world_units": 1.2322441680388365,
+      "p95_displacement_world_units": 1.9570039204067673,
+      "max_displacement_world_units": 2.140044867577674
+    }
+  ],
+  "consecutive_drift": [
+    {
+      "from_index": 0,
+      "to_index": 1,
+      "from_path": "outputs/homography/chiangmai_intersection_homography.json",
+      "to_path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "mean_displacement_world_units": 1.2811172637597579,
+      "median_displacement_world_units": 1.2322441680388365,
+      "p95_displacement_world_units": 1.9570039204067673,
+      "max_displacement_world_units": 2.140044867577674
+    }
+  ],
+  "warnings": [
+    "outputs/homography/chiangmai_intersection_homography_t13.json: mean displacement 1.281117 exceeds 0.500000",
+    "outputs/homography/chiangmai_intersection_homography_t13.json: max displacement 2.140045 exceeds 1.500000"
+  ],
+  "provenance": {
+    "created_utc": "2026-07-05T22:38:35.263292+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/score_homography_stability.py",
+      "--results",
+      "outputs/homography/chiangmai_intersection_homography.json",
+      "outputs/homography/chiangmai_intersection_homography_t13.json",
+      "--output",
+      "outputs/homography/chiangmai_intersection_stability.json",
+      "--anchors",
+      "data/annotations/stability_anchors.chiangmai_intersection.json",
+      "--reference-index",
+      "0",
+      "--warn-mean-world-units",
+      "0.5",
+      "--warn-max-world-units",
+      "1.5"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/score_homography_stability.py",
+      "exists": true,
+      "size_bytes": 13404,
+      "sha256": "fd536055fa73244d08760826dc992b046196cae78d65bf0c47b53633f3052f33"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "outputs/homography/chiangmai_intersection_homography.json",
+        "exists": true,
+        "size_bytes": 2490,
+        "sha256": "7a0073fabb0896801ab012a5641b5df1b27aaef944fe98afe485e76c4b36e9ab"
+      },
+      {
+        "path": "outputs/homography/chiangmai_intersection_homography_t13.json",
+        "exists": true,
+        "size_bytes": 2514,
+        "sha256": "02cf3d9937ed02ad1f2dce6348010d19d2580be6f0aecaa76a8732e1ceba56ef"
+      },
+      {
+        "path": "data/annotations/stability_anchors.chiangmai_intersection.json",
+        "exists": true,
+        "size_bytes": 697,
+        "sha256": "4df26c7cfe1ac53270d9e092890253f7209b7e0a38aaee237520782633ccadaf"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/homography/chiangmai_intersection_stability.json"
+    ],
+    "extra": {
+      "reference_index": 0,
+      "anchor_source": "data/annotations/stability_anchors.chiangmai_intersection.json",
+      "image_width": null,
+      "image_height": null,
+      "grid_cols": 5,
+      "grid_rows": 4,
+      "grid_margin_ratio": 0.1,
+      "warn_mean_world_units": 0.5,
+      "warn_max_world_units": 1.5
+    }
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "date": "2026-07-05",
+  "packet_status": "ready",
+  "validation_errors": [],
+  "method_order": [
+    "geocalib",
+    "anycalib",
+    "deep_vp"
+  ],
+  "source_index_summary": {
+    "path": "research/results/external_source_index_20260705.json",
+    "validation_status": "ready",
+    "first_wave_sources": [
+      "geocalib",
+      "anycalib",
+      "deep_vp"
+    ],
+    "currently_blocked_sources": [
+      "roundabouthd"
+    ]
+  },
+  "baseline_config_version": "2026-07-05",
+  "packets": [
+    {
+      "method_id": "geocalib",
+      "display_name": "GeoCalib",
+      "packet_status": "ready_for_scene_specific_planning",
+      "execution_status": "blocked_until_scene_and_install",
+      "source_decision": "run_first_after_real_frames",
+      "source_readiness_score": 20,
+      "source_urls": [
+        "https://github.com/cvg/GeoCalib",
+        "https://arxiv.org/abs/2409.06704"
+      ],
+      "repo_url": "https://github.com/cvg/GeoCalib",
+      "paper_url": "https://arxiv.org/abs/2409.06704",
+      "source_attempt_note": "research/results/geocalib_attempt_20260705.md",
+      "claim_level_before_execution": 0,
+      "claim_boundary": "Intrinsics and gravity evidence only unless paired with road-plane homography, pose, or map evidence.",
+      "source_claim_boundary": "Intrinsics and gravity evidence only unless paired with road-plane homography, pose, map, or metric-scale evidence.",
+      "blocking_conditions": [
+        "no approved real scene intake bundle",
+        "no real frame manifest for this method",
+        "external dependencies are not installed or approved",
+        "no output-producing repo attempt note"
+      ],
+      "preconditions_before_execution": [
+        "approved scene intake bundle",
+        "strict scene-card validation",
+        "frame manifest with hashes",
+        "source-index-backed method decision",
+        "method run plan",
+        "dependency install approval",
+        "repo commit and model/checkpoint hash capture"
+      ],
+      "expected_outputs": [
+        "{output_dir}/geocalib_results.json",
+        "{output_dir}/frame_list.txt",
+        "research/run_manifests/{scene_id}_geocalib_external_attempt_manifest.json",
+        "{attempt_note}"
+      ],
+      "required_record_fields": [
+        "repo commit hash",
+        "Python and PyTorch versions",
+        "checkpoint/model source and hash",
+        "camera model",
+        "shared intrinsics setting",
+        "intrinsics",
+        "gravity or horizon output",
+        "confidence or uncertainty output when available"
+      ],
+      "minimum_output_requirements": [
+        "output JSON from scripts/run_external_baseline.py",
+        "camera model used for inference",
+        "intrinsics or focal/FoV representation",
+        "gravity, horizon, or up-vector output when available",
+        "confidence or uncertainty output when available",
+        "frame list and frame hashes",
+        "repo commit hash and checkpoint/model hash",
+        "validated repo attempt note with --require-output"
+      ],
+      "commands": {
+        "scene_intake": [
+          "python3 scripts/plan_post_approval_scene_workflow.py --access-review research/results/<candidate>_access_review_<YYYYMMDD>.md --scene-id <scene> --storage-path data/raw_videos/<scene>.mp4 --output-json research/results/<scene>_post_approval_workflow_plan.json --output-md research/results/<scene>_post_approval_workflow_plan.md",
+          "python3 scripts/validate_scene_intake_bundle.py --scene-id <scene> --access-review research/results/<candidate>_access_review_<YYYYMMDD>.md --scene-card data/scenes/<scene>.json --frame-manifest data/frames/<scene>/manifest.json --readiness-report research/results/<scene>_readiness_report.json --handoff-packet research/results/<scene>_handoff_packet.json --require-handoff --output-json research/results/<scene>_intake_bundle.json --output-md research/results/<scene>_intake_bundle.md"
+        ],
+        "method_plan": [
+          "python3 scripts/plan_external_baseline_run.py --method geocalib --scene-card data/scenes/<scene>.json --frame-manifest data/frames/<scene>/manifest.json --plan-json research/results/<scene>_geocalib_run_plan.json --plan-md research/results/<scene>_geocalib_run_plan.md"
+        ],
+        "setup": [
+          "git clone https://github.com/cvg/GeoCalib.git external/GeoCalib",
+          "cd external/GeoCalib",
+          "python3 -m pip install -e ."
+        ],
+        "run": [
+          "python3 scripts/run_external_baseline.py --method geocalib --frame-manifest {frame_manifest} --output-dir {output_dir} --output-json {output_dir}/geocalib_results.json --camera-model pinhole --shared-intrinsics"
+        ],
+        "record_and_validate": [
+          "python3 scripts/record_run_manifest.py --output research/run_manifests/<scene>_<method>_external_attempt_manifest.json --command \"<exact command>\" --exit-code <exit_code> --inputs <inputs> --outputs <outputs> --notes \"<method> external baseline attempt\"",
+          "python3 scripts/validate_repo_attempt_note.py --note research/results/<scene>_<method>_attempt_<YYYYMMDD>.md",
+          "python3 scripts/validate_repo_attempt_note.py --note research/results/<scene>_<method>_attempt_<YYYYMMDD>.md --require-output"
+        ]
+      },
+      "forbidden_claims_until_validated": [
+        "installed",
+        "attempted",
+        "run",
+        "reproduced",
+        "validated locally",
+        "outperforms baseline"
+      ]
+    },
+    {
+      "method_id": "anycalib",
+      "display_name": "AnyCalib",
+      "packet_status": "ready_for_scene_specific_planning",
+      "execution_status": "blocked_until_scene_and_install",
+      "source_decision": "run_second_after_geocalib",
+      "source_readiness_score": 20,
+      "source_urls": [
+        "https://github.com/javrtg/AnyCalib",
+        "https://arxiv.org/abs/2503.12701"
+      ],
+      "repo_url": "https://github.com/javrtg/AnyCalib",
+      "paper_url": "https://arxiv.org/abs/2503.12701",
+      "source_attempt_note": "research/results/anycalib_attempt_20260705.md",
+      "claim_level_before_execution": 0,
+      "claim_boundary": "Intrinsic and distortion evidence only unless paired with road-plane homography, pose, or map evidence.",
+      "source_claim_boundary": "Intrinsic and distortion evidence only unless paired with extrinsic, road-plane, map, or metric-scale evidence.",
+      "blocking_conditions": [
+        "no approved real scene intake bundle",
+        "no real frame manifest for this method",
+        "external dependencies are not installed or approved",
+        "no output-producing repo attempt note"
+      ],
+      "preconditions_before_execution": [
+        "approved scene intake bundle",
+        "strict scene-card validation",
+        "frame manifest with hashes",
+        "source-index-backed method decision",
+        "method run plan",
+        "dependency install approval",
+        "repo commit and model/checkpoint hash capture"
+      ],
+      "expected_outputs": [
+        "{output_dir}/anycalib_results.json",
+        "{output_dir}/frame_list.txt",
+        "research/run_manifests/{scene_id}_anycalib_external_attempt_manifest.json",
+        "{attempt_note}"
+      ],
+      "required_record_fields": [
+        "repo commit hash",
+        "Python and PyTorch versions",
+        "checkpoint/model source and hash",
+        "AnyCalib model ID",
+        "selected camera model",
+        "intrinsics",
+        "FoV or ray-field output when available"
+      ],
+      "minimum_output_requirements": [
+        "output JSON from scripts/run_external_baseline.py",
+        "AnyCalib model ID",
+        "selected camera model",
+        "intrinsics for the selected model",
+        "FoV field, ray field, or tangent-coordinate output when available",
+        "frame list and frame hashes",
+        "repo commit hash and checkpoint/model hash",
+        "validated repo attempt note with --require-output"
+      ],
+      "commands": {
+        "scene_intake": [
+          "python3 scripts/plan_post_approval_scene_workflow.py --access-review research/results/<candidate>_access_review_<YYYYMMDD>.md --scene-id <scene> --storage-path data/raw_videos/<scene>.mp4 --output-json research/results/<scene>_post_approval_workflow_plan.json --output-md research/results/<scene>_post_approval_workflow_plan.md",
+          "python3 scripts/validate_scene_intake_bundle.py --scene-id <scene> --access-review research/results/<candidate>_access_review_<YYYYMMDD>.md --scene-card data/scenes/<scene>.json --frame-manifest data/frames/<scene>/manifest.json --readiness-report research/results/<scene>_readiness_report.json --handoff-packet research/results/<scene>_handoff_packet.json --require-handoff --output-json research/results/<scene>_intake_bundle.json --output-md research/results/<scene>_intake_bundle.md"
+        ],
+        "method_plan": [
+          "python3 scripts/plan_external_baseline_run.py --method anycalib --scene-card data/scenes/<scene>.json --frame-manifest data/frames/<scene>/manifest.json --plan-json research/results/<scene>_anycalib_run_plan.json --plan-md research/results/<scene>_anycalib_run_plan.md"
+        ],
+        "setup": [
+          "git clone https://github.com/javrtg/AnyCalib.git external/AnyCalib",
+          "cd external/AnyCalib",
+          "python3 -m pip install -e ."
+        ],
+        "run": [
+          "python3 scripts/run_external_baseline.py --method anycalib --frame-manifest {frame_manifest} --output-dir {output_dir} --output-json {output_dir}/anycalib_results.json --anycalib-model-id anycalib_pinhole --camera-model pinhole"
+        ],
+        "record_and_validate": [
+          "python3 scripts/record_run_manifest.py --output research/run_manifests/<scene>_<method>_external_attempt_manifest.json --command \"<exact command>\" --exit-code <exit_code> --inputs <inputs> --outputs <outputs> --notes \"<method> external baseline attempt\"",
+          "python3 scripts/validate_repo_attempt_note.py --note research/results/<scene>_<method>_attempt_<YYYYMMDD>.md",
+          "python3 scripts/validate_repo_attempt_note.py --note research/results/<scene>_<method>_attempt_<YYYYMMDD>.md --require-output"
+        ]
+      },
+      "forbidden_claims_until_validated": [
+        "installed",
+        "attempted",
+        "run",
+        "reproduced",
+        "validated locally",
+        "outperforms baseline"
+      ]
+    },
+    {
+      "method_id": "deep_vp",
+      "display_name": "deep_vp",
+      "packet_status": "ready_for_scene_specific_planning",
+      "execution_status": "blocked_until_scene_and_install",
+      "source_decision": "run_preview_after_intrinsics_baselines",
+      "source_readiness_score": 17,
+      "source_urls": [
+        "https://github.com/kocurvik/deep_vp",
+        "https://arxiv.org/abs/2103.11438"
+      ],
+      "repo_url": "https://github.com/kocurvik/deep_vp",
+      "paper_url": "https://arxiv.org/abs/2103.11438",
+      "source_attempt_note": "research/results/deep_vp_attempt_20260705.md",
+      "claim_level_before_execution": 0,
+      "claim_boundary": "Traffic-specific vanishing-point evidence only; full calibration claims require a successful preview or evaluation artifact plus comparison to local geometry.",
+      "source_claim_boundary": "Traffic VP evidence only until outputs are compared against manual homography and visual review on the same scene.",
+      "blocking_conditions": [
+        "no approved real scene intake bundle",
+        "no real frame manifest for this method",
+        "external dependencies are not installed or approved",
+        "no output-producing repo attempt note"
+      ],
+      "preconditions_before_execution": [
+        "approved scene intake bundle",
+        "strict scene-card validation",
+        "frame manifest with hashes",
+        "source-index-backed method decision",
+        "method run plan",
+        "dependency install approval",
+        "repo commit and model/checkpoint hash capture"
+      ],
+      "expected_outputs": [
+        "{output_dir}/deep_vp_preview_results.json",
+        "{output_dir}/frame_list.txt",
+        "research/run_manifests/{scene_id}_deep_vp_external_attempt_manifest.json",
+        "{attempt_note}"
+      ],
+      "required_record_fields": [
+        "repo commit hash",
+        "Python version and package versions",
+        "pretrained model source and hash",
+        "input video or frame folder",
+        "vanishing point or heatmap output",
+        "focal length and road-plane orientation output if produced"
+      ],
+      "minimum_output_requirements": [
+        "output JSON from scripts/run_external_baseline.py or method-specific preview command",
+        "pretrained model source and hash",
+        "input frame folder or video path",
+        "vanishing point or heatmap artifact",
+        "focal length and road-plane orientation output if produced",
+        "stdout/stderr or failure note if preview script fails",
+        "frame list and frame hashes",
+        "validated repo attempt note with --require-output"
+      ],
+      "commands": {
+        "scene_intake": [
+          "python3 scripts/plan_post_approval_scene_workflow.py --access-review research/results/<candidate>_access_review_<YYYYMMDD>.md --scene-id <scene> --storage-path data/raw_videos/<scene>.mp4 --output-json research/results/<scene>_post_approval_workflow_plan.json --output-md research/results/<scene>_post_approval_workflow_plan.md",
+          "python3 scripts/validate_scene_intake_bundle.py --scene-id <scene> --access-review research/results/<candidate>_access_review_<YYYYMMDD>.md --scene-card data/scenes/<scene>.json --frame-manifest data/frames/<scene>/manifest.json --readiness-report research/results/<scene>_readiness_report.json --handoff-packet research/results/<scene>_handoff_packet.json --require-handoff --output-json research/results/<scene>_intake_bundle.json --output-md research/results/<scene>_intake_bundle.md"
+        ],
+        "method_plan": [
+          "python3 scripts/plan_external_baseline_run.py --method deep_vp --scene-card data/scenes/<scene>.json --frame-manifest data/frames/<scene>/manifest.json --plan-json research/results/<scene>_deep_vp_run_plan.json --plan-md research/results/<scene>_deep_vp_run_plan.md"
+        ],
+        "setup": [
+          "git clone https://github.com/kocurvik/deep_vp.git external/deep_vp",
+          "download pretrained model using the official repo instructions",
+          "record pretrained model path and hash before inference"
+        ],
+        "run": [
+          "python3 scripts/run_external_baseline.py --method deep_vp --frame-manifest {frame_manifest} --output-dir {output_dir} --output-json {output_dir}/deep_vp_preview_results.json --repo-dir external/deep_vp"
+        ],
+        "record_and_validate": [
+          "python3 scripts/record_run_manifest.py --output research/run_manifests/<scene>_<method>_external_attempt_manifest.json --command \"<exact command>\" --exit-code <exit_code> --inputs <inputs> --outputs <outputs> --notes \"<method> external baseline attempt\"",
+          "python3 scripts/validate_repo_attempt_note.py --note research/results/<scene>_<method>_attempt_<YYYYMMDD>.md",
+          "python3 scripts/validate_repo_attempt_note.py --note research/results/<scene>_<method>_attempt_<YYYYMMDD>.md --require-output"
+        ]
+      },
+      "forbidden_claims_until_validated": [
+        "installed",
+        "attempted",
+        "run",
+        "reproduced",
+        "validated locally",
+        "outperforms baseline"
+      ]
+    }
+  ],
+  "claim_policy": {
+    "readiness_packet_claim_level": 0,
+    "readiness_packet_claim": "First-wave method readiness only; no dependency install, local execution, or empirical calibration is proven.",
+    "method_claim_requires": [
+      "scene-intake bundle ready for mentor review",
+      "method run plan generated from real scene artifacts",
+      "local run output with provenance",
+      "run manifest",
+      "validated repo attempt note with --require-output"
+    ]
+  },
+  "files": {
+    "source_index": {
+      "path": "research/results/external_source_index_20260705.json",
+      "exists": true,
+      "size_bytes": 39384,
+      "sha256": "6c9b6b66e6d36c0ca6f18ce46e1cd8c6bf2509e18414b6f8a604bdcc7e6a23d2"
+    },
+    "baseline_config": {
+      "path": "data/external_baselines/first_wave_baselines.json",
+      "exists": true,
+      "size_bytes": 4341,
+      "sha256": "6aa6498934480c514d305eb07e796aa985654f8a6eb08843c66d28306eaa7dbf"
+    }
+  },
+  "provenance": {
+    "created_utc": "2026-07-05T17:04:49.611281+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/build_first_wave_readiness_packets.py",
+      "--source-index",
+      "research/results/external_source_index_20260705.json",
+      "--baseline-config",
+      "data/external_baselines/first_wave_baselines.json",
+      "--output-json",
+      "research/results/first_wave_baseline_readiness_20260705.json",
+      "--output-md",
+      "research/results/first_wave_baseline_readiness_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/build_first_wave_readiness_packets.py",
+      "exists": true,
+      "size_bytes": 16104,
+      "sha256": "f2e45a1d11eddd54c70471b14bcadd059064ddb3d7335c0627cde9547391b234"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "research/results/external_source_index_20260705.json",
+        "exists": true,
+        "size_bytes": 39384,
+        "sha256": "6c9b6b66e6d36c0ca6f18ce46e1cd8c6bf2509e18414b6f8a604bdcc7e6a23d2"
+      },
+      {
+        "path": "data/external_baselines/first_wave_baselines.json",
+        "exists": true,
+        "size_bytes": 4341,
+        "sha256": "6aa6498934480c514d305eb07e796aa985654f8a6eb08843c66d28306eaa7dbf"
+      }
+    ],
+    "declared_outputs": [
+      "research/results/first_wave_baseline_readiness_20260705.json",
+      "research/results/first_wave_baseline_readiness_20260705.md"
+    ],
+    "extra": {
+      "packet_status": "ready"
+    }
+  }
+}

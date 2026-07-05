@@ -1,0 +1,87 @@
+{
+  "reference_index": 0,
+  "reference_path": "outputs/homography/template_homography.json",
+  "anchor_count": 4,
+  "anchors_image_points": [
+    [
+      100.0,
+      500.0
+    ],
+    [
+      500.0,
+      500.0
+    ],
+    [
+      700.0,
+      300.0
+    ],
+    [
+      250.0,
+      300.0
+    ]
+  ],
+  "per_result_vs_reference": [
+    {
+      "index": 0,
+      "path": "outputs/homography/template_homography.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.template.json",
+      "mean_reprojection_error_world_units": 4.973895062036186e-15,
+      "max_reprojection_error_world_units": 8.225979298881354e-15,
+      "mean_displacement_world_units": 0.0,
+      "median_displacement_world_units": 0.0,
+      "p95_displacement_world_units": 0.0,
+      "max_displacement_world_units": 0.0
+    }
+  ],
+  "consecutive_drift": [],
+  "warnings": [],
+  "provenance": {
+    "created_utc": "2026-07-04T20:29:34.385193+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/score_homography_stability.py",
+      "--results",
+      "outputs/homography/template_homography.json",
+      "--output",
+      "outputs/homography/template_stability.json"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/score_homography_stability.py",
+      "exists": true,
+      "size_bytes": 13404,
+      "sha256": "fd536055fa73244d08760826dc992b046196cae78d65bf0c47b53633f3052f33"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "outputs/homography/template_homography.json",
+        "exists": true,
+        "size_bytes": 2299,
+        "sha256": "81e1ffdb3f17d56ed4fbf0ae9e5413c19a367b97bd28788a49d4830cd306b3b0"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/homography/template_stability.json"
+    ],
+    "extra": {
+      "reference_index": 0,
+      "anchor_source": "reference source_points or generated grid",
+      "image_width": null,
+      "image_height": null,
+      "grid_cols": 5,
+      "grid_rows": 4,
+      "grid_margin_ratio": 0.1,
+      "warn_mean_world_units": null,
+      "warn_max_world_units": null
+    }
+  }
+}

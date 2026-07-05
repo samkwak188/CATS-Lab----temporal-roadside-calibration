@@ -1,0 +1,124 @@
+{
+  "created_utc": "2026-07-05T01:20:01.409942+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "validated GeoCalib, AnyCalib, and deep_vp Level 0 source-inspection attempt notes after primary source review",
+  "exit_code": 0,
+  "notes": "Loop 1K validated source-inspection notes for first external baselines",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "research/results/geocalib_attempt_20260705.md",
+      "exists": true,
+      "size_bytes": 3072,
+      "sha256": "a4326f99431fdd82b0715ab6dbeb881bd820b61ac478739e76ad315c48fe91a7"
+    },
+    {
+      "path": "research/results/anycalib_attempt_20260705.md",
+      "exists": true,
+      "size_bytes": 3013,
+      "sha256": "7b757e30ac0c61240d828261d5e048ab408f1778d91b4cd61a35dea731f40871"
+    },
+    {
+      "path": "research/results/deep_vp_attempt_20260705.md",
+      "exists": true,
+      "size_bytes": 2965,
+      "sha256": "60b971ffddc5cd22190c0496a79055ab7a31a92f072dbc6aad8d60918f501fb5"
+    },
+    {
+      "path": "research/loop_1k_source_inspection_attempts.md",
+      "exists": true,
+      "size_bytes": 2989,
+      "sha256": "df03287c89e6b7b223737277de8fe34ec1e0ee1a752d3d936abc51b3a77d920b"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 11237,
+      "sha256": "32850519027d52f297c776e942ebf5f5db033dd890f4cfc92438816901801a8a"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3603,
+      "sha256": "55aaa47129a1b1219847efa85d5cac192d764ac6bc91defd919903d594d3d03d"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 20597,
+      "sha256": "0611e47be351488cb51c48b3ac5ad95bdcc23487390f443b0eb82f61d1615cc5"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 47319,
+      "sha256": "38f05220bb4e20eecd9bf1aed503c6f788c3ffaa0625367ccde0de0f69c04a0e"
+    },
+    {
+      "path": "scripts/validate_repo_attempt_note.py",
+      "exists": true,
+      "size_bytes": 9842,
+      "sha256": "bd7f7c6594a06f41691bcd652294bc19b7eb87e29050568dbd1e09453def3aca"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/results/geocalib_attempt_20260705.md",
+      "exists": true,
+      "size_bytes": 3072,
+      "sha256": "a4326f99431fdd82b0715ab6dbeb881bd820b61ac478739e76ad315c48fe91a7"
+    },
+    {
+      "path": "research/results/anycalib_attempt_20260705.md",
+      "exists": true,
+      "size_bytes": 3013,
+      "sha256": "7b757e30ac0c61240d828261d5e048ab408f1778d91b4cd61a35dea731f40871"
+    },
+    {
+      "path": "research/results/deep_vp_attempt_20260705.md",
+      "exists": true,
+      "size_bytes": 2965,
+      "sha256": "60b971ffddc5cd22190c0496a79055ab7a31a92f072dbc6aad8d60918f501fb5"
+    },
+    {
+      "path": "research/loop_1k_source_inspection_attempts.md",
+      "exists": true,
+      "size_bytes": 2989,
+      "sha256": "df03287c89e6b7b223737277de8fe34ec1e0ee1a752d3d936abc51b3a77d920b"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 11237,
+      "sha256": "32850519027d52f297c776e942ebf5f5db033dd890f4cfc92438816901801a8a"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3603,
+      "sha256": "55aaa47129a1b1219847efa85d5cac192d764ac6bc91defd919903d594d3d03d"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 20597,
+      "sha256": "0611e47be351488cb51c48b3ac5ad95bdcc23487390f443b0eb82f61d1615cc5"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 47319,
+      "sha256": "38f05220bb4e20eecd9bf1aed503c6f788c3ffaa0625367ccde0de0f69c04a0e"
+    }
+  ]
+}

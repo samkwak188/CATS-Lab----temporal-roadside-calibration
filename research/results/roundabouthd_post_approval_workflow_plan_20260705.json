@@ -1,0 +1,388 @@
+{
+  "date": "2026-07-05",
+  "scene_id": "roundabouthd_candidate_scene",
+  "workflow_status": "blocked_access_review",
+  "status_reason": "The access review does not pass --require-approved.",
+  "execution_policy": {
+    "planner_executes_commands": false,
+    "run_in_order": true,
+    "stop_on_first_failure": true,
+    "method_comparison_allowed_after": "07_validate_scene_intake_bundle passes"
+  },
+  "access_summary": {
+    "candidate_id": "roundabouthd",
+    "candidate_name": "RoundaboutHD",
+    "decision": "conditional",
+    "claim_wording": "RoundaboutHD source, access route, license label, and privacy blockers have been reviewed; no data has been downloaded or approved for ingestion."
+  },
+  "preflight": {
+    "access_review_validation": {
+      "command": [
+        "python3",
+        "scripts/validate_access_review_note.py",
+        "--note",
+        "research/results/roundabouthd_access_review_20260705.md",
+        "--require-approved"
+      ],
+      "returncode": 1,
+      "passed": false,
+      "stdout": [],
+      "stderr": [
+        "WARNING: Privacy and Storage: field records unavailable or pending status: Privacy review status=pending",
+        "WARNING: Privacy and Storage: field records unavailable or pending status: Allowed local path=not_available",
+        "ERROR: --require-approved requires decision=approve",
+        "ERROR: --require-approved requires Ingestion Readiness.Download allowed now to be yes/approved/allowed",
+        "ERROR: --require-approved requires Ingestion Readiness.Scene card allowed now to be yes/approved/allowed",
+        "ERROR: --require-approved requires Ingestion Readiness.Frame extraction allowed now to be yes/approved/allowed"
+      ]
+    },
+    "storage_is_file": false
+  },
+  "paths": {
+    "scene_card": "data/scenes/roundabouthd_candidate_scene.json",
+    "scene_card_plan_json": "research/results/roundabouthd_candidate_scene_scene_card_plan.json",
+    "scene_card_plan_md": "research/results/roundabouthd_candidate_scene_scene_card_plan.md",
+    "frames_dir": "data/frames/roundabouthd_candidate_scene",
+    "frame_manifest": "data/frames/roundabouthd_candidate_scene/manifest.json",
+    "readiness_json": "research/results/roundabouthd_candidate_scene_readiness_report.json",
+    "readiness_md": "research/results/roundabouthd_candidate_scene_readiness_report.md",
+    "handoff_json": "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+    "handoff_md": "research/results/roundabouthd_candidate_scene_handoff_packet.md",
+    "bundle_json": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+    "bundle_md": "research/results/roundabouthd_candidate_scene_intake_bundle.md",
+    "run_manifest": "research/run_manifests/roundabouthd_candidate_scene_post_approval_workflow_manifest.json"
+  },
+  "access_review": {
+    "path": "research/results/roundabouthd_access_review_20260705.md",
+    "exists": true,
+    "size_bytes": 2457,
+    "sha256": "0267ef9fa6467c95d6543106e4fdf603027f8ddd69b051e524a4f9cefa50ae81"
+  },
+  "storage": {
+    "path": "data/raw_videos/roundabouthd_candidate_scene.mp4",
+    "exists": false
+  },
+  "commands": [
+    {
+      "step_id": "01_validate_access_review",
+      "purpose": "Confirm the source review is approved for download, scene-card registration, and frame extraction.",
+      "enabled": true,
+      "blocked_by": [],
+      "command": [
+        "python3",
+        "scripts/validate_access_review_note.py",
+        "--note",
+        "research/results/roundabouthd_access_review_20260705.md",
+        "--require-approved"
+      ],
+      "shell": "python3 scripts/validate_access_review_note.py --note research/results/roundabouthd_access_review_20260705.md --require-approved",
+      "requires": [
+        "research/results/roundabouthd_access_review_20260705.md"
+      ],
+      "produces": [],
+      "claim_gate": "Access approval gate. No scene work may proceed unless this passes."
+    },
+    {
+      "step_id": "02_generate_scene_card",
+      "purpose": "Generate the canonical scene card and registration plan from the approved access review.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/build_scene_card_from_access_review.py",
+        "--access-review",
+        "research/results/roundabouthd_access_review_20260705.md",
+        "--scene-id",
+        "roundabouthd_candidate_scene",
+        "--storage-path",
+        "data/raw_videos/roundabouthd_candidate_scene.mp4",
+        "--output-card",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "--output-plan-json",
+        "research/results/roundabouthd_candidate_scene_scene_card_plan.json",
+        "--output-plan-md",
+        "research/results/roundabouthd_candidate_scene_scene_card_plan.md",
+        "--date",
+        "2026-07-05"
+      ],
+      "shell": "python3 scripts/build_scene_card_from_access_review.py --access-review research/results/roundabouthd_access_review_20260705.md --scene-id roundabouthd_candidate_scene --storage-path data/raw_videos/roundabouthd_candidate_scene.mp4 --output-card data/scenes/roundabouthd_candidate_scene.json --output-plan-json research/results/roundabouthd_candidate_scene_scene_card_plan.json --output-plan-md research/results/roundabouthd_candidate_scene_scene_card_plan.md --date 2026-07-05",
+      "requires": [
+        "research/results/roundabouthd_access_review_20260705.md",
+        "data/raw_videos/roundabouthd_candidate_scene.mp4"
+      ],
+      "produces": [
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "research/results/roundabouthd_candidate_scene_scene_card_plan.json",
+        "research/results/roundabouthd_candidate_scene_scene_card_plan.md"
+      ],
+      "claim_gate": "Scene registration gate. The generated card still requires strict validation."
+    },
+    {
+      "step_id": "03_validate_scene_card_strict",
+      "purpose": "Validate required scene metadata, storage, and checksum before frame extraction.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/validate_scene_card.py",
+        "--card",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "--require-storage",
+        "--strict"
+      ],
+      "shell": "python3 scripts/validate_scene_card.py --card data/scenes/roundabouthd_candidate_scene.json --require-storage --strict",
+      "requires": [
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "data/raw_videos/roundabouthd_candidate_scene.mp4"
+      ],
+      "produces": [],
+      "claim_gate": "Strict scene-card gate. Frame extraction must not start until this passes."
+    },
+    {
+      "step_id": "04_extract_frames",
+      "purpose": "Extract a bounded, hashable frame set from the approved source video.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/extract_frames.py",
+        "--video",
+        "data/raw_videos/roundabouthd_candidate_scene.mp4",
+        "--out-dir",
+        "data/frames/roundabouthd_candidate_scene",
+        "--every-n-frames",
+        "60",
+        "--max-frames",
+        "20"
+      ],
+      "shell": "python3 scripts/extract_frames.py --video data/raw_videos/roundabouthd_candidate_scene.mp4 --out-dir data/frames/roundabouthd_candidate_scene --every-n-frames 60 --max-frames 20",
+      "requires": [
+        "data/raw_videos/roundabouthd_candidate_scene.mp4",
+        "data/scenes/roundabouthd_candidate_scene.json"
+      ],
+      "produces": [
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "data/frames/roundabouthd_candidate_scene/manifest.csv"
+      ],
+      "claim_gate": "Frame provenance gate. The manifest becomes evidence only if hashes and source metadata are present."
+    },
+    {
+      "step_id": "05_build_readiness_report",
+      "purpose": "Build the scene readiness report and current claim ceiling.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/build_scene_readiness_report.py",
+        "--scene-card",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "--frame-manifest",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "--output-json",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "--output-md",
+        "research/results/roundabouthd_candidate_scene_readiness_report.md",
+        "--date",
+        "2026-07-05"
+      ],
+      "shell": "python3 scripts/build_scene_readiness_report.py --scene-card data/scenes/roundabouthd_candidate_scene.json --frame-manifest data/frames/roundabouthd_candidate_scene/manifest.json --output-json research/results/roundabouthd_candidate_scene_readiness_report.json --output-md research/results/roundabouthd_candidate_scene_readiness_report.md --date 2026-07-05",
+      "requires": [
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "data/frames/roundabouthd_candidate_scene/manifest.json"
+      ],
+      "produces": [
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "research/results/roundabouthd_candidate_scene_readiness_report.md"
+      ],
+      "claim_gate": "Readiness gate. The report states the maximum claim level before method comparison."
+    },
+    {
+      "step_id": "06_build_handoff_packet",
+      "purpose": "Build the mentor-facing artifact index and claim-summary packet.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/build_handoff_packet.py",
+        "--scene-id",
+        "roundabouthd_candidate_scene",
+        "--scene-card",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "--frame-manifest",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "--readiness-report",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "--output-json",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+        "--output-md",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.md",
+        "--date",
+        "2026-07-05"
+      ],
+      "shell": "python3 scripts/build_handoff_packet.py --scene-id roundabouthd_candidate_scene --scene-card data/scenes/roundabouthd_candidate_scene.json --frame-manifest data/frames/roundabouthd_candidate_scene/manifest.json --readiness-report research/results/roundabouthd_candidate_scene_readiness_report.json --output-json research/results/roundabouthd_candidate_scene_handoff_packet.json --output-md research/results/roundabouthd_candidate_scene_handoff_packet.md --date 2026-07-05",
+      "requires": [
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json"
+      ],
+      "produces": [
+        "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.md"
+      ],
+      "claim_gate": "Handoff gate. The packet indexes evidence but does not create a higher claim level."
+    },
+    {
+      "step_id": "07_validate_scene_intake_bundle",
+      "purpose": "Validate the full approved-access, scene-card, frame, readiness, and handoff bundle.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/validate_scene_intake_bundle.py",
+        "--scene-id",
+        "roundabouthd_candidate_scene",
+        "--access-review",
+        "research/results/roundabouthd_access_review_20260705.md",
+        "--scene-card",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "--frame-manifest",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "--readiness-report",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "--handoff-packet",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+        "--require-handoff",
+        "--output-json",
+        "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+        "--output-md",
+        "research/results/roundabouthd_candidate_scene_intake_bundle.md",
+        "--date",
+        "2026-07-05"
+      ],
+      "shell": "python3 scripts/validate_scene_intake_bundle.py --scene-id roundabouthd_candidate_scene --access-review research/results/roundabouthd_access_review_20260705.md --scene-card data/scenes/roundabouthd_candidate_scene.json --frame-manifest data/frames/roundabouthd_candidate_scene/manifest.json --readiness-report research/results/roundabouthd_candidate_scene_readiness_report.json --handoff-packet research/results/roundabouthd_candidate_scene_handoff_packet.json --require-handoff --output-json research/results/roundabouthd_candidate_scene_intake_bundle.json --output-md research/results/roundabouthd_candidate_scene_intake_bundle.md --date 2026-07-05",
+      "requires": [
+        "research/results/roundabouthd_access_review_20260705.md",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.json"
+      ],
+      "produces": [
+        "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+        "research/results/roundabouthd_candidate_scene_intake_bundle.md"
+      ],
+      "claim_gate": "Bundle exit gate. Method comparison should not start unless this passes."
+    },
+    {
+      "step_id": "08_record_execution_manifest",
+      "purpose": "Record the completed execution trail after the previous commands pass.",
+      "enabled": false,
+      "blocked_by": [
+        "access review not approved"
+      ],
+      "command": [
+        "python3",
+        "scripts/record_run_manifest.py",
+        "--output",
+        "research/run_manifests/roundabouthd_candidate_scene_post_approval_workflow_manifest.json",
+        "--command",
+        "post-approval scene workflow execution for roundabouthd_candidate_scene",
+        "--exit-code",
+        "0",
+        "--inputs",
+        "research/results/roundabouthd_access_review_20260705.md",
+        "data/raw_videos/roundabouthd_candidate_scene.mp4",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+        "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+        "--outputs",
+        "data/scenes/roundabouthd_candidate_scene.json",
+        "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+        "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+        "research/run_manifests/roundabouthd_candidate_scene_post_approval_workflow_manifest.json",
+        "--notes",
+        "Post-approval scene workflow completed for roundabouthd_candidate_scene"
+      ],
+      "shell": "python3 scripts/record_run_manifest.py --output research/run_manifests/roundabouthd_candidate_scene_post_approval_workflow_manifest.json --command 'post-approval scene workflow execution for roundabouthd_candidate_scene' --exit-code 0 --inputs research/results/roundabouthd_access_review_20260705.md data/raw_videos/roundabouthd_candidate_scene.mp4 data/scenes/roundabouthd_candidate_scene.json data/frames/roundabouthd_candidate_scene/manifest.json research/results/roundabouthd_candidate_scene_readiness_report.json research/results/roundabouthd_candidate_scene_handoff_packet.json research/results/roundabouthd_candidate_scene_intake_bundle.json --outputs data/scenes/roundabouthd_candidate_scene.json data/frames/roundabouthd_candidate_scene/manifest.json research/results/roundabouthd_candidate_scene_readiness_report.json research/results/roundabouthd_candidate_scene_handoff_packet.json research/results/roundabouthd_candidate_scene_intake_bundle.json research/run_manifests/roundabouthd_candidate_scene_post_approval_workflow_manifest.json --notes 'Post-approval scene workflow completed for roundabouthd_candidate_scene'",
+      "requires": [
+        "research/results/roundabouthd_access_review_20260705.md",
+        "data/raw_videos/roundabouthd_candidate_scene.mp4",
+        "research/results/roundabouthd_candidate_scene_intake_bundle.json"
+      ],
+      "produces": [
+        "research/run_manifests/roundabouthd_candidate_scene_post_approval_workflow_manifest.json"
+      ],
+      "claim_gate": "Execution provenance gate. Record only after the workflow has actually run successfully."
+    }
+  ],
+  "provenance": {
+    "created_utc": "2026-07-05T06:34:19.103988+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/plan_post_approval_scene_workflow.py",
+      "--access-review",
+      "research/results/roundabouthd_access_review_20260705.md",
+      "--scene-id",
+      "roundabouthd_candidate_scene",
+      "--storage-path",
+      "data/raw_videos/roundabouthd_candidate_scene.mp4",
+      "--output-json",
+      "research/results/roundabouthd_post_approval_workflow_plan_20260705.json",
+      "--output-md",
+      "research/results/roundabouthd_post_approval_workflow_plan_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/plan_post_approval_scene_workflow.py",
+      "exists": true,
+      "size_bytes": 19218,
+      "sha256": "57f920c6aa2eb62384d7604814155a6d08fa9d771baaa1c785d69d3c45e813e7"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "research/results/roundabouthd_access_review_20260705.md",
+        "exists": true,
+        "size_bytes": 2457,
+        "sha256": "0267ef9fa6467c95d6543106e4fdf603027f8ddd69b051e524a4f9cefa50ae81"
+      },
+      {
+        "path": "data/raw_videos/roundabouthd_candidate_scene.mp4",
+        "exists": false
+      }
+    ],
+    "declared_outputs": [
+      "research/results/roundabouthd_post_approval_workflow_plan_20260705.json",
+      "research/results/roundabouthd_post_approval_workflow_plan_20260705.md"
+    ],
+    "extra": {
+      "scene_id": "roundabouthd_candidate_scene",
+      "workflow_status": "blocked_access_review"
+    }
+  }
+}

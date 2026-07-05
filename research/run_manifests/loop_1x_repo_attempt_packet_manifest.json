@@ -1,0 +1,268 @@
+{
+  "created_utc": "2026-07-05T17:19:01.125867+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "repo-attempt packet builder, validator, generated first-wave packet templates, regression fixtures, workflow documentation, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1X repo attempt packet gate",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/build_repo_attempt_packet.py",
+      "exists": true,
+      "size_bytes": 17386,
+      "sha256": "d8b6f9c4a71b5ef72f16ee532c8ff74b810d2ceeae7646279342b396899aae42"
+    },
+    {
+      "path": "scripts/validate_repo_attempt_packet.py",
+      "exists": true,
+      "size_bytes": 13873,
+      "sha256": "68825ee3812a9549725dcaba178b5081e22b3b7a9ee94d096bcf3418c52bef07"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 66060,
+      "sha256": "4b03270569e3fad45d58595ed6c73b0a0879ebd42815cbd36d67e12a80a374f0"
+    },
+    {
+      "path": "research/repo_attempt_packet_contract.md",
+      "exists": true,
+      "size_bytes": 3688,
+      "sha256": "dba68e171a6eb433038e5456e6de13681570c33c76e30b14674bb389b1a7c8b7"
+    },
+    {
+      "path": "research/loop_1x_repo_attempt_packet_gate.md",
+      "exists": true,
+      "size_bytes": 6187,
+      "sha256": "5f0143e3199da6214a336dc3342cb3d9a90d5719adae82ea7749df8aee670bc3"
+    },
+    {
+      "path": "research/results/first_wave_baseline_readiness_20260705.json",
+      "exists": true,
+      "size_bytes": 18278,
+      "sha256": "445849fd0bcad2bc806c77fd732b9fdf74ca721d9a5b2d10eb31e204bcab59db"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+      "exists": true,
+      "size_bytes": 13128,
+      "sha256": "b264a9c8a0206ec5e17290de1238d32f65d18adedd3e07c58cae19a9fd8e00b5"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.md",
+      "exists": true,
+      "size_bytes": 5908,
+      "sha256": "0eef90d4cd6e9e4d396fc27e4271e276cebfd00694202ee13312571b960a225b"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.json",
+      "exists": true,
+      "size_bytes": 12841,
+      "sha256": "799db9129355b867a66529e5d5b810b1155190e79a5f48c5fe472079c21903b3"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.md",
+      "exists": true,
+      "size_bytes": 5726,
+      "sha256": "2a335e4d33fdfc5ac0741f9bed2fa46fade5db5aa07f355848c5e6f02c3abe64"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.json",
+      "exists": true,
+      "size_bytes": 13119,
+      "sha256": "7c4f6411f17c57b55bfed8dac88d074a86cdcc620600c1d33b6293c018d1a095"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.md",
+      "exists": true,
+      "size_bytes": 5964,
+      "sha256": "92d0c3f4219980e61eb2446a736ecf2ec95443b0c7a089964c8cab9ad0c3cadf"
+    },
+    {
+      "path": "research/repo_attempt_templates.md",
+      "exists": true,
+      "size_bytes": 4711,
+      "sha256": "d8d92db76f27939c6167498d1b9d2f89adc2c49615ab84c631d6d2f1d0b1f968"
+    },
+    {
+      "path": "research/external_baseline_execution_contract.md",
+      "exists": true,
+      "size_bytes": 6889,
+      "sha256": "ec5d51f1f315b917d0c481fff2a378844c0dacab64d44102ad3d383b118854eb"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 18285,
+      "sha256": "556e187632c6f2d1e99fb28899824d2ac2f0ad546445b72ca6f35550ce3334e6"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 8735,
+      "sha256": "8f66707be6fbb785ceb183fdb407cda269097ab788f2c30de9846719d4954677"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 8070,
+      "sha256": "3ac63a2722382838abeaf1ac1213e7f9b4ae9a82da579107e36628ed6344ea33"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 4681,
+      "sha256": "8ffecea72686e4c7259d5c13d2eaca6a8da6bdcf815b2483c4ab4007e3b7e449"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 36620,
+      "sha256": "74ab0419f377fc10e425b685d25df742f2a3f5584c0ab8905297a5a8c998a4b7"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 35639,
+      "sha256": "1d4496ae40a8d2ea27c5993776db4d61a641be28461c5cb682e8b0e80af320be"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 127007,
+      "sha256": "05b5c065d3faf7c37598759f82dccf78d41b318fb579e1d23099f7ca8dda8422"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/build_repo_attempt_packet.py",
+      "exists": true,
+      "size_bytes": 17386,
+      "sha256": "d8b6f9c4a71b5ef72f16ee532c8ff74b810d2ceeae7646279342b396899aae42"
+    },
+    {
+      "path": "scripts/validate_repo_attempt_packet.py",
+      "exists": true,
+      "size_bytes": 13873,
+      "sha256": "68825ee3812a9549725dcaba178b5081e22b3b7a9ee94d096bcf3418c52bef07"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 66060,
+      "sha256": "4b03270569e3fad45d58595ed6c73b0a0879ebd42815cbd36d67e12a80a374f0"
+    },
+    {
+      "path": "research/repo_attempt_packet_contract.md",
+      "exists": true,
+      "size_bytes": 3688,
+      "sha256": "dba68e171a6eb433038e5456e6de13681570c33c76e30b14674bb389b1a7c8b7"
+    },
+    {
+      "path": "research/loop_1x_repo_attempt_packet_gate.md",
+      "exists": true,
+      "size_bytes": 6187,
+      "sha256": "5f0143e3199da6214a336dc3342cb3d9a90d5719adae82ea7749df8aee670bc3"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+      "exists": true,
+      "size_bytes": 13128,
+      "sha256": "b264a9c8a0206ec5e17290de1238d32f65d18adedd3e07c58cae19a9fd8e00b5"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.md",
+      "exists": true,
+      "size_bytes": 5908,
+      "sha256": "0eef90d4cd6e9e4d396fc27e4271e276cebfd00694202ee13312571b960a225b"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.json",
+      "exists": true,
+      "size_bytes": 12841,
+      "sha256": "799db9129355b867a66529e5d5b810b1155190e79a5f48c5fe472079c21903b3"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.md",
+      "exists": true,
+      "size_bytes": 5726,
+      "sha256": "2a335e4d33fdfc5ac0741f9bed2fa46fade5db5aa07f355848c5e6f02c3abe64"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.json",
+      "exists": true,
+      "size_bytes": 13119,
+      "sha256": "7c4f6411f17c57b55bfed8dac88d074a86cdcc620600c1d33b6293c018d1a095"
+    },
+    {
+      "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.md",
+      "exists": true,
+      "size_bytes": 5964,
+      "sha256": "92d0c3f4219980e61eb2446a736ecf2ec95443b0c7a089964c8cab9ad0c3cadf"
+    },
+    {
+      "path": "research/repo_attempt_templates.md",
+      "exists": true,
+      "size_bytes": 4711,
+      "sha256": "d8d92db76f27939c6167498d1b9d2f89adc2c49615ab84c631d6d2f1d0b1f968"
+    },
+    {
+      "path": "research/external_baseline_execution_contract.md",
+      "exists": true,
+      "size_bytes": 6889,
+      "sha256": "ec5d51f1f315b917d0c481fff2a378844c0dacab64d44102ad3d383b118854eb"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 18285,
+      "sha256": "556e187632c6f2d1e99fb28899824d2ac2f0ad546445b72ca6f35550ce3334e6"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 8735,
+      "sha256": "8f66707be6fbb785ceb183fdb407cda269097ab788f2c30de9846719d4954677"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 8070,
+      "sha256": "3ac63a2722382838abeaf1ac1213e7f9b4ae9a82da579107e36628ed6344ea33"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 4681,
+      "sha256": "8ffecea72686e4c7259d5c13d2eaca6a8da6bdcf815b2483c4ab4007e3b7e449"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 36620,
+      "sha256": "74ab0419f377fc10e425b685d25df742f2a3f5584c0ab8905297a5a8c998a4b7"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 35639,
+      "sha256": "1d4496ae40a8d2ea27c5993776db4d61a641be28461c5cb682e8b0e80af320be"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 127007,
+      "sha256": "05b5c065d3faf7c37598759f82dccf78d41b318fb579e1d23099f7ca8dda8422"
+    }
+  ]
+}

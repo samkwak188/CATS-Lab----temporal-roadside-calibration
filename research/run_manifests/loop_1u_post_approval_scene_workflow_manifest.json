@@ -1,0 +1,208 @@
+{
+  "created_utc": "2026-07-05T06:35:32.028324+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "post-approval scene workflow planner, regression fixtures, workflow documentation, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1U post-approval scene workflow planner",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/plan_post_approval_scene_workflow.py",
+      "exists": true,
+      "size_bytes": 19218,
+      "sha256": "57f920c6aa2eb62384d7604814155a6d08fa9d771baaa1c785d69d3c45e813e7"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 51748,
+      "sha256": "32f39ba382c13d099d657a60684ba3812936721983675696914c8d23996e95cc"
+    },
+    {
+      "path": "research/results/roundabouthd_access_review_20260705.md",
+      "exists": true,
+      "size_bytes": 2457,
+      "sha256": "0267ef9fa6467c95d6543106e4fdf603027f8ddd69b051e524a4f9cefa50ae81"
+    },
+    {
+      "path": "research/results/roundabouthd_post_approval_workflow_plan_20260705.json",
+      "exists": true,
+      "size_bytes": 19046,
+      "sha256": "4c14b7b2bea9e7efb12168706b8ae2a5c0b4231ae9611d111d1363212f288600"
+    },
+    {
+      "path": "research/results/roundabouthd_post_approval_workflow_plan_20260705.md",
+      "exists": true,
+      "size_bytes": 7341,
+      "sha256": "8c4be77c14da090cc4ceb2b494ed0a328587d4c34785c0623f6237835d74ea7c"
+    },
+    {
+      "path": "research/post_approval_scene_workflow_contract.md",
+      "exists": true,
+      "size_bytes": 4248,
+      "sha256": "b015fe3f4c96d4940d26279191b273bd7e83562b9859329d90c2122dc7b23608"
+    },
+    {
+      "path": "research/loop_1u_post_approval_scene_workflow.md",
+      "exists": true,
+      "size_bytes": 8258,
+      "sha256": "57837c7a22a1b93d332f1f01c31bcdd95162455b11fc0c19f124934b915ef53d"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 15552,
+      "sha256": "032b813e36dca2e6aa02eb67a0863b52387328373850e3b247ded5022404b462"
+    },
+    {
+      "path": "research/dataset_access_plan.md",
+      "exists": true,
+      "size_bytes": 13400,
+      "sha256": "a44f92c2b4ad233ac55eeb88fcb47353e0da97364b91a3e2b9ae0d8ba98216e6"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 7234,
+      "sha256": "740f6bde7a91c3dba9f26d3103a229c5743809c2f735bc984bf221dceb72818a"
+    },
+    {
+      "path": "research/scene_inventory.md",
+      "exists": true,
+      "size_bytes": 3625,
+      "sha256": "b630911c9d8743e148c1829531c1983774d22aca13800cdf2a295fb1d41e366c"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 32061,
+      "sha256": "73125f7b52958bf0fc1c2c5566c580c82cb6d7acc2283f8e9432edbfd70f781f"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3766,
+      "sha256": "fc31a40002d59483b8f4896b6c5d3aa048fcaff584398fc31c755fbfaaf0f062"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 6320,
+      "sha256": "d5d739024c39a9623f7d4a1c37fec0fbdf50cbf23020e0290306e26395a34d41"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 34080,
+      "sha256": "a48673974fb9fd5f63c897f7c0c32c2d0e2429a696998c07aa9795e13dae8d77"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 104727,
+      "sha256": "850076bf69a9433405b4eb9d985396a0d6567812e1e9ced058f09f79a0f8fe90"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/plan_post_approval_scene_workflow.py",
+      "exists": true,
+      "size_bytes": 19218,
+      "sha256": "57f920c6aa2eb62384d7604814155a6d08fa9d771baaa1c785d69d3c45e813e7"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 51748,
+      "sha256": "32f39ba382c13d099d657a60684ba3812936721983675696914c8d23996e95cc"
+    },
+    {
+      "path": "research/results/roundabouthd_post_approval_workflow_plan_20260705.json",
+      "exists": true,
+      "size_bytes": 19046,
+      "sha256": "4c14b7b2bea9e7efb12168706b8ae2a5c0b4231ae9611d111d1363212f288600"
+    },
+    {
+      "path": "research/results/roundabouthd_post_approval_workflow_plan_20260705.md",
+      "exists": true,
+      "size_bytes": 7341,
+      "sha256": "8c4be77c14da090cc4ceb2b494ed0a328587d4c34785c0623f6237835d74ea7c"
+    },
+    {
+      "path": "research/post_approval_scene_workflow_contract.md",
+      "exists": true,
+      "size_bytes": 4248,
+      "sha256": "b015fe3f4c96d4940d26279191b273bd7e83562b9859329d90c2122dc7b23608"
+    },
+    {
+      "path": "research/loop_1u_post_approval_scene_workflow.md",
+      "exists": true,
+      "size_bytes": 8258,
+      "sha256": "57837c7a22a1b93d332f1f01c31bcdd95162455b11fc0c19f124934b915ef53d"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 15552,
+      "sha256": "032b813e36dca2e6aa02eb67a0863b52387328373850e3b247ded5022404b462"
+    },
+    {
+      "path": "research/dataset_access_plan.md",
+      "exists": true,
+      "size_bytes": 13400,
+      "sha256": "a44f92c2b4ad233ac55eeb88fcb47353e0da97364b91a3e2b9ae0d8ba98216e6"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 7234,
+      "sha256": "740f6bde7a91c3dba9f26d3103a229c5743809c2f735bc984bf221dceb72818a"
+    },
+    {
+      "path": "research/scene_inventory.md",
+      "exists": true,
+      "size_bytes": 3625,
+      "sha256": "b630911c9d8743e148c1829531c1983774d22aca13800cdf2a295fb1d41e366c"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 32061,
+      "sha256": "73125f7b52958bf0fc1c2c5566c580c82cb6d7acc2283f8e9432edbfd70f781f"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3766,
+      "sha256": "fc31a40002d59483b8f4896b6c5d3aa048fcaff584398fc31c755fbfaaf0f062"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 6320,
+      "sha256": "d5d739024c39a9623f7d4a1c37fec0fbdf50cbf23020e0290306e26395a34d41"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 34080,
+      "sha256": "a48673974fb9fd5f63c897f7c0c32c2d0e2429a696998c07aa9795e13dae8d77"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 104727,
+      "sha256": "850076bf69a9433405b4eb9d985396a0d6567812e1e9ced058f09f79a0f8fe90"
+    }
+  ]
+}

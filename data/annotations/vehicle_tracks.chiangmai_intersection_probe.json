@@ -1,0 +1,57 @@
+{
+ "description": "Illustrative vehicle track placed INSIDE the calibrated near-field quad of chiangmai_intersection. Synthetic path; used only to propagate the REAL measured homography drift (H1 t=1s vs H2 t=13s) into downstream speed/TTC features. Not a real traffic observation.",
+ "units": {
+  "image": "pixels",
+  "time": "seconds",
+  "world": "meters_ASSUMED_SCALE"
+ },
+ "tracks": [
+  {
+   "track_id": "in_quad_probe",
+   "samples": [
+    {
+     "time_sec": 0.0,
+     "image_point": [
+      160.0,
+      965.0
+     ]
+    },
+    {
+     "time_sec": 0.5,
+     "image_point": [
+      250.0,
+      945.0
+     ]
+    },
+    {
+     "time_sec": 1.0,
+     "image_point": [
+      340.0,
+      922.0
+     ]
+    },
+    {
+     "time_sec": 1.5,
+     "image_point": [
+      430.0,
+      898.0
+     ]
+    },
+    {
+     "time_sec": 2.0,
+     "image_point": [
+      520.0,
+      872.0
+     ]
+    },
+    {
+     "time_sec": 2.5,
+     "image_point": [
+      610.0,
+      845.0
+     ]
+    }
+   ]
+  }
+ ]
+}

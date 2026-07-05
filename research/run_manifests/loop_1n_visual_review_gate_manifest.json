@@ -1,0 +1,202 @@
+{
+  "created_utc": "2026-07-05T01:40:06.255884+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "visual review validator, fixtures, workflow documentation, regression, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1N visual review gate",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/validate_visual_review_note.py",
+      "exists": true,
+      "size_bytes": 9688,
+      "sha256": "0143522a06c3dc342a3aa6983bfc0a8693ed9b532aa6316edfbb125e2a2a7417"
+    },
+    {
+      "path": "data/visual_reviews/visual_review.valid.example.md",
+      "exists": true,
+      "size_bytes": 1991,
+      "sha256": "d63eee48c52855dacdfa937b82e5d30f0dfe5cd21f37d853b207f3976a138fd2"
+    },
+    {
+      "path": "data/visual_reviews/visual_review.invalid.example.md",
+      "exists": true,
+      "size_bytes": 923,
+      "sha256": "bcd8b0eca70c0fee9bdabdcaface17d1ea1803cad036080ac9deb78f413dca6e"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 25507,
+      "sha256": "e0e643c0b0592809fdf79090a4d1633f4f209f2ef5213528557927f494f3987c"
+    },
+    {
+      "path": "research/visual_review_contract.md",
+      "exists": true,
+      "size_bytes": 3263,
+      "sha256": "f49484f39c0d540c983e10703a31902bce44e84db916b13dc2d51e95fa1538b3"
+    },
+    {
+      "path": "research/loop_1n_visual_review_gate.md",
+      "exists": true,
+      "size_bytes": 2185,
+      "sha256": "5a333564c4709fc432b701245480b5f355dade2f7368116552c6867366468b46"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 13788,
+      "sha256": "b8d2c7710d1c5dd03962427849d8f01d1cf86372749629c88d1af27a6476b9bd"
+    },
+    {
+      "path": "research/scene_readiness_contract.md",
+      "exists": true,
+      "size_bytes": 3359,
+      "sha256": "fa03e12900e3b3e6248c6de717a3bcc70a7bda90ea6e9fa1ff03f0c7f677547e"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 9844,
+      "sha256": "db5f6c6da8475a99a8b0b141491863855b3a041682d20a5fed5bec0e46254756"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3491,
+      "sha256": "fd5ef9c7c0496b4efb1c5a2b721346534b201e20c4e716236482eb92f46bb96d"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5896,
+      "sha256": "e2898e1b1860f3fc494d83b16d4af368d64a7ea3bf71b495446779d0c359b9a4"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 4624,
+      "sha256": "8380fe8bca414d0f52defa6b2b5e39050736c1475f5ae3178104b944defd3389"
+    },
+    {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 10757,
+      "sha256": "8820e0fe4233fd9d358196c18c332e41f1e1de84619988204023022a3f6bc42a"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 23329,
+      "sha256": "e6257c2dee9cc45f0c63c0b11b3ce8834e1db6bc414d0695bf59bdf6114471a1"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 64267,
+      "sha256": "1aa480e6fc782d0b15ea053f735655cfc17c5f0d27230781038f02e89de23a8d"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/validate_visual_review_note.py",
+      "exists": true,
+      "size_bytes": 9688,
+      "sha256": "0143522a06c3dc342a3aa6983bfc0a8693ed9b532aa6316edfbb125e2a2a7417"
+    },
+    {
+      "path": "data/visual_reviews/visual_review.valid.example.md",
+      "exists": true,
+      "size_bytes": 1991,
+      "sha256": "d63eee48c52855dacdfa937b82e5d30f0dfe5cd21f37d853b207f3976a138fd2"
+    },
+    {
+      "path": "data/visual_reviews/visual_review.invalid.example.md",
+      "exists": true,
+      "size_bytes": 923,
+      "sha256": "bcd8b0eca70c0fee9bdabdcaface17d1ea1803cad036080ac9deb78f413dca6e"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 25507,
+      "sha256": "e0e643c0b0592809fdf79090a4d1633f4f209f2ef5213528557927f494f3987c"
+    },
+    {
+      "path": "research/visual_review_contract.md",
+      "exists": true,
+      "size_bytes": 3263,
+      "sha256": "f49484f39c0d540c983e10703a31902bce44e84db916b13dc2d51e95fa1538b3"
+    },
+    {
+      "path": "research/loop_1n_visual_review_gate.md",
+      "exists": true,
+      "size_bytes": 2185,
+      "sha256": "5a333564c4709fc432b701245480b5f355dade2f7368116552c6867366468b46"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 13788,
+      "sha256": "b8d2c7710d1c5dd03962427849d8f01d1cf86372749629c88d1af27a6476b9bd"
+    },
+    {
+      "path": "research/scene_readiness_contract.md",
+      "exists": true,
+      "size_bytes": 3359,
+      "sha256": "fa03e12900e3b3e6248c6de717a3bcc70a7bda90ea6e9fa1ff03f0c7f677547e"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 9844,
+      "sha256": "db5f6c6da8475a99a8b0b141491863855b3a041682d20a5fed5bec0e46254756"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3491,
+      "sha256": "fd5ef9c7c0496b4efb1c5a2b721346534b201e20c4e716236482eb92f46bb96d"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5896,
+      "sha256": "e2898e1b1860f3fc494d83b16d4af368d64a7ea3bf71b495446779d0c359b9a4"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 4624,
+      "sha256": "8380fe8bca414d0f52defa6b2b5e39050736c1475f5ae3178104b944defd3389"
+    },
+    {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 10757,
+      "sha256": "8820e0fe4233fd9d358196c18c332e41f1e1de84619988204023022a3f6bc42a"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 23329,
+      "sha256": "e6257c2dee9cc45f0c63c0b11b3ce8834e1db6bc414d0695bf59bdf6114471a1"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 64267,
+      "sha256": "1aa480e6fc782d0b15ea053f735655cfc17c5f0d27230781038f02e89de23a8d"
+    }
+  ]
+}

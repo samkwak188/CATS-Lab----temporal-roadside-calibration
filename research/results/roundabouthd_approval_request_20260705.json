@@ -1,0 +1,197 @@
+{
+  "date": "2026-07-05",
+  "approval_status": "needs_decision",
+  "access_review_path": "research/results/roundabouthd_access_review_20260705.md",
+  "candidate": {
+    "id": "roundabouthd",
+    "name": "RoundaboutHD",
+    "primary_source_url": "https://github.com/siri-rouser/RoundaboutHD",
+    "access_url": "https://researchdata.bath.ac.uk/1574/",
+    "dataset_doi": "https://doi.org/10.15125/BATH-01574"
+  },
+  "candidate_score_summary": {
+    "source_id": "roundabouthd",
+    "ranked_decision": "priority_1_public_candidate",
+    "raw_score": 12,
+    "readiness_score": 10,
+    "decision_band": "strong_candidate",
+    "critical_blockers": [
+      "license review"
+    ],
+    "first_use": "Immediate public fallback for scene-card, frame extraction, camera-model file inspection, tracking/geometry smoke tests, and visual-review packet generation."
+  },
+  "source_evidence": {
+    "official_repository_url": "https://github.com/siri-rouser/RoundaboutHD",
+    "archive_record_url": "https://researchdata.bath.ac.uk/1574/",
+    "paper_url": "https://arxiv.org/abs/2507.08729",
+    "dataset_version": "1",
+    "dataset_size": "8GB archive record"
+  },
+  "license_and_access": {
+    "access_route": "public archive record and GitHub repository",
+    "license_label": "Software: MIT License on the Bath archive data file entry",
+    "license_applies_to": "needs_human_review_before_treating_video_redistribution_as_approved",
+    "required_citation": "Lin, Lockyer, Starwit Technologies GmbH, 2025, Dataset for RoundaboutHD, University of Bath Research Data Archive",
+    "redistribution_status": "not_approved",
+    "derived_output_status": "not_approved",
+    "screenshot_sharing_status": "not_approved"
+  },
+  "privacy_and_storage": {
+    "public_road_video_status": "fixed-position real-world traffic cameras in Indiana USA",
+    "personal_data_risk": "medium",
+    "privacy_review_status": "pending",
+    "storage_plan": "local external data storage outside git after approval",
+    "allowed_local_path": "not_available",
+    "retention_or_deletion_plan": "pending approval"
+  },
+  "current_access_decision": "conditional",
+  "blocking_issues": [
+    "license scope",
+    "redistribution",
+    "screenshot sharing",
+    "privacy review",
+    "storage path"
+  ],
+  "approval_decisions": [
+    {
+      "decision_id": "download",
+      "question": "May this dataset be downloaded to the approved local storage path?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "no",
+      "evidence": "Access route: public archive record and GitHub repository; dataset size: 8GB archive record",
+      "consequence_if_yes": "Create storage folder outside git, download only the approved subset, and record checksum/source receipt.",
+      "consequence_if_no": "Do not download; keep the source at Level 0 source/access evidence."
+    },
+    {
+      "decision_id": "scene_card",
+      "question": "May a strict scene card be created for a selected clip or subset?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "no",
+      "evidence": "Candidate: RoundaboutHD; access decision: conditional",
+      "consequence_if_yes": "Create `data/scenes/<scene_id>.json` and validate it with `--require-storage --strict`.",
+      "consequence_if_no": "No real-scene registration or calibration claims are allowed."
+    },
+    {
+      "decision_id": "frame_extraction",
+      "question": "May frames be extracted for local calibration experiments?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "no",
+      "evidence": "Derived output status: not_approved",
+      "consequence_if_yes": "Extract the approved frame subset and record a provenance-bearing manifest with hashes.",
+      "consequence_if_no": "Do not create frame manifests or visual artifacts from this source."
+    },
+    {
+      "decision_id": "screenshots_and_overlays",
+      "question": "May screenshots, overlays, BEV views, or annotated images be shown in mentor/professional materials?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "not_approved",
+      "evidence": "Public display field: no",
+      "consequence_if_yes": "Document allowed output scope in the scene card and visual-review note.",
+      "consequence_if_no": "Use metrics/tables only, or keep visual artifacts private."
+    },
+    {
+      "decision_id": "redistribution",
+      "question": "May raw videos, extracted frames, labels, or derived files be redistributed outside the local workspace?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "not_approved",
+      "evidence": "License label: Software: MIT License on the Bath archive data file entry; license applies to: needs_human_review_before_treating_video_redistribution_as_approved",
+      "consequence_if_yes": "Record exact redistribution limits and allowed artifact classes.",
+      "consequence_if_no": "Keep raw and derived data local; publish only permitted summaries."
+    },
+    {
+      "decision_id": "license_scope",
+      "question": "Does the recorded license permission apply to video data, labels, evaluation code, and derived outputs?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "needs_human_review_before_treating_video_redistribution_as_approved",
+      "evidence": "License evidence URL: https://researchdata.bath.ac.uk/1574/",
+      "consequence_if_yes": "Update access review from conditional to approved only for the confirmed artifact classes.",
+      "consequence_if_no": "Contact the archive/data owner or restrict use to clearly permitted artifacts."
+    },
+    {
+      "decision_id": "privacy",
+      "question": "Are privacy controls sufficient for public-road imagery in the intended use?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "pending",
+      "evidence": "Public road video status: fixed-position real-world traffic cameras in Indiana USA; personal data risk: medium",
+      "consequence_if_yes": "Record privacy status, redaction needs, and allowed display scope.",
+      "consequence_if_no": "Do not display imagery; keep processing local or choose another source."
+    },
+    {
+      "decision_id": "storage_and_retention",
+      "question": "What storage path, retention period, and deletion plan are approved?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "not_available",
+      "evidence": "Storage plan: local external data storage outside git after approval; retention plan: pending approval",
+      "consequence_if_yes": "Update the access review and scene card with the exact approved path and retention plan.",
+      "consequence_if_no": "Do not download or extract frames."
+    },
+    {
+      "decision_id": "citation",
+      "question": "What citation text is required in reports, slides, papers, and manifests?",
+      "requested_answer": "yes / no / yes_with_conditions",
+      "current_status": "Lin, Lockyer, Starwit Technologies GmbH, 2025, Dataset for RoundaboutHD, University of Bath Research Data Archive",
+      "evidence": "Dataset DOI: https://doi.org/10.15125/BATH-01574",
+      "consequence_if_yes": "Add citation text to the scene card, readiness report, handoff packet, and future paper notes.",
+      "consequence_if_no": "Do not use the dataset in reportable work until attribution is clear."
+    }
+  ],
+  "next_actions": [
+    "Send this approval request to mentor/data steward.",
+    "Record yes/no/conditional decisions in the access review.",
+    "Do not download, register, extract frames, or display derived imagery until --require-approved passes."
+  ],
+  "provenance": {
+    "created_utc": "2026-07-05T06:15:56.148334+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/build_access_approval_request.py",
+      "--access-review",
+      "research/results/roundabouthd_access_review_20260705.md",
+      "--candidate-scores",
+      "research/results/public_sample_intake_scores_20260705.json",
+      "--output-json",
+      "research/results/roundabouthd_approval_request_20260705.json",
+      "--output-md",
+      "research/results/roundabouthd_approval_request_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/build_access_approval_request.py",
+      "exists": true,
+      "size_bytes": 17252,
+      "sha256": "f01df7688b06047e79166bc98afd8c29c998f5fed19bdc7b1050388a39cc0896"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "research/results/roundabouthd_access_review_20260705.md",
+        "exists": true,
+        "size_bytes": 2457,
+        "sha256": "0267ef9fa6467c95d6543106e4fdf603027f8ddd69b051e524a4f9cefa50ae81"
+      },
+      {
+        "path": "research/results/public_sample_intake_scores_20260705.json",
+        "exists": true,
+        "size_bytes": 17451,
+        "sha256": "fee74baf433030788551fa230b09517e44e34550baf01ba06a9e4c1ce48f95ab"
+      }
+    ],
+    "declared_outputs": [
+      "research/results/roundabouthd_approval_request_20260705.json",
+      "research/results/roundabouthd_approval_request_20260705.md"
+    ],
+    "extra": {
+      "approval_status": "needs_decision",
+      "candidate_id": "roundabouthd"
+    }
+  }
+}

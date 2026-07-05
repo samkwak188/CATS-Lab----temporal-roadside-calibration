@@ -1,0 +1,21 @@
+{
+  "description": "Image-to-road-plane homography for chiangmai_intersection, frame_000002 (t=1.0s). Manual annotation, Loop 2 proof-run.",
+  "scene_id": "chiangmai_intersection",
+  "input_image": "data/frames/chiangmai_intersection/frame_000002.png",
+  "warp_output": "outputs/homography/chiangmai_intersection_bev.png",
+  "warp_size": [1280, 720],
+  "image_points": [
+    [70.0, 985.0],
+    [700.0, 930.0],
+    [560.0, 792.0],
+    [250.0, 748.0]
+  ],
+  "world_points": [
+    [0.0, 0.0],
+    [12.0, 0.0],
+    [12.0, 8.0],
+    [0.0, 8.0]
+  ],
+  "units": "meters_ASSUMED_SCALE",
+  "notes": "SCALE IS ASSUMED, NOT MEASURED. Corners A(near-left stop line), F(near-right stop line), C(far-right), B(crosswalk far-left) are treated as an assumed 12.0 m (lateral) x 8.0 m (longitudinal) ground rectangle on the planar road. No ground-truth distances exist for this public clip, so all metric outputs are illustrative only. Independent validation: stop-line point D(470,952) should project onto world Y approximately 0."
+}

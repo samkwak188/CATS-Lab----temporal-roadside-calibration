@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-07-04T20:25:51.954051+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "python3 scripts/summarize_calibration_outputs.py --inputs outputs/homography/*.json --markdown research/results/calibration_output_summary.md --csv outputs/homography/calibration_output_summary.csv",
+  "exit_code": 0,
+  "notes": "Loop 1D calibration output aggregation",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "outputs/homography/template_homography.json",
+      "exists": true,
+      "size_bytes": 894,
+      "sha256": "d9c44489363e02c6f1a902a102bd6b8b58404f025359f2e523cbd2ca0e79835a"
+    },
+    {
+      "path": "outputs/homography/template_pair_stability_check.json",
+      "exists": true,
+      "size_bytes": 1904,
+      "sha256": "3470d24a52bb518e87b3167eb841362f5530b41c0c471ece171d1cdbedaa028e"
+    },
+    {
+      "path": "outputs/homography/template_rotate_0_5deg.json",
+      "exists": true,
+      "size_bytes": 1683,
+      "sha256": "9726d30b748c90d31a15b643f9fe6af679f0c83dc59d3c80713590c6d56f77fa"
+    },
+    {
+      "path": "outputs/homography/template_shift_x_5px.json",
+      "exists": true,
+      "size_bytes": 1584,
+      "sha256": "4c6f3616028e0fb69ba68cec656d4f5d04d9a1f54362a338c6135738829e9a17"
+    },
+    {
+      "path": "outputs/homography/template_shift_y_10px.json",
+      "exists": true,
+      "size_bytes": 1587,
+      "sha256": "dc0d2436154e5a26588ff0f75b92367ef8f0ffe776592077f14ae6649ec25164"
+    },
+    {
+      "path": "outputs/homography/template_stability.json",
+      "exists": true,
+      "size_bytes": 881,
+      "sha256": "a9dc96148fce157800913b3308f68d83d3be65b66083b29d51be5d1357ae845e"
+    },
+    {
+      "path": "outputs/homography/template_synthetic_drift_grid_stability.json",
+      "exists": true,
+      "size_bytes": 4543,
+      "sha256": "e0d394995a3d173fd1db48024adf1a4204adc288e5d1bb2737f2e2cec0d7f59f"
+    },
+    {
+      "path": "outputs/homography/template_synthetic_drift_stability.json",
+      "exists": true,
+      "size_bytes": 4043,
+      "sha256": "a1e3572696c74f34e380d00eea67a53d721c220451fcc27d8effa75b5bb6ab77"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/results/calibration_output_summary.md",
+      "exists": true,
+      "size_bytes": 1507,
+      "sha256": "009c92f81995dd57cff48e290afbe1356e1b60019add5be73b5da565366769d1"
+    },
+    {
+      "path": "outputs/homography/calibration_output_summary.csv",
+      "exists": true,
+      "size_bytes": 1879,
+      "sha256": "86848f9b6598d38e77c79ff5ea6e71b4e3bfd3dd6ce2e3877b9e1ac1e298826a"
+    }
+  ]
+}

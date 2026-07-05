@@ -1,0 +1,531 @@
+{
+  "date": "2026-07-05",
+  "matrix_type": "paper_evaluation_matrix",
+  "matrix_status": "ready_for_planning",
+  "maximum_reportable_claim_level": 1,
+  "maximum_reportable_claim_wording": "Source-backed planning and local tooling/synthetic-fixture readiness only.",
+  "empirical_real_scene_claims_allowed": false,
+  "current_workspace_status": {
+    "source_index": {
+      "status": "ready",
+      "summary": "Source index validation status is ready.",
+      "source_count": 12,
+      "first_wave_sources": [
+        "geocalib",
+        "anycalib",
+        "deep_vp"
+      ]
+    },
+    "first_wave_readiness": {
+      "status": "ready",
+      "summary": "First-wave readiness packet status is ready.",
+      "method_order": [
+        "geocalib",
+        "anycalib",
+        "deep_vp"
+      ],
+      "execution_statuses": [
+        "blocked_until_scene_and_install",
+        "blocked_until_scene_and_install",
+        "blocked_until_scene_and_install"
+      ]
+    },
+    "comparison_readiness": {
+      "status": "blocked",
+      "summary": "Comparison-readiness status is blocked_missing_scene_evidence.",
+      "comparison_status": "blocked_missing_scene_evidence",
+      "claim_level": 0
+    },
+    "maximum_reportable_claim_level": 1,
+    "maximum_reportable_claim_wording": "Source-backed planning and local tooling/synthetic-fixture readiness only.",
+    "empirical_real_scene_claims_allowed": false
+  },
+  "claim_level_rows": [
+    {
+      "claim_level": 0,
+      "claim_name": "Source/readiness",
+      "paper_section": "Related Work and Source Selection",
+      "allowed_wording": "Primary sources and candidate baselines have been inspected and organized for future execution.",
+      "required_artifacts": [
+        "evidence ledger",
+        "external source index",
+        "annotated bibliography",
+        "method matrix"
+      ],
+      "required_tables": [
+        "source inventory table",
+        "baseline decision table",
+        "dataset access table"
+      ],
+      "required_figures_or_plots": [
+        "source-decision flow diagram"
+      ],
+      "required_metrics": [
+        "source count",
+        "first-wave baseline order",
+        "blocked-source count"
+      ],
+      "validators_or_gates": [
+        "scripts/build_external_source_index.py"
+      ],
+      "primary_source_anchors": [
+        "OpenCV calib3d docs",
+        "GeoCalib repo/paper",
+        "AnyCalib repo/paper",
+        "deep_vp repo/paper",
+        "RoundaboutHD archive"
+      ],
+      "forbidden_wording": "Do not claim local reproduction, calibration quality, or empirical traffic results.",
+      "current_status": "ready",
+      "blocked_reason": ""
+    },
+    {
+      "claim_level": 1,
+      "claim_name": "Local smoke test",
+      "paper_section": "Reproducibility Infrastructure",
+      "allowed_wording": "Local tools run on templates and synthetic fixtures with provenance and regression coverage.",
+      "required_artifacts": [
+        "synthetic homography outputs",
+        "synthetic drift outputs",
+        "trajectory sensitivity fixture",
+        "run manifests"
+      ],
+      "required_tables": [
+        "tool coverage table",
+        "synthetic output inventory",
+        "regression manifest table"
+      ],
+      "required_figures_or_plots": [
+        "synthetic drift plot",
+        "trajectory sensitivity bar chart"
+      ],
+      "required_metrics": [
+        "reprojection error",
+        "anchor displacement",
+        "position/speed sensitivity"
+      ],
+      "validators_or_gates": [
+        "scripts/run_regression_checks.py",
+        "python3 -m py_compile",
+        "rg hygiene scan"
+      ],
+      "primary_source_anchors": [
+        "OpenCV homography docs",
+        "calibration uncertainty reference"
+      ],
+      "forbidden_wording": "Do not claim real-scene calibration or learned-method performance.",
+      "current_status": "ready",
+      "blocked_reason": ""
+    },
+    {
+      "claim_level": 2,
+      "claim_name": "Scene ingestion",
+      "paper_section": "Data and Scene Registration",
+      "allowed_wording": "A real or approved scene is registered and reproducible.",
+      "required_artifacts": [
+        "approved access review",
+        "strict scene card",
+        "raw video checksum",
+        "frame manifest with hashes",
+        "scene intake bundle"
+      ],
+      "required_tables": [
+        "scene metadata table",
+        "frame extraction table",
+        "license/privacy table"
+      ],
+      "required_figures_or_plots": [
+        "sample frame contact sheet only if allowed by access review"
+      ],
+      "required_metrics": [
+        "frame count",
+        "resolution",
+        "fps",
+        "checksum verification"
+      ],
+      "validators_or_gates": [
+        "scripts/validate_access_review_note.py --require-approved",
+        "scripts/validate_scene_card.py --require-storage --strict",
+        "scripts/validate_scene_intake_bundle.py --require-handoff"
+      ],
+      "primary_source_anchors": [
+        "RoundaboutHD archive",
+        "dataset license/access sources"
+      ],
+      "forbidden_wording": "Do not claim geometry, speed, or learned baseline results.",
+      "current_status": "blocked",
+      "blocked_reason": "no approved real scene or strict scene card exists"
+    },
+    {
+      "claim_level": 3,
+      "claim_name": "Single-frame geometry",
+      "paper_section": "Single-Frame Geometry Baselines",
+      "allowed_wording": "One frame has a validated road-plane geometry estimate.",
+      "required_artifacts": [
+        "homography annotations",
+        "homography JSON",
+        "visual review note",
+        "run manifest"
+      ],
+      "required_tables": [
+        "control-point table",
+        "homography metric table",
+        "visual review decision table"
+      ],
+      "required_figures_or_plots": [
+        "source frame overlay",
+        "BEV or warped road-plane figure"
+      ],
+      "required_metrics": [
+        "mean reprojection error",
+        "max reprojection error",
+        "near/far field qualitative decision"
+      ],
+      "validators_or_gates": [
+        "scripts/validate_homography_points.py --require-image",
+        "scripts/compute_homography.py",
+        "scripts/validate_visual_review_note.py --require-artifacts"
+      ],
+      "primary_source_anchors": [
+        "OpenCV homography docs",
+        "road-geometry sensitivity references"
+      ],
+      "forbidden_wording": "Do not claim temporal stability, metric speed, or automatic robustness.",
+      "current_status": "blocked",
+      "blocked_reason": "no real frame annotations or visual review exist"
+    },
+    {
+      "claim_level": 4,
+      "claim_name": "Temporal stability",
+      "paper_section": "Temporal Stability Evaluation",
+      "allowed_wording": "Geometry stability or drift behavior is measured over frames or clips.",
+      "required_artifacts": [
+        "two or more comparable homography/candidate outputs",
+        "stability JSON",
+        "visual review update",
+        "run manifest"
+      ],
+      "required_tables": [
+        "drift summary table",
+        "per-anchor displacement table",
+        "failure-mode table"
+      ],
+      "required_figures_or_plots": [
+        "anchor drift plot",
+        "frame-to-frame drift plot"
+      ],
+      "required_metrics": [
+        "mean displacement",
+        "p95 displacement",
+        "max displacement",
+        "consecutive drift"
+      ],
+      "validators_or_gates": [
+        "scripts/score_homography_stability.py",
+        "scripts/validate_visual_review_note.py --require-artifacts"
+      ],
+      "primary_source_anchors": [
+        "surveillance drift/recalibration references",
+        "calibration uncertainty reference"
+      ],
+      "forbidden_wording": "Do not claim downstream feature stability or method superiority.",
+      "current_status": "blocked",
+      "blocked_reason": "no real time-separated geometry outputs exist"
+    },
+    {
+      "claim_level": 5,
+      "claim_name": "Learned baseline comparison",
+      "paper_section": "Learned Baseline Comparison",
+      "allowed_wording": "External method outputs are fairly compared against local controls on the same frame manifest.",
+      "required_artifacts": [
+        "completed repo-attempt packet",
+        "external output JSON",
+        "comparison-readiness report",
+        "comparison summary"
+      ],
+      "required_tables": [
+        "method comparison table",
+        "assumption/output-schema table",
+        "runtime and setup-risk table"
+      ],
+      "required_figures_or_plots": [
+        "intrinsics/gravity/VP comparison plot",
+        "same-frame qualitative panel"
+      ],
+      "required_metrics": [
+        "output availability",
+        "runtime",
+        "same-frame gate status",
+        "comparison-readiness status"
+      ],
+      "validators_or_gates": [
+        "scripts/validate_repo_attempt_packet.py --require-complete",
+        "scripts/validate_comparison_readiness_report.py --require-comparison"
+      ],
+      "primary_source_anchors": [
+        "GeoCalib repo/paper",
+        "AnyCalib repo/paper",
+        "deep_vp repo/paper"
+      ],
+      "forbidden_wording": "Do not claim superiority, reproduction quality, metric traffic analytics, or full calibration.",
+      "current_status": "blocked",
+      "blocked_reason": "Comparison-readiness status is blocked_missing_scene_evidence."
+    },
+    {
+      "claim_level": 6,
+      "claim_name": "Metric traffic analytics",
+      "paper_section": "Traffic Analytics Utility",
+      "allowed_wording": "Calibrated trajectories support credible speed, acceleration, lane, TTC, THW, or braking features.",
+      "required_artifacts": [
+        "metric scale evidence",
+        "tracks",
+        "trajectory sensitivity JSON",
+        "ground truth or measured-distance validation"
+      ],
+      "required_tables": [
+        "traffic-feature table",
+        "sensitivity table",
+        "ground-truth comparison table"
+      ],
+      "required_figures_or_plots": [
+        "speed profile plot",
+        "TTC/THW stability plot",
+        "trajectory overlay"
+      ],
+      "required_metrics": [
+        "speed RMSE",
+        "position RMSE",
+        "TTC/THW deltas",
+        "braking feature error"
+      ],
+      "validators_or_gates": [
+        "scripts/analyze_trajectory_sensitivity.py",
+        "comparison-readiness hard gate"
+      ],
+      "primary_source_anchors": [
+        "camera-to-satellite braking paper",
+        "traffic analytics references"
+      ],
+      "forbidden_wording": "Do not claim physically meaningful speed from arbitrary units.",
+      "current_status": "blocked",
+      "blocked_reason": "no metric scale, real tracks, or validation target exists"
+    },
+    {
+      "claim_level": 7,
+      "claim_name": "Research contribution",
+      "paper_section": "Research Contribution Evaluation",
+      "allowed_wording": "The project improves or clarifies the state of practice under controlled comparison.",
+      "required_artifacts": [
+        "complete baseline comparison",
+        "ablation study",
+        "cross-scene or ground-truth-like validation",
+        "failure analysis"
+      ],
+      "required_tables": [
+        "ablation table",
+        "cross-scene generalization table",
+        "failure taxonomy table"
+      ],
+      "required_figures_or_plots": [
+        "method architecture diagram",
+        "ablation trend plot",
+        "failure-case panel"
+      ],
+      "required_metrics": [
+        "primary metric improvement",
+        "stability improvement",
+        "downstream utility improvement",
+        "confidence/failure detection"
+      ],
+      "validators_or_gates": [
+        "all lower-level gates",
+        "paper review checklist"
+      ],
+      "primary_source_anchors": [
+        "first-wave baselines",
+        "traffic VP references",
+        "multimodal dataset references"
+      ],
+      "forbidden_wording": "Do not claim novelty from infrastructure alone.",
+      "current_status": "blocked",
+      "blocked_reason": "no real comparison or proposed method evaluation exists"
+    },
+    {
+      "claim_level": 8,
+      "claim_name": "AV-like behavior inference",
+      "paper_section": "AV-like Behavior Inference",
+      "allowed_wording": "Behavior resembles an AV policy or target style under a validated proxy task.",
+      "required_artifacts": [
+        "calibrated trajectories",
+        "labels or controlled simulation",
+        "feature stability evidence",
+        "bias/confound analysis"
+      ],
+      "required_tables": [
+        "classification table",
+        "feature-stability table",
+        "bias/confound table"
+      ],
+      "required_figures_or_plots": [
+        "ROC or precision-recall plot",
+        "calibration curve",
+        "feature attribution plot"
+      ],
+      "required_metrics": [
+        "AUROC",
+        "F1",
+        "calibration error",
+        "cross-site generalization"
+      ],
+      "validators_or_gates": [
+        "all lower-level gates",
+        "label/simulation audit"
+      ],
+      "primary_source_anchors": [
+        "IRL/GAIL references",
+        "AV-like behavior source references"
+      ],
+      "forbidden_wording": "Do not claim autonomous-vehicle identity without labels or fleet metadata.",
+      "current_status": "blocked",
+      "blocked_reason": "no labels, simulation, or real world-coordinate tracks exist"
+    }
+  ],
+  "paper_assembly_order": [
+    "source selection and claim boundaries",
+    "reproducibility and tooling",
+    "scene registration",
+    "local geometry control",
+    "temporal stability",
+    "learned baseline comparison",
+    "traffic analytics utility",
+    "research contribution",
+    "AV-like behavior only if labels or simulation exist"
+  ],
+  "validation_commands": [
+    "python3 scripts/validate_paper_evaluation_matrix.py --matrix research/results/paper_evaluation_matrix_20260705.json",
+    "python3 scripts/validate_paper_evaluation_matrix.py --matrix research/results/paper_evaluation_matrix_20260705.json --require-current-consistency"
+  ],
+  "files": {
+    "source_index": {
+      "path": "research/results/external_source_index_20260705.json",
+      "exists": true,
+      "size_bytes": 39384,
+      "sha256": "6c9b6b66e6d36c0ca6f18ce46e1cd8c6bf2509e18414b6f8a604bdcc7e6a23d2"
+    },
+    "readiness_report": {
+      "path": "research/results/first_wave_baseline_readiness_20260705.json",
+      "exists": true,
+      "size_bytes": 18278,
+      "sha256": "445849fd0bcad2bc806c77fd732b9fdf74ca721d9a5b2d10eb31e204bcab59db"
+    },
+    "comparison_readiness": {
+      "path": "research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.json",
+      "exists": true,
+      "size_bytes": 14068,
+      "sha256": "0f5c29069ea4d35bff7f38cd3cc066ab98e0808740c2715589d67da7ca3454a7"
+    },
+    "claim_rubric": {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 11395,
+      "sha256": "b491aeee1fa5761396c4e86bfc755f847c6429b4250755f2da58322ccddda4a8"
+    },
+    "benchmark_protocol": {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 15716,
+      "sha256": "c48ef4f5e24fa1464cd464533b029e138c523d0e6ba9c217254978ca876ee83f"
+    },
+    "method_matrix": {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 9505,
+      "sha256": "8f09334410200faa133135cfb0fa9ed70415a4a6317b5febda2d3b7246a75b38"
+    },
+    "evidence_ledger": {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 39943,
+      "sha256": "c677e792266b8e29984dc3fcb2f60d84b2228da528c5738d8f392227ed98de52"
+    }
+  },
+  "provenance": {
+    "created_utc": "2026-07-05T22:03:40.780998+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/build_paper_evaluation_matrix.py",
+      "--output-json",
+      "research/results/paper_evaluation_matrix_20260705.json",
+      "--output-md",
+      "research/results/paper_evaluation_matrix_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/build_paper_evaluation_matrix.py",
+      "exists": true,
+      "size_bytes": 20599,
+      "sha256": "db4706390d01798661b4805b98d29a299aac89262cc73a0c6b0248c7db3c5f56"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "research/results/external_source_index_20260705.json",
+        "exists": true,
+        "size_bytes": 39384,
+        "sha256": "6c9b6b66e6d36c0ca6f18ce46e1cd8c6bf2509e18414b6f8a604bdcc7e6a23d2"
+      },
+      {
+        "path": "research/results/first_wave_baseline_readiness_20260705.json",
+        "exists": true,
+        "size_bytes": 18278,
+        "sha256": "445849fd0bcad2bc806c77fd732b9fdf74ca721d9a5b2d10eb31e204bcab59db"
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.json",
+        "exists": true,
+        "size_bytes": 14068,
+        "sha256": "0f5c29069ea4d35bff7f38cd3cc066ab98e0808740c2715589d67da7ca3454a7"
+      },
+      {
+        "path": "research/claim_evidence_rubric.md",
+        "exists": true,
+        "size_bytes": 11395,
+        "sha256": "b491aeee1fa5761396c4e86bfc755f847c6429b4250755f2da58322ccddda4a8"
+      },
+      {
+        "path": "research/benchmark_protocol.md",
+        "exists": true,
+        "size_bytes": 15716,
+        "sha256": "c48ef4f5e24fa1464cd464533b029e138c523d0e6ba9c217254978ca876ee83f"
+      },
+      {
+        "path": "research/method_matrix.md",
+        "exists": true,
+        "size_bytes": 9505,
+        "sha256": "8f09334410200faa133135cfb0fa9ed70415a4a6317b5febda2d3b7246a75b38"
+      },
+      {
+        "path": "research/evidence_ledger.md",
+        "exists": true,
+        "size_bytes": 39943,
+        "sha256": "c677e792266b8e29984dc3fcb2f60d84b2228da528c5738d8f392227ed98de52"
+      }
+    ],
+    "declared_outputs": [
+      "research/results/paper_evaluation_matrix_20260705.json",
+      "research/results/paper_evaluation_matrix_20260705.md"
+    ],
+    "extra": {
+      "matrix_type": "paper_evaluation_matrix"
+    }
+  }
+}

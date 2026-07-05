@@ -1,0 +1,256 @@
+{
+  "version": "2026-07-05",
+  "purpose": "Rank candidate fixed-roadside or roadside-adjacent datasets before creating the first real scene card.",
+  "scoring": {
+    "description": "Raw score estimates evidence value. Readiness score subtracts blocker penalties for immediate Loop 2 use.",
+    "fields": {
+      "fixed_roadside_video": {
+        "yes": 3,
+        "partial": 1,
+        "no": 0,
+        "unknown": 0
+      },
+      "calibration_or_geometry": {
+        "yes": 3,
+        "partial": 1,
+        "no": 0,
+        "unknown": 0
+      },
+      "metric_scale_or_world_coordinates": {
+        "yes": 3,
+        "partial": 1,
+        "no": 0,
+        "unknown": 0
+      },
+      "speed_ground_truth": {
+        "yes": 2,
+        "partial": 1,
+        "no": 0,
+        "unknown": 0
+      },
+      "tracks_or_boxes": {
+        "yes": 2,
+        "partial": 1,
+        "no": 0,
+        "unknown": 0
+      },
+      "access_friction": {
+        "low": 2,
+        "medium": 1,
+        "high": 0,
+        "registration": 0
+      },
+      "storage_risk": {
+        "low": 2,
+        "medium": 1,
+        "high": 0
+      },
+      "license_status": {
+        "clear_research": 2,
+        "needs_review": 0,
+        "restricted": -1,
+        "unknown": 0
+      },
+      "privacy_risk": {
+        "low": 2,
+        "medium": 1,
+        "high": 0
+      }
+    }
+  },
+  "candidates": [
+    {
+      "source_id": "lab_roadside_video",
+      "name": "Lab-provided roadside camera video",
+      "primary_url": "internal_lab_source",
+      "source_type": "internal_target_domain",
+      "fixed_roadside_video": "yes",
+      "calibration_or_geometry": "partial",
+      "metric_scale_or_world_coordinates": "partial",
+      "speed_ground_truth": "unknown",
+      "tracks_or_boxes": "unknown",
+      "access_friction": "medium",
+      "storage_risk": "medium",
+      "license_status": "needs_review",
+      "privacy_risk": "medium",
+      "approval_needed": "mentor/lab data owner approval before ingestion or screenshots",
+      "expected_claim_ceiling": "Highest target-domain value, but claim ceiling depends on calibration files, measured scale, and data-sharing terms.",
+      "first_use": "Primary scene-card candidate if actual footage, access terms, storage path, checksum, and privacy status can be recorded.",
+      "decision": "priority_0_if_available",
+      "evidence_notes": "Internal footage is the target domain and should supersede public fallback data after access approval. Current status is not yet an approved scene.",
+      "blocking_questions": [
+        "Can the lab provide actual fixed-roadside video?",
+        "Do calibration files, measured distances, maps, LiDAR, radar, or surveyed points exist?",
+        "Can derived frames, screenshots, and metrics be shown to mentor or outside collaborators?"
+      ]
+    },
+    {
+      "source_id": "roundabouthd",
+      "name": "RoundaboutHD",
+      "primary_url": "https://github.com/siri-rouser/RoundaboutHD",
+      "source_type": "public_multi_camera_traffic_dataset",
+      "fixed_roadside_video": "yes",
+      "calibration_or_geometry": "yes",
+      "metric_scale_or_world_coordinates": "partial",
+      "speed_ground_truth": "no",
+      "tracks_or_boxes": "yes",
+      "access_friction": "medium",
+      "storage_risk": "medium",
+      "license_status": "needs_review",
+      "privacy_risk": "medium",
+      "approval_needed": "license and redistribution review before downloading or publishing derived imagery",
+      "expected_claim_ceiling": "Good for public fixed-camera ingestion, tracking geometry, and visual calibration workflow; not sufficient for speed-accuracy claims without additional metric validation.",
+      "first_use": "Immediate public fallback for scene-card, frame extraction, camera-model file inspection, tracking/geometry smoke tests, and visual-review packet generation.",
+      "decision": "priority_1_public_candidate",
+      "evidence_notes": "Official repository describes four non-overlapping 4K cameras, labeled video, tracking outputs, and camera modeling artifacts.",
+      "blocking_questions": [
+        "Confirm license and archive access conditions.",
+        "Confirm whether camera modeling files provide enough metric information for homography or only qualitative geometry."
+      ]
+    },
+    {
+      "source_id": "brnocompspeed",
+      "name": "BrnoCompSpeed",
+      "primary_url": "https://github.com/JakubSochor/BrnoCompSpeed",
+      "source_type": "public_speed_calibration_benchmark",
+      "fixed_roadside_video": "yes",
+      "calibration_or_geometry": "yes",
+      "metric_scale_or_world_coordinates": "yes",
+      "speed_ground_truth": "yes",
+      "tracks_or_boxes": "yes",
+      "access_friction": "high",
+      "storage_risk": "high",
+      "license_status": "needs_review",
+      "privacy_risk": "medium",
+      "approval_needed": "maintainer/contact, storage approval, and license review before full dataset use",
+      "expected_claim_ceiling": "Strong candidate for speed/calibration validation after access and storage are approved.",
+      "first_use": "Timeboxed benchmark inspection and small-subset evaluation after confirming download terms and avoiding a full 200 GB pull unless needed.",
+      "decision": "priority_2_speed_benchmark_timeboxed",
+      "evidence_notes": "Official repository documents videos, masks, screenshots, ground-truth pickle files, calibration-aware result schema, and large dataset size.",
+      "blocking_questions": [
+        "Can a small subset be accessed lawfully before full download?",
+        "Is Python 2 evaluation code acceptable or should outputs be converted to a modern local evaluator?"
+      ]
+    },
+    {
+      "source_id": "i24_3d",
+      "name": "Interstate-24 3D",
+      "primary_url": "https://github.com/I24-MOTION/I24-3D-dataset",
+      "source_type": "public_multi_camera_highway_3d_dataset",
+      "fixed_roadside_video": "yes",
+      "calibration_or_geometry": "yes",
+      "metric_scale_or_world_coordinates": "yes",
+      "speed_ground_truth": "partial",
+      "tracks_or_boxes": "yes",
+      "access_friction": "medium",
+      "storage_risk": "high",
+      "license_status": "needs_review",
+      "privacy_risk": "medium",
+      "approval_needed": "license, download, and storage review before ingestion",
+      "expected_claim_ceiling": "Strong for multi-camera 3D trajectory validation, but heavier than needed for the first single-scene calibration loop.",
+      "first_use": "Use after RoundaboutHD or lab data if the research question shifts to highway-scale trajectories or multi-camera consistency.",
+      "decision": "priority_3_trajectory_ground_truth_after_access",
+      "evidence_notes": "Official repository describes multi-camera 4K highway video, 3D bounding boxes, homography utilities, and high storage/decoding cost.",
+      "blocking_questions": [
+        "Confirm license and data access process.",
+        "Decide whether the first loop needs multi-camera 3D boxes or only a single fixed camera."
+      ]
+    },
+    {
+      "source_id": "tumtraf_v2x",
+      "name": "TUMTraf-V2X",
+      "primary_url": "https://tum-traffic-dataset.github.io/tumtraf-v2x/",
+      "source_type": "public_roadside_v2x_multimodal_dataset",
+      "fixed_roadside_video": "partial",
+      "calibration_or_geometry": "yes",
+      "metric_scale_or_world_coordinates": "yes",
+      "speed_ground_truth": "partial",
+      "tracks_or_boxes": "yes",
+      "access_friction": "medium",
+      "storage_risk": "high",
+      "license_status": "clear_research",
+      "privacy_risk": "medium",
+      "approval_needed": "non-commercial/share-alike compatibility review before derived outputs",
+      "expected_claim_ceiling": "Strong for calibrated roadside camera-LiDAR and 3D perception, but not the simplest first monocular video sample.",
+      "first_use": "Use if the project branch explicitly includes multimodal camera-LiDAR calibration or infrastructure 3D detection.",
+      "decision": "multimodal_branch_candidate",
+      "evidence_notes": "Official project page lists roadside cameras, LiDAR, HD maps, OpenLABEL annotations, and CC BY-NC-SA 4.0 terms.",
+      "blocking_questions": [
+        "Confirm whether raw continuous video is available or image frames are sufficient.",
+        "Confirm compatibility of CC BY-NC-SA outputs with lab/professional reporting requirements."
+      ]
+    },
+    {
+      "source_id": "rcooper",
+      "name": "RCooper",
+      "primary_url": "https://github.com/AIR-THU/DAIR-RCooper",
+      "source_type": "public_roadside_cooperative_perception_dataset",
+      "fixed_roadside_video": "partial",
+      "calibration_or_geometry": "yes",
+      "metric_scale_or_world_coordinates": "yes",
+      "speed_ground_truth": "partial",
+      "tracks_or_boxes": "yes",
+      "access_friction": "medium",
+      "storage_risk": "high",
+      "license_status": "needs_review",
+      "privacy_risk": "medium",
+      "approval_needed": "dataset-site access and license review",
+      "expected_claim_ceiling": "Useful for cross-sensor/world-frame calibration after monocular fixed-camera pipeline is stable.",
+      "first_use": "Inspect calibration folders for a future multimodal branch, not first public video ingestion.",
+      "decision": "multimodal_branch_candidate",
+      "evidence_notes": "Official repository exposes `calib/lidar2cam` and `calib/lidar2world` style folders and conversion paths.",
+      "blocking_questions": [
+        "Confirm license and actual video/image availability.",
+        "Decide whether multi-roadside cooperative data is in scope for the current milestone."
+      ]
+    },
+    {
+      "source_id": "cityflow_ai_city",
+      "name": "CityFlow / AI City Challenge lineage",
+      "primary_url": "https://arxiv.org/abs/1903.09254",
+      "source_type": "public_multi_camera_tracking_benchmark",
+      "fixed_roadside_video": "yes",
+      "calibration_or_geometry": "partial",
+      "metric_scale_or_world_coordinates": "partial",
+      "speed_ground_truth": "no",
+      "tracks_or_boxes": "yes",
+      "access_friction": "medium",
+      "storage_risk": "medium",
+      "license_status": "needs_review",
+      "privacy_risk": "medium",
+      "approval_needed": "dataset access and license review",
+      "expected_claim_ceiling": "Useful for tracking and cross-camera context, but weaker than RoundaboutHD/Brno/I24 for calibration-first validation.",
+      "first_use": "Use as tracking benchmark context after the first calibrated scene exists.",
+      "decision": "tracking_benchmark_not_first_calibration",
+      "evidence_notes": "Paper describes synchronized multi-camera traffic videos, bounding boxes, identities, and calibration information.",
+      "blocking_questions": [
+        "Confirm current download source and license.",
+        "Inspect whether calibration metadata is enough for metric homography claims."
+      ]
+    },
+    {
+      "source_id": "ai_city_2026_track3",
+      "name": "AI City Challenge 2026 Track 3 source pool",
+      "primary_url": "https://www.aicitychallenge.org/",
+      "source_type": "current_challenge_dataset_source",
+      "fixed_roadside_video": "partial",
+      "calibration_or_geometry": "unknown",
+      "metric_scale_or_world_coordinates": "unknown",
+      "speed_ground_truth": "unknown",
+      "tracks_or_boxes": "partial",
+      "access_friction": "medium",
+      "storage_risk": "medium",
+      "license_status": "unknown",
+      "privacy_risk": "medium",
+      "approval_needed": "challenge data terms and track-specific metadata review",
+      "expected_claim_ceiling": "Trend and source-discovery evidence only unless a specific released subset includes geometry or metric labels.",
+      "first_use": "Monitor for public CCTV samples and task framing; do not use as first calibration ground truth.",
+      "decision": "trend_source_not_calibration_ground_truth",
+      "evidence_notes": "Official 2026 challenge page lists current transportation-video tracks including anomalous events, forecasting, and cross-city object detection.",
+      "blocking_questions": [
+        "Does any track release calibration metadata?",
+        "Do challenge terms permit local derived-frame analysis outside competition submission?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "date": "2026-07-05",
+  "report_type": "comparison_readiness_report",
+  "scene_id": "roundabouthd_candidate_scene",
+  "comparison_status": "blocked_missing_scene_evidence",
+  "selected_external_methods": [],
+  "gates": {
+    "scene_evidence": {
+      "name": "scene_evidence",
+      "status": "blocked",
+      "summary": "Scene evidence is incomplete.",
+      "missing": [
+        "scene intake bundle",
+        "scene card",
+        "frame manifest",
+        "scene readiness report",
+        "handoff packet"
+      ],
+      "errors": [
+        "scene intake bundle: path does not exist",
+        "scene card: path does not exist",
+        "frame manifest: path does not exist",
+        "scene readiness report: path does not exist",
+        "handoff packet: path does not exist"
+      ],
+      "artifacts": [
+        {
+          "label": "scene intake bundle",
+          "path": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        },
+        {
+          "label": "scene card",
+          "path": "data/scenes/roundabouthd_candidate_scene.json",
+          "required": true,
+          "file": {
+            "path": "data/scenes/roundabouthd_candidate_scene.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        },
+        {
+          "label": "frame manifest",
+          "path": "data/frames/roundabouthd_candidate_scene/manifest.json",
+          "required": true,
+          "file": {
+            "path": "data/frames/roundabouthd_candidate_scene/manifest.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        },
+        {
+          "label": "scene readiness report",
+          "path": "research/results/roundabouthd_candidate_scene_readiness_report.json",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_readiness_report.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        },
+        {
+          "label": "handoff packet",
+          "path": "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        }
+      ]
+    },
+    "local_geometry_control": {
+      "name": "local_geometry_control",
+      "status": "blocked",
+      "summary": "Validated homography annotations and a local homography control are required before external output comparison.",
+      "missing": [
+        "homography annotations"
+      ],
+      "errors": [
+        "homography annotations: path does not exist",
+        "homography result: path not provided"
+      ],
+      "artifacts": [
+        {
+          "label": "homography annotations",
+          "path": "data/annotations/roundabouthd_candidate_scene.json",
+          "required": true,
+          "file": {
+            "path": "data/annotations/roundabouthd_candidate_scene.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        },
+        {
+          "label": "homography result",
+          "path": "",
+          "required": true,
+          "file": {
+            "path": ".",
+            "exists": true
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path not provided"
+          ]
+        }
+      ]
+    },
+    "visual_review": {
+      "name": "visual_review",
+      "status": "blocked",
+      "summary": "Visual review note is missing.",
+      "missing": [
+        "visual review"
+      ],
+      "errors": [],
+      "artifacts": [
+        {
+          "label": "visual review",
+          "path": "research/results/roundabouthd_candidate_scene_visual_review_20260705.md",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_visual_review_20260705.md",
+            "exists": false
+          }
+        }
+      ]
+    },
+    "temporal_stability": {
+      "name": "temporal_stability",
+      "status": "blocked",
+      "summary": "Temporal stability evidence is missing or incomplete.",
+      "missing": [
+        "temporal stability result"
+      ],
+      "errors": [
+        "temporal stability result: path does not exist"
+      ],
+      "artifacts": [
+        {
+          "label": "temporal stability result",
+          "path": "outputs/homography/roundabouthd_candidate_scene_stability.json",
+          "required": true,
+          "file": {
+            "path": "outputs/homography/roundabouthd_candidate_scene_stability.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        }
+      ]
+    },
+    "downstream_sensitivity": {
+      "name": "downstream_sensitivity",
+      "status": "blocked",
+      "summary": "Downstream trajectory sensitivity evidence is missing or incomplete.",
+      "missing": [
+        "trajectory sensitivity result"
+      ],
+      "errors": [
+        "trajectory sensitivity result: path does not exist"
+      ],
+      "artifacts": [
+        {
+          "label": "trajectory sensitivity result",
+          "path": "outputs/trajectory_sensitivity/roundabouthd_candidate_scene_sensitivity.json",
+          "required": true,
+          "file": {
+            "path": "outputs/trajectory_sensitivity/roundabouthd_candidate_scene_sensitivity.json",
+            "exists": false
+          },
+          "json_status": "blocked",
+          "errors": [
+            "path does not exist"
+          ]
+        }
+      ]
+    },
+    "external_attempt_packets": {
+      "name": "external_attempt_packets",
+      "status": "blocked",
+      "summary": "One or more external attempt packets are missing or incomplete.",
+      "missing": [],
+      "errors": [
+        "repo attempt packet: packet is not ready_for_completed_validation",
+        "repo attempt packet: packet is not ready_for_completed_validation",
+        "repo attempt packet: packet is not ready_for_completed_validation"
+      ],
+      "artifacts": [
+        {
+          "label": "repo attempt packet",
+          "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+            "exists": true,
+            "size_bytes": 13128,
+            "sha256": "b264a9c8a0206ec5e17290de1238d32f65d18adedd3e07c58cae19a9fd8e00b5"
+          },
+          "json_status": "ready",
+          "errors": [
+            "packet is not ready_for_completed_validation"
+          ],
+          "method_id": "geocalib",
+          "packet_status": "template_ready",
+          "packet_scene_id": "roundabouthd_candidate_scene"
+        },
+        {
+          "label": "repo attempt packet",
+          "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.json",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.json",
+            "exists": true,
+            "size_bytes": 12841,
+            "sha256": "799db9129355b867a66529e5d5b810b1155190e79a5f48c5fe472079c21903b3"
+          },
+          "json_status": "ready",
+          "errors": [
+            "packet is not ready_for_completed_validation"
+          ],
+          "method_id": "anycalib",
+          "packet_status": "template_ready",
+          "packet_scene_id": "roundabouthd_candidate_scene"
+        },
+        {
+          "label": "repo attempt packet",
+          "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.json",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.json",
+            "exists": true,
+            "size_bytes": 13119,
+            "sha256": "7c4f6411f17c57b55bfed8dac88d074a86cdcc620600c1d33b6293c018d1a095"
+          },
+          "json_status": "ready",
+          "errors": [
+            "packet is not ready_for_completed_validation"
+          ],
+          "method_id": "deep_vp",
+          "packet_status": "template_ready",
+          "packet_scene_id": "roundabouthd_candidate_scene"
+        }
+      ]
+    },
+    "comparison_summary": {
+      "name": "comparison_summary",
+      "status": "blocked",
+      "summary": "Comparison summary is missing.",
+      "missing": [
+        "comparison summary"
+      ],
+      "errors": [],
+      "artifacts": [
+        {
+          "label": "comparison summary",
+          "path": "research/results/roundabouthd_candidate_scene_comparison_summary.md",
+          "required": true,
+          "file": {
+            "path": "research/results/roundabouthd_candidate_scene_comparison_summary.md",
+            "exists": false
+          }
+        }
+      ]
+    }
+  },
+  "claim_policy": {
+    "claim_level": 0,
+    "allowed_wording": "Comparison-readiness planning or blocked-gate evidence only.",
+    "forbidden_wording": "Do not compare, rank, or describe external outputs as mentor-ready while any comparison gate is blocked.",
+    "ready_external_methods": []
+  },
+  "validation_commands": [
+    "python3 scripts/validate_comparison_readiness_report.py --report research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.json",
+    "python3 scripts/validate_comparison_readiness_report.py --report research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.json --require-comparison"
+  ],
+  "provenance": {
+    "created_utc": "2026-07-05T17:29:50.502859+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/build_comparison_readiness_report.py",
+      "--scene-id",
+      "roundabouthd_candidate_scene",
+      "--repo-attempt-packets",
+      "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+      "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.json",
+      "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.json",
+      "--output-json",
+      "research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.json",
+      "--output-md",
+      "research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.md",
+      "--date",
+      "2026-07-05"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/build_comparison_readiness_report.py",
+      "exists": true,
+      "size_bytes": 17022,
+      "sha256": "e76780cde556886a2a2ed41df0f24a4f7d6cd6d014903d7f5025979e449ed7d8"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "research/results/roundabouthd_candidate_scene_intake_bundle.json",
+        "exists": false
+      },
+      {
+        "path": "data/scenes/roundabouthd_candidate_scene.json",
+        "exists": false
+      },
+      {
+        "path": "data/frames/roundabouthd_candidate_scene/manifest.json",
+        "exists": false
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_readiness_report.json",
+        "exists": false
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_handoff_packet.json",
+        "exists": false
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_visual_review_20260705.md",
+        "exists": false
+      },
+      {
+        "path": "data/annotations/roundabouthd_candidate_scene.json",
+        "exists": false
+      },
+      {
+        "path": "outputs/homography/roundabouthd_candidate_scene_stability.json",
+        "exists": false
+      },
+      {
+        "path": "outputs/trajectory_sensitivity/roundabouthd_candidate_scene_sensitivity.json",
+        "exists": false
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_comparison_summary.md",
+        "exists": false
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_geocalib_repo_attempt_packet_20260705.json",
+        "exists": true,
+        "size_bytes": 13128,
+        "sha256": "b264a9c8a0206ec5e17290de1238d32f65d18adedd3e07c58cae19a9fd8e00b5"
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_anycalib_repo_attempt_packet_20260705.json",
+        "exists": true,
+        "size_bytes": 12841,
+        "sha256": "799db9129355b867a66529e5d5b810b1155190e79a5f48c5fe472079c21903b3"
+      },
+      {
+        "path": "research/results/roundabouthd_candidate_scene_deep_vp_repo_attempt_packet_20260705.json",
+        "exists": true,
+        "size_bytes": 13119,
+        "sha256": "7c4f6411f17c57b55bfed8dac88d074a86cdcc620600c1d33b6293c018d1a095"
+      }
+    ],
+    "declared_outputs": [
+      "research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.json",
+      "research/results/roundabouthd_candidate_scene_comparison_readiness_20260705.md"
+    ],
+    "extra": {
+      "scene_id": "roundabouthd_candidate_scene",
+      "comparison_status": "blocked_missing_scene_evidence"
+    }
+  }
+}

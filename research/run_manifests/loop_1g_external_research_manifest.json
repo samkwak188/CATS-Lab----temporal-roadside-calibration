@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-07-05T00:59:06.269524+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "external primary-source review via official repos, arXiv/OpenAccess pages, dataset pages, and AI City Challenge page",
+  "exit_code": 0,
+  "notes": "Loop 1G external research refresh and baseline decision map",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "research/loop_1g_external_research_landscape.md",
+      "exists": true,
+      "size_bytes": 12602,
+      "sha256": "be8e1b923ae49d7fc232a9d8fe7ec0966e379ae4fb1c998b3623bb8302caea1c"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 18495,
+      "sha256": "91b4ce6548be71d4ed0ee90695cc6a840ebc964b99eefb2fd18ff01644783b1f"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5186,
+      "sha256": "f9fa04e6dd5f9f14d632396bb8b702c2ef55f669d1243181863f7a0707ba36b0"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 9066,
+      "sha256": "8d8a6d51b66f76c700fda1c248b9bb51ed5ece75a25cbd0d4eae8845eb5b07af"
+    },
+    {
+      "path": "research/dataset_access_plan.md",
+      "exists": true,
+      "size_bytes": 6620,
+      "sha256": "5a82c59fd1188db838034a12b281c29c408d7c2481a45cd9d87b2afb5a3e74e9"
+    },
+    {
+      "path": "research/conference_challenge_watchlist.md",
+      "exists": true,
+      "size_bytes": 3700,
+      "sha256": "7717b3d7aec0190e323e648ac7da88cd29e9add47172513609762bd0eb9b9b89"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 2760,
+      "sha256": "16db3be29bb6c2d34bf494220f8883b3178673e95bf89b39e3ae27dda3624a85"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 29132,
+      "sha256": "4f501e46d31445df54c647082d7e4c05eef5bd9812d32055c118dc7f63fc43a4"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/loop_1g_external_research_landscape.md",
+      "exists": true,
+      "size_bytes": 12602,
+      "sha256": "be8e1b923ae49d7fc232a9d8fe7ec0966e379ae4fb1c998b3623bb8302caea1c"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 18495,
+      "sha256": "91b4ce6548be71d4ed0ee90695cc6a840ebc964b99eefb2fd18ff01644783b1f"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5186,
+      "sha256": "f9fa04e6dd5f9f14d632396bb8b702c2ef55f669d1243181863f7a0707ba36b0"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 9066,
+      "sha256": "8d8a6d51b66f76c700fda1c248b9bb51ed5ece75a25cbd0d4eae8845eb5b07af"
+    },
+    {
+      "path": "research/dataset_access_plan.md",
+      "exists": true,
+      "size_bytes": 6620,
+      "sha256": "5a82c59fd1188db838034a12b281c29c408d7c2481a45cd9d87b2afb5a3e74e9"
+    },
+    {
+      "path": "research/conference_challenge_watchlist.md",
+      "exists": true,
+      "size_bytes": 3700,
+      "sha256": "7717b3d7aec0190e323e648ac7da88cd29e9add47172513609762bd0eb9b9b89"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 2760,
+      "sha256": "16db3be29bb6c2d34bf494220f8883b3178673e95bf89b39e3ae27dda3624a85"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 29132,
+      "sha256": "4f501e46d31445df54c647082d7e4c05eef5bd9812d32055c118dc7f63fc43a4"
+    }
+  ]
+}

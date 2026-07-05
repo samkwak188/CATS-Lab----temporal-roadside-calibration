@@ -1,0 +1,190 @@
+{
+  "created_utc": "2026-07-05T01:28:57.806952+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "external baseline run-plan configuration, planner, dry-run runner, regression fixtures, and documentation",
+  "exit_code": 0,
+  "notes": "Loop 1L external baseline run-planning contract and dry-run path",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "data/external_baselines/first_wave_baselines.json",
+      "exists": true,
+      "size_bytes": 4341,
+      "sha256": "6aa6498934480c514d305eb07e796aa985654f8a6eb08843c66d28306eaa7dbf"
+    },
+    {
+      "path": "scripts/plan_external_baseline_run.py",
+      "exists": true,
+      "size_bytes": 13217,
+      "sha256": "fafe8cdd8326b1e79f496c2c6306694d89dbc76d35469f623f6f42d3dc258e36"
+    },
+    {
+      "path": "scripts/run_external_baseline.py",
+      "exists": true,
+      "size_bytes": 9620,
+      "sha256": "f19b6db6cdcbb4bacb38e7b3c94c05aac284382637d235ecf9185d1616ca6b8e"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 18834,
+      "sha256": "ec4767f51b4ffe27f4ac9f54b7194b86f347e315b2c26f5ae068cfe81eae923f"
+    },
+    {
+      "path": "research/external_baseline_execution_contract.md",
+      "exists": true,
+      "size_bytes": 4828,
+      "sha256": "89e07dc2c87286a2284b466211d2a3782fa7e1cac2700c2be2191af580fb4288"
+    },
+    {
+      "path": "research/loop_1l_external_baseline_run_planning.md",
+      "exists": true,
+      "size_bytes": 3235,
+      "sha256": "65af439a367fc057a32009c28eef5322157b3ba43eb1ef2673ebe2e5c06c1837"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3252,
+      "sha256": "a7b7b203512b7e8759c48df5392b812a03a573d49fe1743dfe09ac5670ccac22"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 12533,
+      "sha256": "1f0849e74cd2529352ca64057b6079d5adefcfb955d57517319ca66bb1d40314"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 13138,
+      "sha256": "e2b620bb6cd15702ec7d462e50e9192d7cd117332d8060a06a90f4a53afbbc87"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 8647,
+      "sha256": "ccd765960b7f0abfd1321c7fd8bdf187291c6679950790e93ae9a15ed8d8e1a8"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5481,
+      "sha256": "06a9f67ab8c83922e4bb835a71f0ada01dbaba1b006bf5bcf209700a996a3752"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3988,
+      "sha256": "1f4c7b699f4191d96b4fab4ffe2a40fabeb31dba1cfcaaeb96697894e4354efb"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 21651,
+      "sha256": "630cd62a6e7e6d65c1b5b7ba7983107f6e6e4b24bed576356cdfe801e12c2668"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 53166,
+      "sha256": "3dcc9db3ddbf785000456996ac7db390cb78f8ec91f8aed6e3537a6cc27ee635"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/external_baselines/first_wave_baselines.json",
+      "exists": true,
+      "size_bytes": 4341,
+      "sha256": "6aa6498934480c514d305eb07e796aa985654f8a6eb08843c66d28306eaa7dbf"
+    },
+    {
+      "path": "scripts/plan_external_baseline_run.py",
+      "exists": true,
+      "size_bytes": 13217,
+      "sha256": "fafe8cdd8326b1e79f496c2c6306694d89dbc76d35469f623f6f42d3dc258e36"
+    },
+    {
+      "path": "scripts/run_external_baseline.py",
+      "exists": true,
+      "size_bytes": 9620,
+      "sha256": "f19b6db6cdcbb4bacb38e7b3c94c05aac284382637d235ecf9185d1616ca6b8e"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 18834,
+      "sha256": "ec4767f51b4ffe27f4ac9f54b7194b86f347e315b2c26f5ae068cfe81eae923f"
+    },
+    {
+      "path": "research/external_baseline_execution_contract.md",
+      "exists": true,
+      "size_bytes": 4828,
+      "sha256": "89e07dc2c87286a2284b466211d2a3782fa7e1cac2700c2be2191af580fb4288"
+    },
+    {
+      "path": "research/loop_1l_external_baseline_run_planning.md",
+      "exists": true,
+      "size_bytes": 3235,
+      "sha256": "65af439a367fc057a32009c28eef5322157b3ba43eb1ef2673ebe2e5c06c1837"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3252,
+      "sha256": "a7b7b203512b7e8759c48df5392b812a03a573d49fe1743dfe09ac5670ccac22"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 12533,
+      "sha256": "1f0849e74cd2529352ca64057b6079d5adefcfb955d57517319ca66bb1d40314"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 13138,
+      "sha256": "e2b620bb6cd15702ec7d462e50e9192d7cd117332d8060a06a90f4a53afbbc87"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 8647,
+      "sha256": "ccd765960b7f0abfd1321c7fd8bdf187291c6679950790e93ae9a15ed8d8e1a8"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5481,
+      "sha256": "06a9f67ab8c83922e4bb835a71f0ada01dbaba1b006bf5bcf209700a996a3752"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3988,
+      "sha256": "1f4c7b699f4191d96b4fab4ffe2a40fabeb31dba1cfcaaeb96697894e4354efb"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 21651,
+      "sha256": "630cd62a6e7e6d65c1b5b7ba7983107f6e6e4b24bed576356cdfe801e12c2668"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 53166,
+      "sha256": "3dcc9db3ddbf785000456996ac7db390cb78f8ec91f8aed6e3537a6cc27ee635"
+    }
+  ]
+}

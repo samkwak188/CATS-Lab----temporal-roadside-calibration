@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-07-05T01:09:50.054859+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "claim-evidence rubric and risk register synthesis from current source research and local artifacts",
+  "exit_code": 0,
+  "notes": "Loop 1I claim-evidence rubric, risk register, and claim review gate",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 10678,
+      "sha256": "e3c5ee3d78ef020d2beb06b00db0e05abd84a3e7acbc00e19840eeb5334874d4"
+    },
+    {
+      "path": "research/loop_1i_claim_evidence_and_risk_register.md",
+      "exists": true,
+      "size_bytes": 4226,
+      "sha256": "db619b6120c13f9566624de02c1b71055a43deef82b16f97dd8cd00ea63c0468"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 12593,
+      "sha256": "37b1729a85ea58cca9dcc8bf86446d06fd872d5077f548747237c44836d03126"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3170,
+      "sha256": "b89f6eaa783432b9ceae280b50fc0b6906827edc4244921df83fe804ac467fd9"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 7019,
+      "sha256": "fc72eb2af46c0578f9ab1a94b9873f3ea2f0178081736f1a2845e26225da91c4"
+    },
+    {
+      "path": "research/repo_attempt_templates.md",
+      "exists": true,
+      "size_bytes": 2203,
+      "sha256": "d93faaa1edca38d6e2b271af14bfa3c26a3a8a3f34f4653dbb8bc0146e1d50a8"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 19339,
+      "sha256": "363c8aa8dba2382267623ac3d2974305f271db24846255c987aca4120fc8a985"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 37788,
+      "sha256": "d90dc4ee2501ee21f7591bd7ca66478c56f3d9e8cd4b075bd7f8f0fc907c35f2"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/claim_evidence_rubric.md",
+      "exists": true,
+      "size_bytes": 10678,
+      "sha256": "e3c5ee3d78ef020d2beb06b00db0e05abd84a3e7acbc00e19840eeb5334874d4"
+    },
+    {
+      "path": "research/loop_1i_claim_evidence_and_risk_register.md",
+      "exists": true,
+      "size_bytes": 4226,
+      "sha256": "db619b6120c13f9566624de02c1b71055a43deef82b16f97dd8cd00ea63c0468"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 12593,
+      "sha256": "37b1729a85ea58cca9dcc8bf86446d06fd872d5077f548747237c44836d03126"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 3170,
+      "sha256": "b89f6eaa783432b9ceae280b50fc0b6906827edc4244921df83fe804ac467fd9"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 7019,
+      "sha256": "fc72eb2af46c0578f9ab1a94b9873f3ea2f0178081736f1a2845e26225da91c4"
+    },
+    {
+      "path": "research/repo_attempt_templates.md",
+      "exists": true,
+      "size_bytes": 2203,
+      "sha256": "d93faaa1edca38d6e2b271af14bfa3c26a3a8a3f34f4653dbb8bc0146e1d50a8"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 19339,
+      "sha256": "363c8aa8dba2382267623ac3d2974305f271db24846255c987aca4120fc8a985"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 37788,
+      "sha256": "d90dc4ee2501ee21f7591bd7ca66478c56f3d9e8cd4b075bd7f8f0fc907c35f2"
+    }
+  ]
+}

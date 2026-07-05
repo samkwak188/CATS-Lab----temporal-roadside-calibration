@@ -1,0 +1,21 @@
+{
+  "description": "Template for image-to-road-plane homography. Replace the point values with measurements from one frame.",
+  "input_image": "data/frames/example/frame_000000.jpg",
+  "warp_output": "outputs/homography/example_bev.jpg",
+  "warp_size": [1280, 720],
+  "image_points": [
+    [100.0, 500.0],
+    [500.0, 500.0],
+    [700.0, 300.0],
+    [250.0, 300.0]
+  ],
+  "world_points": [
+    [0.0, 20.0],
+    [10.0, 20.0],
+    [10.0, 0.0],
+    [0.0, 0.0]
+  ],
+  "units": "meters_or_arbitrary_bev_units",
+  "notes": "All points must lie on the same physical road plane. For metric scale, world_points must use real measured distances."
+}
+

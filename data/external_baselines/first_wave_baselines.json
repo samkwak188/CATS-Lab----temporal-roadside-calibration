@@ -1,0 +1,98 @@
+{
+  "version": "2026-07-05",
+  "baselines": {
+    "geocalib": {
+      "display_name": "GeoCalib",
+      "repo_url": "https://github.com/cvg/GeoCalib",
+      "paper_url": "https://arxiv.org/abs/2409.06704",
+      "evidence_ids": ["D03", "D04"],
+      "source_attempt_note": "research/results/geocalib_attempt_20260705.md",
+      "claim_boundary": "Intrinsics and gravity evidence only unless paired with road-plane homography, pose, or map evidence.",
+      "setup_commands": [
+        "git clone https://github.com/cvg/GeoCalib.git external/GeoCalib",
+        "cd external/GeoCalib",
+        "python3 -m pip install -e ."
+      ],
+      "run_commands": [
+        "python3 scripts/run_external_baseline.py --method geocalib --frame-manifest {frame_manifest} --output-dir {output_dir} --output-json {output_dir}/geocalib_results.json --camera-model pinhole --shared-intrinsics"
+      ],
+      "expected_outputs": [
+        "{output_dir}/geocalib_results.json",
+        "{output_dir}/frame_list.txt",
+        "research/run_manifests/{scene_id}_geocalib_external_attempt_manifest.json",
+        "{attempt_note}"
+      ],
+      "record_fields": [
+        "repo commit hash",
+        "Python and PyTorch versions",
+        "checkpoint/model source and hash",
+        "camera model",
+        "shared intrinsics setting",
+        "intrinsics",
+        "gravity or horizon output",
+        "confidence or uncertainty output when available"
+      ]
+    },
+    "anycalib": {
+      "display_name": "AnyCalib",
+      "repo_url": "https://github.com/javrtg/AnyCalib",
+      "paper_url": "https://arxiv.org/abs/2503.12701",
+      "evidence_ids": ["D05", "D06"],
+      "source_attempt_note": "research/results/anycalib_attempt_20260705.md",
+      "claim_boundary": "Intrinsic and distortion evidence only unless paired with road-plane homography, pose, or map evidence.",
+      "setup_commands": [
+        "git clone https://github.com/javrtg/AnyCalib.git external/AnyCalib",
+        "cd external/AnyCalib",
+        "python3 -m pip install -e ."
+      ],
+      "run_commands": [
+        "python3 scripts/run_external_baseline.py --method anycalib --frame-manifest {frame_manifest} --output-dir {output_dir} --output-json {output_dir}/anycalib_results.json --anycalib-model-id anycalib_pinhole --camera-model pinhole"
+      ],
+      "expected_outputs": [
+        "{output_dir}/anycalib_results.json",
+        "{output_dir}/frame_list.txt",
+        "research/run_manifests/{scene_id}_anycalib_external_attempt_manifest.json",
+        "{attempt_note}"
+      ],
+      "record_fields": [
+        "repo commit hash",
+        "Python and PyTorch versions",
+        "checkpoint/model source and hash",
+        "AnyCalib model ID",
+        "selected camera model",
+        "intrinsics",
+        "FoV or ray-field output when available"
+      ]
+    },
+    "deep_vp": {
+      "display_name": "deep_vp",
+      "repo_url": "https://github.com/kocurvik/deep_vp",
+      "paper_url": "https://arxiv.org/abs/2103.11438",
+      "evidence_ids": ["T02", "T03"],
+      "source_attempt_note": "research/results/deep_vp_attempt_20260705.md",
+      "claim_boundary": "Traffic-specific vanishing-point evidence only; full calibration claims require a successful preview or evaluation artifact plus comparison to local geometry.",
+      "setup_commands": [
+        "git clone https://github.com/kocurvik/deep_vp.git external/deep_vp",
+        "download pretrained model using the official repo instructions",
+        "record pretrained model path and hash before inference"
+      ],
+      "run_commands": [
+        "python3 scripts/run_external_baseline.py --method deep_vp --frame-manifest {frame_manifest} --output-dir {output_dir} --output-json {output_dir}/deep_vp_preview_results.json --repo-dir external/deep_vp"
+      ],
+      "expected_outputs": [
+        "{output_dir}/deep_vp_preview_results.json",
+        "{output_dir}/frame_list.txt",
+        "research/run_manifests/{scene_id}_deep_vp_external_attempt_manifest.json",
+        "{attempt_note}"
+      ],
+      "record_fields": [
+        "repo commit hash",
+        "Python version and package versions",
+        "pretrained model source and hash",
+        "input video or frame folder",
+        "vanishing point or heatmap output",
+        "focal length and road-plane orientation output if produced"
+      ]
+    }
+  }
+}

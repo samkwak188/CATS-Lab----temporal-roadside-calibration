@@ -1,0 +1,130 @@
+{
+  "created_utc": "2026-07-05T01:05:32.091638+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "python3 scripts/analyze_trajectory_sensitivity.py --tracks data/annotations/vehicle_tracks.synthetic.example.json --homographies outputs/homography/template_homography.json outputs/homography/template_shift_x_5px.json outputs/homography/template_shift_y_10px.json outputs/homography/template_rotate_0_5deg.json --output outputs/trajectory_sensitivity/template_synthetic_trajectory_sensitivity.json --warn-position-rmse 0.05 --warn-speed-delta 0.05",
+  "exit_code": 0,
+  "notes": "Loop 1H downstream trajectory feature sensitivity from synthetic homography perturbations",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/analyze_trajectory_sensitivity.py",
+      "exists": true,
+      "size_bytes": 21002,
+      "sha256": "6d5c0c8b427839ae7f64e9eee8c047b5c31579f3d68791c6b890aaf6b3cbc490"
+    },
+    {
+      "path": "data/annotations/vehicle_tracks.synthetic.example.json",
+      "exists": true,
+      "size_bytes": 1267,
+      "sha256": "1720fd9731eb1be3dcacd3fc96a39dbdbfb6217aeacccf9ed8d3261d0b7fe244"
+    },
+    {
+      "path": "outputs/homography/template_homography.json",
+      "exists": true,
+      "size_bytes": 2299,
+      "sha256": "81e1ffdb3f17d56ed4fbf0ae9e5413c19a367b97bd28788a49d4830cd306b3b0"
+    },
+    {
+      "path": "outputs/homography/template_shift_x_5px.json",
+      "exists": true,
+      "size_bytes": 3122,
+      "sha256": "bd578c76030a0d8889c660566c6eb10a47b36bf4768fb48e8fc4bb7605b440bb"
+    },
+    {
+      "path": "outputs/homography/template_shift_y_10px.json",
+      "exists": true,
+      "size_bytes": 3131,
+      "sha256": "e044bc63bb9082d13550a720470d4a93631dc45acf685480803322e5594f56a4"
+    },
+    {
+      "path": "outputs/homography/template_rotate_0_5deg.json",
+      "exists": true,
+      "size_bytes": 3271,
+      "sha256": "fb9e2043c120d89fb9aed15cac3a2e2b6dac3f9cf53a8baf1cd9216ef17b265f"
+    },
+    {
+      "path": "research/results/trajectory_feature_sensitivity_analysis.md",
+      "exists": true,
+      "size_bytes": 4525,
+      "sha256": "8d230af8cb6bce10825fda15c869d409149f2d5939bc5d5feee0a707dd11dc60"
+    },
+    {
+      "path": "experiments/loop_04_downstream_sensitivity/README.md",
+      "exists": true,
+      "size_bytes": 1922,
+      "sha256": "05397a1867a85358173950b5a2605d0e0b841602ca507e5c334e387e1fc31f58"
+    },
+    {
+      "path": "research/benchmark_protocol.md",
+      "exists": true,
+      "size_bytes": 12142,
+      "sha256": "05f5868e02f01090fbde1122c066ca00b16c4fca48e9e0288c4adae5ad171925"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 5406,
+      "sha256": "0cc4ae54e628c879d384184e8594b7640c2d8b7a36bd15b6b62e8494bfb95e59"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 2998,
+      "sha256": "77d5b92b3a09e06db19b418d34bdee99567ac6b3c9abee10f8a636f46283cd88"
+    },
+    {
+      "path": "research/repo_runbook.md",
+      "exists": true,
+      "size_bytes": 9882,
+      "sha256": "e588836ba98ec09b2489ac6cebfb8279e42cc2cd09ba7979dde329a2a880f91f"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 2900,
+      "sha256": "91a47887a4ff693766c62773a8cdeb6f2e825a3724653b59419e70489efbd715"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 34074,
+      "sha256": "a89b94db72991c85e7bea9d87dde5a157f694bb13a7f9446eda3bd7bf66e62e2"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/trajectory_sensitivity/template_synthetic_trajectory_sensitivity.json",
+      "exists": true,
+      "size_bytes": 54465,
+      "sha256": "0002d6854e28a1514c9297b318e02f793eee202a311143f11467910c47bf4019"
+    },
+    {
+      "path": "research/results/trajectory_feature_sensitivity_analysis.md",
+      "exists": true,
+      "size_bytes": 4525,
+      "sha256": "8d230af8cb6bce10825fda15c869d409149f2d5939bc5d5feee0a707dd11dc60"
+    },
+    {
+      "path": "experiments/loop_04_downstream_sensitivity/README.md",
+      "exists": true,
+      "size_bytes": 1922,
+      "sha256": "05397a1867a85358173950b5a2605d0e0b841602ca507e5c334e387e1fc31f58"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 34074,
+      "sha256": "a89b94db72991c85e7bea9d87dde5a157f694bb13a7f9446eda3bd7bf66e62e2"
+    }
+  ]
+}

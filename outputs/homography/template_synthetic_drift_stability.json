@@ -1,0 +1,181 @@
+{
+  "reference_index": 0,
+  "reference_path": "outputs/homography/template_homography.json",
+  "anchor_count": 4,
+  "anchors_image_points": [
+    [
+      100.0,
+      500.0
+    ],
+    [
+      500.0,
+      500.0
+    ],
+    [
+      700.0,
+      300.0
+    ],
+    [
+      250.0,
+      300.0
+    ]
+  ],
+  "per_result_vs_reference": [
+    {
+      "index": 0,
+      "path": "outputs/homography/template_homography.json",
+      "method": "ransac",
+      "source_points": "data/annotations/homography_points.template.json",
+      "mean_reprojection_error_world_units": 4.973895062036186e-15,
+      "max_reprojection_error_world_units": 8.225979298881354e-15,
+      "mean_displacement_world_units": 0.0,
+      "median_displacement_world_units": 0.0,
+      "p95_displacement_world_units": 0.0,
+      "max_displacement_world_units": 0.0
+    },
+    {
+      "index": 1,
+      "path": "outputs/homography/template_shift_x_5px.json",
+      "method": "synthetic_image_space_perturbation",
+      "source_points": "data/annotations/homography_points.template.json",
+      "mean_reprojection_error_world_units": 4.973895062036186e-15,
+      "max_reprojection_error_world_units": 8.225979298881354e-15,
+      "mean_displacement_world_units": 0.11805555555555679,
+      "median_displacement_world_units": 0.11805555555555625,
+      "p95_displacement_world_units": 0.12500000000000133,
+      "max_displacement_world_units": 0.1250000000000019
+    },
+    {
+      "index": 2,
+      "path": "outputs/homography/template_shift_y_10px.json",
+      "method": "synthetic_image_space_perturbation",
+      "source_points": "data/annotations/homography_points.template.json",
+      "mean_reprojection_error_world_units": 4.973895062036186e-15,
+      "max_reprojection_error_world_units": 8.225979298881354e-15,
+      "mean_displacement_world_units": 1.0223212386638956,
+      "median_displacement_world_units": 1.0223087877646158,
+      "p95_displacement_world_units": 1.1435073736665968,
+      "max_displacement_world_units": 1.1452850257506755
+    },
+    {
+      "index": 3,
+      "path": "outputs/homography/template_rotate_0_5deg.json",
+      "method": "synthetic_image_space_perturbation",
+      "source_points": "data/annotations/homography_points.template.json",
+      "mean_reprojection_error_world_units": 4.973895062036186e-15,
+      "max_reprojection_error_world_units": 8.225979298881354e-15,
+      "mean_displacement_world_units": 0.1918291243895669,
+      "median_displacement_world_units": 0.17921472766721785,
+      "p95_displacement_world_units": 0.2987059087382609,
+      "max_displacement_world_units": 0.30903800427518474
+    }
+  ],
+  "consecutive_drift": [
+    {
+      "from_index": 0,
+      "to_index": 1,
+      "from_path": "outputs/homography/template_homography.json",
+      "to_path": "outputs/homography/template_shift_x_5px.json",
+      "mean_displacement_world_units": 0.11805555555555679,
+      "median_displacement_world_units": 0.11805555555555625,
+      "p95_displacement_world_units": 0.12500000000000133,
+      "max_displacement_world_units": 0.1250000000000019
+    },
+    {
+      "from_index": 1,
+      "to_index": 2,
+      "from_path": "outputs/homography/template_shift_x_5px.json",
+      "to_path": "outputs/homography/template_shift_y_10px.json",
+      "mean_displacement_world_units": 1.0052366613061015,
+      "median_displacement_world_units": 1.0052374494494702,
+      "p95_displacement_world_units": 1.1240400695948058,
+      "max_displacement_world_units": 1.124807089667601
+    },
+    {
+      "from_index": 2,
+      "to_index": 3,
+      "from_path": "outputs/homography/template_shift_y_10px.json",
+      "to_path": "outputs/homography/template_rotate_0_5deg.json",
+      "mean_displacement_world_units": 0.999296663008483,
+      "median_displacement_world_units": 0.9898998539464218,
+      "p95_displacement_world_units": 1.2235362372532848,
+      "max_displacement_world_units": 1.2362766030953143
+    }
+  ],
+  "warnings": [
+    "outputs/homography/template_shift_y_10px.json: mean displacement 1.022321 exceeds 1.000000"
+  ],
+  "provenance": {
+    "created_utc": "2026-07-04T20:29:34.383500+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/score_homography_stability.py",
+      "--results",
+      "outputs/homography/template_homography.json",
+      "outputs/homography/template_shift_x_5px.json",
+      "outputs/homography/template_shift_y_10px.json",
+      "outputs/homography/template_rotate_0_5deg.json",
+      "--output",
+      "outputs/homography/template_synthetic_drift_stability.json",
+      "--warn-mean-world-units",
+      "1.0",
+      "--warn-max-world-units",
+      "2.0"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/score_homography_stability.py",
+      "exists": true,
+      "size_bytes": 13404,
+      "sha256": "fd536055fa73244d08760826dc992b046196cae78d65bf0c47b53633f3052f33"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "outputs/homography/template_homography.json",
+        "exists": true,
+        "size_bytes": 2299,
+        "sha256": "81e1ffdb3f17d56ed4fbf0ae9e5413c19a367b97bd28788a49d4830cd306b3b0"
+      },
+      {
+        "path": "outputs/homography/template_shift_x_5px.json",
+        "exists": true,
+        "size_bytes": 3122,
+        "sha256": "bd578c76030a0d8889c660566c6eb10a47b36bf4768fb48e8fc4bb7605b440bb"
+      },
+      {
+        "path": "outputs/homography/template_shift_y_10px.json",
+        "exists": true,
+        "size_bytes": 3131,
+        "sha256": "e044bc63bb9082d13550a720470d4a93631dc45acf685480803322e5594f56a4"
+      },
+      {
+        "path": "outputs/homography/template_rotate_0_5deg.json",
+        "exists": true,
+        "size_bytes": 3271,
+        "sha256": "fb9e2043c120d89fb9aed15cac3a2e2b6dac3f9cf53a8baf1cd9216ef17b265f"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/homography/template_synthetic_drift_stability.json"
+    ],
+    "extra": {
+      "reference_index": 0,
+      "anchor_source": "reference source_points or generated grid",
+      "image_width": null,
+      "image_height": null,
+      "grid_cols": 5,
+      "grid_rows": 4,
+      "grid_margin_ratio": 0.1,
+      "warn_mean_world_units": 1.0,
+      "warn_max_world_units": 2.0
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "created_utc": "2026-07-05T16:59:11.820309+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "external source registry, source-index generator, generated source report, regression fixtures, workflow documentation, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1V external source evidence index",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "data/external_sources/calibration_source_registry.json",
+      "exists": true,
+      "size_bytes": 15446,
+      "sha256": "a3e2bdff35e62cb633610754c0d7921252f19de105159349fdaa8ce743c3771f"
+    },
+    {
+      "path": "scripts/build_external_source_index.py",
+      "exists": true,
+      "size_bytes": 13317,
+      "sha256": "99714ca66338e2db7f4ddaa87183fe2ce096db1cb55710786f72438ee9fbcf67"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 53826,
+      "sha256": "d84d143e22d782b9b77b3dfd2db25253323e180eb3357d6f459038aeb645feec"
+    },
+    {
+      "path": "research/results/external_source_index_20260705.json",
+      "exists": true,
+      "size_bytes": 39384,
+      "sha256": "6c9b6b66e6d36c0ca6f18ce46e1cd8c6bf2509e18414b6f8a604bdcc7e6a23d2"
+    },
+    {
+      "path": "research/results/external_source_index_20260705.md",
+      "exists": true,
+      "size_bytes": 13310,
+      "sha256": "94aa87a7f9962cdd8fc3a7f9b302f370bc4952eccb103e4d9ccecbd212d34fe4"
+    },
+    {
+      "path": "research/loop_1v_external_source_evidence_index.md",
+      "exists": true,
+      "size_bytes": 8102,
+      "sha256": "d7e044cb5e3dec040a044750bd888e6327b76615569f18379ed54181847e8c7e"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 16144,
+      "sha256": "98b85310db034767e3dc4ca2d303444517103bdc33de1fd83a0098993cd5d188"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 7629,
+      "sha256": "16eeeb7ffa5e281e4e79856cada0dea8a9c1f4ee89649f02dca32714802b42e5"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 6891,
+      "sha256": "6c44f438561ed89feaf8f676e237f6dd27d845e7d087befb82fa1267c260c6e2"
+    },
+    {
+      "path": "research/annotated_bibliography.md",
+      "exists": true,
+      "size_bytes": 16402,
+      "sha256": "750798d531692760892b5a8fa56ca4f20189a18787fd418f937fe3905e6bef9a"
+    },
+    {
+      "path": "research/conference_challenge_watchlist.md",
+      "exists": true,
+      "size_bytes": 4599,
+      "sha256": "befdbdf12fd81f92c04bc5035b288db7186f48c95ac3bbae1943534c49477a18"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3920,
+      "sha256": "ee23cbc34c695558063a68eb12c7225011cec1df9ecd9b8584047156169ae9a3"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 33497,
+      "sha256": "3a2674790b082f39ee022cdb84e960ea0652c88ad0f1119efad07130335e0f91"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 34488,
+      "sha256": "256cd518cb34ba3799c5011848a82455abcb86c07f0f5abbdc2e1f93198aed9c"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 111405,
+      "sha256": "83d1daae47805872fe943258fe39d544636812dee1c481061c1dac53f9cdc667"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/external_sources/calibration_source_registry.json",
+      "exists": true,
+      "size_bytes": 15446,
+      "sha256": "a3e2bdff35e62cb633610754c0d7921252f19de105159349fdaa8ce743c3771f"
+    },
+    {
+      "path": "scripts/build_external_source_index.py",
+      "exists": true,
+      "size_bytes": 13317,
+      "sha256": "99714ca66338e2db7f4ddaa87183fe2ce096db1cb55710786f72438ee9fbcf67"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 53826,
+      "sha256": "d84d143e22d782b9b77b3dfd2db25253323e180eb3357d6f459038aeb645feec"
+    },
+    {
+      "path": "research/results/external_source_index_20260705.json",
+      "exists": true,
+      "size_bytes": 39384,
+      "sha256": "6c9b6b66e6d36c0ca6f18ce46e1cd8c6bf2509e18414b6f8a604bdcc7e6a23d2"
+    },
+    {
+      "path": "research/results/external_source_index_20260705.md",
+      "exists": true,
+      "size_bytes": 13310,
+      "sha256": "94aa87a7f9962cdd8fc3a7f9b302f370bc4952eccb103e4d9ccecbd212d34fe4"
+    },
+    {
+      "path": "research/loop_1v_external_source_evidence_index.md",
+      "exists": true,
+      "size_bytes": 8102,
+      "sha256": "d7e044cb5e3dec040a044750bd888e6327b76615569f18379ed54181847e8c7e"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 16144,
+      "sha256": "98b85310db034767e3dc4ca2d303444517103bdc33de1fd83a0098993cd5d188"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 7629,
+      "sha256": "16eeeb7ffa5e281e4e79856cada0dea8a9c1f4ee89649f02dca32714802b42e5"
+    },
+    {
+      "path": "research/method_matrix.md",
+      "exists": true,
+      "size_bytes": 6891,
+      "sha256": "6c44f438561ed89feaf8f676e237f6dd27d845e7d087befb82fa1267c260c6e2"
+    },
+    {
+      "path": "research/annotated_bibliography.md",
+      "exists": true,
+      "size_bytes": 16402,
+      "sha256": "750798d531692760892b5a8fa56ca4f20189a18787fd418f937fe3905e6bef9a"
+    },
+    {
+      "path": "research/conference_challenge_watchlist.md",
+      "exists": true,
+      "size_bytes": 4599,
+      "sha256": "befdbdf12fd81f92c04bc5035b288db7186f48c95ac3bbae1943534c49477a18"
+    },
+    {
+      "path": "research/output_provenance_contract.md",
+      "exists": true,
+      "size_bytes": 3920,
+      "sha256": "ee23cbc34c695558063a68eb12c7225011cec1df9ecd9b8584047156169ae9a3"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 33497,
+      "sha256": "3a2674790b082f39ee022cdb84e960ea0652c88ad0f1119efad07130335e0f91"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 34488,
+      "sha256": "256cd518cb34ba3799c5011848a82455abcb86c07f0f5abbdc2e1f93198aed9c"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 111405,
+      "sha256": "83d1daae47805872fe943258fe39d544636812dee1c481061c1dac53f9cdc667"
+    }
+  ]
+}

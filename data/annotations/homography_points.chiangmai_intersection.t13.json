@@ -1,0 +1,21 @@
+{
+  "description": "Image-to-road-plane homography for chiangmai_intersection at t=13.0s (frame_000026). Corner pixels propagated from t=1.0s by ORB+RANSAC inter-frame alignment (1686 inliers), not hand-picked. Loop 2 temporal-stability arm.",
+  "scene_id": "chiangmai_intersection",
+  "input_image": "data/frames/chiangmai_intersection/frame_000026.png",
+  "warp_output": "outputs/homography/chiangmai_intersection_bev_t13.png",
+  "warp_size": [1280, 720],
+  "image_points": [
+    [68.0, 940.1],
+    [698.1, 903.1],
+    [562.0, 761.4],
+    [253.5, 708.7]
+  ],
+  "world_points": [
+    [0.0, 0.0],
+    [12.0, 0.0],
+    [12.0, 8.0],
+    [0.0, 8.0]
+  ],
+  "units": "meters_ASSUMED_SCALE",
+  "notes": "Same assumed 12x8 m ground rectangle as the t=1.0s reference. Corner pixels were re-located automatically via ORB+RANSAC alignment between frame_000002 and frame_000026, so this second homography reflects the measured camera drift over the clip."
+}

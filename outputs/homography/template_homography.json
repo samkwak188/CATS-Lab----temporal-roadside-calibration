@@ -1,0 +1,85 @@
+{
+  "source_points": "data/annotations/homography_points.template.json",
+  "method": "ransac",
+  "ransac_threshold": 3.0,
+  "homography_img_to_world": [
+    [
+      0.019047619047619056,
+      0.01428571428571429,
+      -9.047619047619051
+    ],
+    [
+      1.1443312136070563e-18,
+      0.07619047619047617,
+      -22.857142857142847
+    ],
+    [
+      9.229616868641779e-20,
+      -0.0004761904761904762,
+      0.9999999999999999
+    ]
+  ],
+  "num_points": 4,
+  "num_inliers": 4,
+  "mean_reprojection_error_world_units": 4.973895062036186e-15,
+  "max_reprojection_error_world_units": 8.225979298881354e-15,
+  "per_point_errors": [
+    3.552713678800501e-15,
+    3.972054645195637e-15,
+    8.225979298881354e-15,
+    4.144832625267251e-15
+  ],
+  "inlier_mask": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "warp_warning": "Could not read input_image: data/frames/example/frame_000000.jpg",
+  "provenance": {
+    "created_utc": "2026-07-04T20:29:08.369527+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/compute_homography.py",
+      "--points",
+      "data/annotations/homography_points.template.json",
+      "--output",
+      "outputs/homography/template_homography.json"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/compute_homography.py",
+      "exists": true,
+      "size_bytes": 5083,
+      "sha256": "3cc85cf2c3617e5a292b87b833a07e2782ea94251250a6bc581de27a7afe0106"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "data/annotations/homography_points.template.json",
+        "exists": true,
+        "size_bytes": 640,
+        "sha256": "802a5339408b958289d466d6d4fc6f87dcd42e8f9cf3df76464b835b390ce62a"
+      },
+      {
+        "path": "data/frames/example/frame_000000.jpg",
+        "exists": false
+      }
+    ],
+    "declared_outputs": [
+      "outputs/homography/template_homography.json",
+      "outputs/homography/example_bev.jpg"
+    ],
+    "extra": {
+      "method": "ransac",
+      "ransac_threshold": 3.0
+    }
+  }
+}

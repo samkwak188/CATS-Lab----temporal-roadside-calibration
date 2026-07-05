@@ -1,0 +1,154 @@
+{
+  "created_utc": "2026-07-05T06:24:29.298542+00:00",
+  "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+  "command": "scene card generation from approved access review, regression fixtures, workflow documentation, compile check, and hygiene scan",
+  "exit_code": 0,
+  "notes": "Loop 1T scene card generation gate",
+  "environment": {
+    "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "machine": "arm64",
+    "opencv_version": "4.13.0",
+    "numpy_version": "1.26.4"
+  },
+  "git": {
+    "available": true,
+    "is_git_repo": false
+  },
+  "inputs": [
+    {
+      "path": "scripts/build_scene_card_from_access_review.py",
+      "exists": true,
+      "size_bytes": 13338,
+      "sha256": "95c3db00229757fac7f88a2f4732ac3bbcabf4b0a28cc340ed1a1980031ae5a9"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 48788,
+      "sha256": "5bc4cf986cf595aec2ff5c30383c90b371c14269f27311c64f999b7f3c1cbe25"
+    },
+    {
+      "path": "research/scene_card_generation_contract.md",
+      "exists": true,
+      "size_bytes": 1924,
+      "sha256": "6a6e90782ed7544aabc0a6f4c3ab4bab3b884c979f6ea41c304584ea0c757fb7"
+    },
+    {
+      "path": "research/loop_1t_scene_card_generation_gate.md",
+      "exists": true,
+      "size_bytes": 3100,
+      "sha256": "f4aa5b41e2e349407f5eab4720becac468087bec5473218b044554d81a8342c9"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 14834,
+      "sha256": "3b89f9f21ce97c57ea20f332b0849f8d81b29b1ad5a69cebab005ca91b1ea511"
+    },
+    {
+      "path": "research/dataset_access_plan.md",
+      "exists": true,
+      "size_bytes": 11974,
+      "sha256": "cb344eb81ff10f045815789bc47b4449cc372129b3ad32ad7057cbcc94d5e61c"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 6722,
+      "sha256": "ef1073b59a99094cfbe09d38fb573330089b5b05baa1937daf87af2836fd33e2"
+    },
+    {
+      "path": "research/scene_inventory.md",
+      "exists": true,
+      "size_bytes": 3427,
+      "sha256": "24e451dd0e614c24cf9a7890bb53869bb25b5989fdcd88dd560debafe3268743"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 30989,
+      "sha256": "df71bde33c3e9508eff2d9d932a1da2e62c19d082f854b8834ce259c671ad985"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 33988,
+      "sha256": "0f0ae24ea1d331b7d46965e26a2895e6249bf6b6c09724e2f6400f661895252f"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 97540,
+      "sha256": "791af19adb06018e37966f328360ba8fc15808bbaeece576467f77b320b2d8d6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "scripts/build_scene_card_from_access_review.py",
+      "exists": true,
+      "size_bytes": 13338,
+      "sha256": "95c3db00229757fac7f88a2f4732ac3bbcabf4b0a28cc340ed1a1980031ae5a9"
+    },
+    {
+      "path": "scripts/run_regression_checks.py",
+      "exists": true,
+      "size_bytes": 48788,
+      "sha256": "5bc4cf986cf595aec2ff5c30383c90b371c14269f27311c64f999b7f3c1cbe25"
+    },
+    {
+      "path": "research/scene_card_generation_contract.md",
+      "exists": true,
+      "size_bytes": 1924,
+      "sha256": "6a6e90782ed7544aabc0a6f4c3ab4bab3b884c979f6ea41c304584ea0c757fb7"
+    },
+    {
+      "path": "research/loop_1t_scene_card_generation_gate.md",
+      "exists": true,
+      "size_bytes": 3100,
+      "sha256": "f4aa5b41e2e349407f5eab4720becac468087bec5473218b044554d81a8342c9"
+    },
+    {
+      "path": "research/multi_agent_reproduction_workflow.md",
+      "exists": true,
+      "size_bytes": 14834,
+      "sha256": "3b89f9f21ce97c57ea20f332b0849f8d81b29b1ad5a69cebab005ca91b1ea511"
+    },
+    {
+      "path": "research/dataset_access_plan.md",
+      "exists": true,
+      "size_bytes": 11974,
+      "sha256": "cb344eb81ff10f045815789bc47b4449cc372129b3ad32ad7057cbcc94d5e61c"
+    },
+    {
+      "path": "research/active_research_board.md",
+      "exists": true,
+      "size_bytes": 6722,
+      "sha256": "ef1073b59a99094cfbe09d38fb573330089b5b05baa1937daf87af2836fd33e2"
+    },
+    {
+      "path": "research/scene_inventory.md",
+      "exists": true,
+      "size_bytes": 3427,
+      "sha256": "24e451dd0e614c24cf9a7890bb53869bb25b5989fdcd88dd560debafe3268743"
+    },
+    {
+      "path": "research/evidence_ledger.md",
+      "exists": true,
+      "size_bytes": 30989,
+      "sha256": "df71bde33c3e9508eff2d9d932a1da2e62c19d082f854b8834ce259c671ad985"
+    },
+    {
+      "path": "camera_calibration_deep_research_plan.md",
+      "exists": true,
+      "size_bytes": 33988,
+      "sha256": "0f0ae24ea1d331b7d46965e26a2895e6249bf6b6c09724e2f6400f661895252f"
+    },
+    {
+      "path": "research/loop_log.md",
+      "exists": true,
+      "size_bytes": 97540,
+      "sha256": "791af19adb06018e37966f328360ba8fc15808bbaeece576467f77b320b2d8d6"
+    }
+  ]
+}

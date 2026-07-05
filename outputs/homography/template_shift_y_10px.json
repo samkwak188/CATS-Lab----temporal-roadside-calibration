@@ -1,0 +1,129 @@
+{
+  "source_points": "data/annotations/homography_points.template.json",
+  "method": "synthetic_image_space_perturbation",
+  "ransac_threshold": 3.0,
+  "homography_img_to_world": [
+    [
+      0.01895734597156399,
+      0.01421800947867299,
+      -9.146919431279624
+    ],
+    [
+      1.1389078429264542e-18,
+      0.0758293838862559,
+      -23.507109004739327
+    ],
+    [
+      9.185874608600823e-20,
+      -0.00047393364928909954,
+      1.0
+    ]
+  ],
+  "num_points": 4,
+  "num_inliers": 4,
+  "mean_reprojection_error_world_units": 4.973895062036186e-15,
+  "max_reprojection_error_world_units": 8.225979298881354e-15,
+  "per_point_errors": [
+    3.552713678800501e-15,
+    3.972054645195637e-15,
+    8.225979298881354e-15,
+    4.144832625267251e-15
+  ],
+  "inlier_mask": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "warp_warning": "Could not read input_image: data/frames/example/frame_000000.jpg",
+  "provenance": {
+    "created_utc": "2026-07-04T20:29:17.234072+00:00",
+    "cwd": "/Users/samkwak/Desktop/1. CATS lab",
+    "argv": [
+      "scripts/perturb_homography.py",
+      "--input",
+      "outputs/homography/template_homography.json",
+      "--output",
+      "outputs/homography/template_shift_y_10px.json",
+      "--label",
+      "shift_y_10px",
+      "--image-translate",
+      "0",
+      "10",
+      "--normalize"
+    ],
+    "script": {
+      "path": "/Users/samkwak/Desktop/1. CATS lab/scripts/perturb_homography.py",
+      "exists": true,
+      "size_bytes": 7212,
+      "sha256": "5c50d248142ac2ccf5be329caab1be91894ea5912ff17cc1849ca022fc30079a"
+    },
+    "environment": {
+      "python_version": "3.9.6 (default, Mar  6 2026, 16:22:43) \n[Clang 21.0.0 (clang-2100.0.123.102)]",
+      "platform": "macOS-26.4-arm64-arm-64bit",
+      "machine": "arm64",
+      "packages": {
+        "opencv": "4.13.0",
+        "numpy": "1.26.4"
+      }
+    },
+    "inputs": [
+      {
+        "path": "outputs/homography/template_homography.json",
+        "exists": true,
+        "size_bytes": 2299,
+        "sha256": "81e1ffdb3f17d56ed4fbf0ae9e5413c19a367b97bd28788a49d4830cd306b3b0"
+      }
+    ],
+    "declared_outputs": [
+      "outputs/homography/template_shift_y_10px.json"
+    ],
+    "extra": {
+      "label": "shift_y_10px",
+      "image_translate": [
+        0.0,
+        10.0
+      ],
+      "image_rotation_degrees": 0.0,
+      "image_scale": 1.0,
+      "center": [
+        0.0,
+        0.0
+      ],
+      "normalize": true
+    }
+  },
+  "source_result": "outputs/homography/template_homography.json",
+  "perturbation": {
+    "label": "shift_y_10px",
+    "model": "image_space_inverse_composition",
+    "image_translate_pixels": [
+      0.0,
+      10.0
+    ],
+    "image_rotation_clockwise_degrees": 0.0,
+    "image_scale": 1.0,
+    "center_pixels": [
+      0.0,
+      0.0
+    ],
+    "perturbed_to_reference_image_transform": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -10.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "notes": "This is a controlled sensitivity fixture, not a substitute for real camera-motion ground truth."
+  }
+}

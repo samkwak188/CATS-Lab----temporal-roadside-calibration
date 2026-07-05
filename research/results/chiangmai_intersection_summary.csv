@@ -1,0 +1,4 @@
+path,kind,method,source_points,num_points,num_inliers,mean_reprojection_error_world_units,max_reprojection_error_world_units,perturbation_label,perturbation_summary,reference_path,anchor_count,result_count,max_mean_displacement_world_units,max_p95_displacement_world_units,max_displacement_world_units,warning_count
+outputs/homography/chiangmai_intersection_homography.json,homography,ransac,data/annotations/homography_points.chiangmai_intersection.json,4,4,6.2948647290095645e-15,1.390219125818473e-14,,,,,,,,,
+outputs/homography/chiangmai_intersection_homography_t13.json,homography,ransac,data/annotations/homography_points.chiangmai_intersection.t13.json,4,4,1.3566369897907917e-06,3.248290065432267e-06,,,,,,,,,
+outputs/homography/chiangmai_intersection_stability.json,stability,,,,,,,,,outputs/homography/chiangmai_intersection_homography.json,16,2,1.2811172637597579,1.9570039204067673,2.140044867577674,2
